@@ -11347,6 +11347,6 @@ depends:
   - Platform
   - FileSystem
   - PlatformComponents
-  - metaltura/application/DomainToApplication@v2.0.1
-  - metaltura/platform/DomainToPlatform@PLAT-1324-routes
-  - metaltura/platform/PlatformToCode@PLAT-1324-routes
+  - metaltura/application/DomainToApplication@v2.1.0
+  - metaltura/platform/DomainToPlatform@v2.1.0
+  - metaltura/platform/PlatformToCode@v2.1.0

@@ -4542,5 +4542,5 @@ depends:
   - Platform
   - FileSystem
   - PlatformComponents
-  - metaltura/platform/EntitiesToPlatform@PLAT-1324-routes
-  - metaltura/platform/PlatformToCode@PLAT-1324-routes
+  - metaltura/platform/EntitiesToPlatform@v2.1.0
+  - metaltura/platform/PlatformToCode@v2.1.0
