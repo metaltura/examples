@@ -7634,9 +7634,9 @@ depends:
   - Mapping
   - BoutiqueDomain
   - FileSystem
-  - metaltura/application/Application@v2.0.0
-  - metaltura/spring/Spring@v2.0.0
-  - metaltura/angular/Angular@v2.0.0
-  - metaltura/application/DomainToApplication@v2.0.0
-  - metaltura/spring-angular/DomainToSpringAngular@v2.0.0
-  - metaltura/spring-angular/SpringAngularToCode@v2.0.0
+  - metaltura/application/Application@v2.0.1
+  - metaltura/spring/Spring@v2.0.1
+  - metaltura/angular/Angular@v2.0.1
+  - metaltura/application/DomainToApplication@v2.0.1
+  - metaltura/spring-angular/DomainToSpringAngular@v2.0.1
+  - metaltura/spring-angular/SpringAngularToCode@v2.0.1
