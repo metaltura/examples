@@ -5,7 +5,7 @@ import { DocumentList } from './DocumentList'
 import { asText, deleteDocument, holds, saveDocument, useDocServices, useDocsByLabel } from './values'
 import { Button, Column, FormLayout, Grid, Row, Section, Text, Toolbar } from '@kogitec/core/client'
 import { DocFieldControl, SchemaForm, useDocSubscriptionResult } from '@kogitec/schema/client'
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 
 export type DocumentScreenProps = {
   selected?: Document
@@ -36,7 +36,13 @@ export const DocumentScreen = ({ selected, onChange }: DocumentScreenProps) => {
   const documents = useMemo(() => documentsValue({ selected }, documentDocs), [selected, documentDocs])
   const documentComputed = useMemo(() => documentValue({ selected, documents }, documentDocs), [selected, documents, documentDocs])
   const [document, setDocument] = useState<Document | undefined>(documentComputed)
-  useEffect(() => setDocument(documentComputed), [documentComputed])
+  const documentWritten = useRef(JSON.stringify(documentComputed))
+  useEffect(() => {
+    const content = JSON.stringify(documentComputed)
+    if (content === documentWritten.current) return
+    documentWritten.current = content
+    setDocument(documentComputed)
+  }, [documentComputed])
   const scope: DocumentScreenScope = { selected, documents, document }
   return (
     <Column gap={0}>

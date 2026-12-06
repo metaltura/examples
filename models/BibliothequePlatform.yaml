@@ -10,372 +10,6 @@ elements:
         source: Bibliotheque
         target: BibliothequePlatform:application
         mappedElements:
-          - name: bibliotheque
-            instanceOf: Mapping:MappedElement
-            element: BibliothequePlatform:application.bibliotheque
-            subMappedElements:
-              - name: title
-                instanceOf: Mapping:MappedElement
-                element: BibliothequePlatform:application.bibliotheque.title
-                overriddenProperties: []
-                deleted: false
-              - name: Auteur
-                instanceOf: Mapping:MappedElement
-                element: BibliothequePlatform:application.bibliotheque.Auteur
-                subMappedElements:
-                  - name: title
-                    instanceOf: Mapping:MappedElement
-                    element: BibliothequePlatform:application.bibliotheque.Auteur.title
-                    overriddenProperties: []
-                    deleted: false
-                overriddenProperties: []
-                deleted: false
-                overriddenOrders: []
-              - name: Livre
-                instanceOf: Mapping:MappedElement
-                element: BibliothequePlatform:application.bibliotheque.Livre
-                subMappedElements:
-                  - name: title
-                    instanceOf: Mapping:MappedElement
-                    element: BibliothequePlatform:application.bibliotheque.Livre.title
-                    overriddenProperties: []
-                    deleted: false
-                overriddenProperties: []
-                deleted: false
-                overriddenOrders: []
-              - name: Lecteur
-                instanceOf: Mapping:MappedElement
-                element: BibliothequePlatform:application.bibliotheque.Lecteur
-                subMappedElements:
-                  - name: title
-                    instanceOf: Mapping:MappedElement
-                    element: >-
-                      BibliothequePlatform:application.bibliotheque.Lecteur.title
-                    overriddenProperties: []
-                    deleted: false
-                overriddenProperties: []
-                deleted: false
-                overriddenOrders: []
-              - name: route
-                instanceOf: Mapping:MappedElement
-                element: BibliothequePlatform:application.bibliotheque.route
-                subMappedElements:
-                  - name: Auteur
-                    instanceOf: Mapping:MappedElement
-                    element: BibliothequePlatform:application.bibliotheque.route.Auteur
-                    subMappedElements:
-                      - name: entityScreen
-                        instanceOf: Mapping:MappedElement
-                        element: >-
-                          BibliothequePlatform:application.bibliotheque.route.Auteur.entityScreen
-                        subMappedElements:
-                          - name: title
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BibliothequePlatform:application.bibliotheque.route.Auteur.entityScreen.title
-                            subMappedElements:
-                              - name: title
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BibliothequePlatform:application.bibliotheque.route.Auteur.entityScreen.title.title
-                                overriddenProperties: []
-                                deleted: false
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                          - name: style
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BibliothequePlatform:application.bibliotheque.route.Auteur.entityScreen.style
-                            subMappedElements:
-                              - name: value
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BibliothequePlatform:application.bibliotheque.route.Auteur.entityScreen.style.value
-                                subMappedElements:
-                                  - name: padding
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BibliothequePlatform:application.bibliotheque.route.Auteur.entityScreen.style.value.padding
-                                    overriddenProperties: []
-                                    deleted: false
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                          - name: children
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BibliothequePlatform:application.bibliotheque.route.Auteur.entityScreen.children
-                            subMappedElements:
-                              - name: selected
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BibliothequePlatform:application.bibliotheque.route.Auteur.entityScreen.children.selected
-                                subMappedElements:
-                                  - name: type
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BibliothequePlatform:application.bibliotheque.route.Auteur.entityScreen.children.selected.type
-                                    subMappedElements: []
-                                    overriddenProperties: []
-                                    deleted: false
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                              - name: screen
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BibliothequePlatform:application.bibliotheque.route.Auteur.entityScreen.children.screen
-                                subMappedElements:
-                                  - name: selected
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BibliothequePlatform:application.bibliotheque.route.Auteur.entityScreen.children.screen.selected
-                                    subMappedElements: []
-                                    overriddenProperties: []
-                                    deleted: false
-                                  - name: onChange
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BibliothequePlatform:application.bibliotheque.route.Auteur.entityScreen.children.screen.onChange
-                                    subMappedElements:
-                                      - name: ecrire
-                                        instanceOf: Mapping:MappedElement
-                                        element: >-
-                                          BibliothequePlatform:application.bibliotheque.route.Auteur.entityScreen.children.screen.onChange.ecrire
-                                        overriddenProperties: []
-                                        deleted: false
-                                    overriddenProperties: []
-                                    deleted: false
-                                    overriddenOrders: []
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                        overriddenProperties: []
-                        deleted: false
-                        overriddenOrders: []
-                    overriddenProperties: []
-                    deleted: false
-                    overriddenOrders: []
-                  - name: Livre
-                    instanceOf: Mapping:MappedElement
-                    element: BibliothequePlatform:application.bibliotheque.route.Livre
-                    subMappedElements:
-                      - name: entityScreen
-                        instanceOf: Mapping:MappedElement
-                        element: >-
-                          BibliothequePlatform:application.bibliotheque.route.Livre.entityScreen
-                        subMappedElements:
-                          - name: title
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BibliothequePlatform:application.bibliotheque.route.Livre.entityScreen.title
-                            subMappedElements:
-                              - name: title
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BibliothequePlatform:application.bibliotheque.route.Livre.entityScreen.title.title
-                                overriddenProperties: []
-                                deleted: false
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                          - name: style
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BibliothequePlatform:application.bibliotheque.route.Livre.entityScreen.style
-                            subMappedElements:
-                              - name: value
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BibliothequePlatform:application.bibliotheque.route.Livre.entityScreen.style.value
-                                subMappedElements:
-                                  - name: padding
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BibliothequePlatform:application.bibliotheque.route.Livre.entityScreen.style.value.padding
-                                    overriddenProperties: []
-                                    deleted: false
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                          - name: children
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BibliothequePlatform:application.bibliotheque.route.Livre.entityScreen.children
-                            subMappedElements:
-                              - name: selected
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BibliothequePlatform:application.bibliotheque.route.Livre.entityScreen.children.selected
-                                subMappedElements:
-                                  - name: type
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BibliothequePlatform:application.bibliotheque.route.Livre.entityScreen.children.selected.type
-                                    subMappedElements: []
-                                    overriddenProperties: []
-                                    deleted: false
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                              - name: screen
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BibliothequePlatform:application.bibliotheque.route.Livre.entityScreen.children.screen
-                                subMappedElements:
-                                  - name: selected
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BibliothequePlatform:application.bibliotheque.route.Livre.entityScreen.children.screen.selected
-                                    subMappedElements: []
-                                    overriddenProperties: []
-                                    deleted: false
-                                  - name: onChange
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BibliothequePlatform:application.bibliotheque.route.Livre.entityScreen.children.screen.onChange
-                                    subMappedElements:
-                                      - name: ecrire
-                                        instanceOf: Mapping:MappedElement
-                                        element: >-
-                                          BibliothequePlatform:application.bibliotheque.route.Livre.entityScreen.children.screen.onChange.ecrire
-                                        overriddenProperties: []
-                                        deleted: false
-                                    overriddenProperties: []
-                                    deleted: false
-                                    overriddenOrders: []
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                        overriddenProperties: []
-                        deleted: false
-                        overriddenOrders: []
-                    overriddenProperties: []
-                    deleted: false
-                    overriddenOrders: []
-                  - name: Lecteur
-                    instanceOf: Mapping:MappedElement
-                    element: >-
-                      BibliothequePlatform:application.bibliotheque.route.Lecteur
-                    subMappedElements:
-                      - name: entityScreen
-                        instanceOf: Mapping:MappedElement
-                        element: >-
-                          BibliothequePlatform:application.bibliotheque.route.Lecteur.entityScreen
-                        subMappedElements:
-                          - name: title
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BibliothequePlatform:application.bibliotheque.route.Lecteur.entityScreen.title
-                            subMappedElements:
-                              - name: title
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BibliothequePlatform:application.bibliotheque.route.Lecteur.entityScreen.title.title
-                                overriddenProperties: []
-                                deleted: false
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                          - name: style
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BibliothequePlatform:application.bibliotheque.route.Lecteur.entityScreen.style
-                            subMappedElements:
-                              - name: value
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BibliothequePlatform:application.bibliotheque.route.Lecteur.entityScreen.style.value
-                                subMappedElements:
-                                  - name: padding
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BibliothequePlatform:application.bibliotheque.route.Lecteur.entityScreen.style.value.padding
-                                    overriddenProperties: []
-                                    deleted: false
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                          - name: children
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BibliothequePlatform:application.bibliotheque.route.Lecteur.entityScreen.children
-                            subMappedElements:
-                              - name: selected
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BibliothequePlatform:application.bibliotheque.route.Lecteur.entityScreen.children.selected
-                                subMappedElements:
-                                  - name: type
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BibliothequePlatform:application.bibliotheque.route.Lecteur.entityScreen.children.selected.type
-                                    subMappedElements: []
-                                    overriddenProperties: []
-                                    deleted: false
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                              - name: screen
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BibliothequePlatform:application.bibliotheque.route.Lecteur.entityScreen.children.screen
-                                subMappedElements:
-                                  - name: selected
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BibliothequePlatform:application.bibliotheque.route.Lecteur.entityScreen.children.screen.selected
-                                    subMappedElements: []
-                                    overriddenProperties: []
-                                    deleted: false
-                                  - name: onChange
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BibliothequePlatform:application.bibliotheque.route.Lecteur.entityScreen.children.screen.onChange
-                                    subMappedElements:
-                                      - name: ecrire
-                                        instanceOf: Mapping:MappedElement
-                                        element: >-
-                                          BibliothequePlatform:application.bibliotheque.route.Lecteur.entityScreen.children.screen.onChange.ecrire
-                                        overriddenProperties: []
-                                        deleted: false
-                                    overriddenProperties: []
-                                    deleted: false
-                                    overriddenOrders: []
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                        overriddenProperties: []
-                        deleted: false
-                        overriddenOrders: []
-                    overriddenProperties: []
-                    deleted: false
-                    overriddenOrders: []
-                overriddenProperties: []
-                deleted: false
-                overriddenOrders: []
-            overriddenProperties: []
-            deleted: false
-            overriddenOrders: []
           - name: AuteurList
             instanceOf: Mapping:MappedElement
             element: BibliothequePlatform:application.AuteurList
@@ -3406,6 +3040,718 @@ elements:
             subMappedElements: []
             overriddenProperties: []
             deleted: false
+          - name: BibliothequeApplication
+            instanceOf: Mapping:MappedElement
+            element: BibliothequePlatform:application.BibliothequeApplication
+            subMappedElements:
+              - name: title
+                instanceOf: Mapping:MappedElement
+                element: BibliothequePlatform:application.BibliothequeApplication.title
+                overriddenProperties: []
+                deleted: false
+            overriddenProperties: []
+            deleted: false
+            overriddenOrders: []
+          - name: bibliotheque
+            instanceOf: Mapping:MappedElement
+            element: BibliothequePlatform:application.bibliotheque
+            subMappedElements:
+              - name: title
+                instanceOf: Mapping:MappedElement
+                element: BibliothequePlatform:application.bibliotheque.title
+                overriddenProperties: []
+                deleted: false
+              - name: Auteurs
+                instanceOf: Mapping:MappedElement
+                element: BibliothequePlatform:application.bibliotheque.Auteurs
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BibliothequePlatform:application.bibliotheque.Auteurs.title
+                    overriddenProperties: []
+                    deleted: false
+                  - name: entityScreen
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BibliothequePlatform:application.bibliotheque.Auteurs.entityScreen
+                    subMappedElements:
+                      - name: title
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BibliothequePlatform:application.bibliotheque.Auteurs.entityScreen.title
+                        subMappedElements:
+                          - name: title
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Auteurs.entityScreen.title.title
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: style
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BibliothequePlatform:application.bibliotheque.Auteurs.entityScreen.style
+                        subMappedElements:
+                          - name: value
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Auteurs.entityScreen.style.value
+                            subMappedElements:
+                              - name: padding
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Auteurs.entityScreen.style.value.padding
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: children
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BibliothequePlatform:application.bibliotheque.Auteurs.entityScreen.children
+                        subMappedElements:
+                          - name: selected
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Auteurs.entityScreen.children.selected
+                            subMappedElements:
+                              - name: type
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Auteurs.entityScreen.children.selected.type
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                          - name: screen
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Auteurs.entityScreen.children.screen
+                            subMappedElements:
+                              - name: selected
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Auteurs.entityScreen.children.screen.selected
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: onChange
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Auteurs.entityScreen.children.screen.onChange
+                                subMappedElements:
+                                  - name: ecrire
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BibliothequePlatform:application.bibliotheque.Auteurs.entityScreen.children.screen.onChange.ecrire
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: Auteur
+                instanceOf: Mapping:MappedElement
+                element: BibliothequePlatform:application.bibliotheque.Auteur
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: BibliothequePlatform:application.bibliotheque.Auteur.title
+                    overriddenProperties: []
+                    deleted: false
+                  - name: auteur
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BibliothequePlatform:application.bibliotheque.Auteur.auteur
+                    overriddenProperties: []
+                    deleted: false
+                  - name: entityScreen
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BibliothequePlatform:application.bibliotheque.Auteur.entityScreen
+                    subMappedElements:
+                      - name: title
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BibliothequePlatform:application.bibliotheque.Auteur.entityScreen.title
+                        subMappedElements:
+                          - name: title
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Auteur.entityScreen.title.title
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: style
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BibliothequePlatform:application.bibliotheque.Auteur.entityScreen.style
+                        subMappedElements:
+                          - name: value
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Auteur.entityScreen.style.value
+                            subMappedElements:
+                              - name: padding
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Auteur.entityScreen.style.value.padding
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: children
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BibliothequePlatform:application.bibliotheque.Auteur.entityScreen.children
+                        subMappedElements:
+                          - name: selected
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Auteur.entityScreen.children.selected
+                            subMappedElements:
+                              - name: type
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Auteur.entityScreen.children.selected.type
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: value
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Auteur.entityScreen.children.selected.value
+                                subMappedElements:
+                                  - name: calcul
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BibliothequePlatform:application.bibliotheque.Auteur.entityScreen.children.selected.value.calcul
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                          - name: screen
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Auteur.entityScreen.children.screen
+                            subMappedElements:
+                              - name: selected
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Auteur.entityScreen.children.screen.selected
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: onChange
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Auteur.entityScreen.children.screen.onChange
+                                subMappedElements:
+                                  - name: ecrire
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BibliothequePlatform:application.bibliotheque.Auteur.entityScreen.children.screen.onChange.ecrire
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: Livres
+                instanceOf: Mapping:MappedElement
+                element: BibliothequePlatform:application.bibliotheque.Livres
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: BibliothequePlatform:application.bibliotheque.Livres.title
+                    overriddenProperties: []
+                    deleted: false
+                  - name: entityScreen
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BibliothequePlatform:application.bibliotheque.Livres.entityScreen
+                    subMappedElements:
+                      - name: title
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BibliothequePlatform:application.bibliotheque.Livres.entityScreen.title
+                        subMappedElements:
+                          - name: title
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Livres.entityScreen.title.title
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: style
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BibliothequePlatform:application.bibliotheque.Livres.entityScreen.style
+                        subMappedElements:
+                          - name: value
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Livres.entityScreen.style.value
+                            subMappedElements:
+                              - name: padding
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Livres.entityScreen.style.value.padding
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: children
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BibliothequePlatform:application.bibliotheque.Livres.entityScreen.children
+                        subMappedElements:
+                          - name: selected
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Livres.entityScreen.children.selected
+                            subMappedElements:
+                              - name: type
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Livres.entityScreen.children.selected.type
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                          - name: screen
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Livres.entityScreen.children.screen
+                            subMappedElements:
+                              - name: selected
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Livres.entityScreen.children.screen.selected
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: onChange
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Livres.entityScreen.children.screen.onChange
+                                subMappedElements:
+                                  - name: ecrire
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BibliothequePlatform:application.bibliotheque.Livres.entityScreen.children.screen.onChange.ecrire
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: Livre
+                instanceOf: Mapping:MappedElement
+                element: BibliothequePlatform:application.bibliotheque.Livre
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: BibliothequePlatform:application.bibliotheque.Livre.title
+                    overriddenProperties: []
+                    deleted: false
+                  - name: livre
+                    instanceOf: Mapping:MappedElement
+                    element: BibliothequePlatform:application.bibliotheque.Livre.livre
+                    overriddenProperties: []
+                    deleted: false
+                  - name: entityScreen
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BibliothequePlatform:application.bibliotheque.Livre.entityScreen
+                    subMappedElements:
+                      - name: title
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BibliothequePlatform:application.bibliotheque.Livre.entityScreen.title
+                        subMappedElements:
+                          - name: title
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Livre.entityScreen.title.title
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: style
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BibliothequePlatform:application.bibliotheque.Livre.entityScreen.style
+                        subMappedElements:
+                          - name: value
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Livre.entityScreen.style.value
+                            subMappedElements:
+                              - name: padding
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Livre.entityScreen.style.value.padding
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: children
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BibliothequePlatform:application.bibliotheque.Livre.entityScreen.children
+                        subMappedElements:
+                          - name: selected
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Livre.entityScreen.children.selected
+                            subMappedElements:
+                              - name: type
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Livre.entityScreen.children.selected.type
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: value
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Livre.entityScreen.children.selected.value
+                                subMappedElements:
+                                  - name: calcul
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BibliothequePlatform:application.bibliotheque.Livre.entityScreen.children.selected.value.calcul
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                          - name: screen
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Livre.entityScreen.children.screen
+                            subMappedElements:
+                              - name: selected
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Livre.entityScreen.children.screen.selected
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: onChange
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Livre.entityScreen.children.screen.onChange
+                                subMappedElements:
+                                  - name: ecrire
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BibliothequePlatform:application.bibliotheque.Livre.entityScreen.children.screen.onChange.ecrire
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: Lecteurs
+                instanceOf: Mapping:MappedElement
+                element: BibliothequePlatform:application.bibliotheque.Lecteurs
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BibliothequePlatform:application.bibliotheque.Lecteurs.title
+                    overriddenProperties: []
+                    deleted: false
+                  - name: entityScreen
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BibliothequePlatform:application.bibliotheque.Lecteurs.entityScreen
+                    subMappedElements:
+                      - name: title
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BibliothequePlatform:application.bibliotheque.Lecteurs.entityScreen.title
+                        subMappedElements:
+                          - name: title
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Lecteurs.entityScreen.title.title
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: style
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BibliothequePlatform:application.bibliotheque.Lecteurs.entityScreen.style
+                        subMappedElements:
+                          - name: value
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Lecteurs.entityScreen.style.value
+                            subMappedElements:
+                              - name: padding
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Lecteurs.entityScreen.style.value.padding
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: children
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BibliothequePlatform:application.bibliotheque.Lecteurs.entityScreen.children
+                        subMappedElements:
+                          - name: selected
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Lecteurs.entityScreen.children.selected
+                            subMappedElements:
+                              - name: type
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Lecteurs.entityScreen.children.selected.type
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                          - name: screen
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Lecteurs.entityScreen.children.screen
+                            subMappedElements:
+                              - name: selected
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Lecteurs.entityScreen.children.screen.selected
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: onChange
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Lecteurs.entityScreen.children.screen.onChange
+                                subMappedElements:
+                                  - name: ecrire
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BibliothequePlatform:application.bibliotheque.Lecteurs.entityScreen.children.screen.onChange.ecrire
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: Lecteur
+                instanceOf: Mapping:MappedElement
+                element: BibliothequePlatform:application.bibliotheque.Lecteur
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BibliothequePlatform:application.bibliotheque.Lecteur.title
+                    overriddenProperties: []
+                    deleted: false
+                  - name: lecteur
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BibliothequePlatform:application.bibliotheque.Lecteur.lecteur
+                    overriddenProperties: []
+                    deleted: false
+                  - name: entityScreen
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BibliothequePlatform:application.bibliotheque.Lecteur.entityScreen
+                    subMappedElements:
+                      - name: title
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BibliothequePlatform:application.bibliotheque.Lecteur.entityScreen.title
+                        subMappedElements:
+                          - name: title
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Lecteur.entityScreen.title.title
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: style
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BibliothequePlatform:application.bibliotheque.Lecteur.entityScreen.style
+                        subMappedElements:
+                          - name: value
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Lecteur.entityScreen.style.value
+                            subMappedElements:
+                              - name: padding
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Lecteur.entityScreen.style.value.padding
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: children
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BibliothequePlatform:application.bibliotheque.Lecteur.entityScreen.children
+                        subMappedElements:
+                          - name: selected
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Lecteur.entityScreen.children.selected
+                            subMappedElements:
+                              - name: type
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Lecteur.entityScreen.children.selected.type
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: value
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Lecteur.entityScreen.children.selected.value
+                                subMappedElements:
+                                  - name: calcul
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BibliothequePlatform:application.bibliotheque.Lecteur.entityScreen.children.selected.value.calcul
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                          - name: screen
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BibliothequePlatform:application.bibliotheque.Lecteur.entityScreen.children.screen
+                            subMappedElements:
+                              - name: selected
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Lecteur.entityScreen.children.screen.selected
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: onChange
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BibliothequePlatform:application.bibliotheque.Lecteur.entityScreen.children.screen.onChange
+                                subMappedElements:
+                                  - name: ecrire
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BibliothequePlatform:application.bibliotheque.Lecteur.entityScreen.children.screen.onChange.ecrire
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: AuteurMenu
+                instanceOf: Mapping:MappedElement
+                element: BibliothequePlatform:application.bibliotheque.AuteurMenu
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BibliothequePlatform:application.bibliotheque.AuteurMenu.title
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: LivreMenu
+                instanceOf: Mapping:MappedElement
+                element: BibliothequePlatform:application.bibliotheque.LivreMenu
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BibliothequePlatform:application.bibliotheque.LivreMenu.title
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: LecteurMenu
+                instanceOf: Mapping:MappedElement
+                element: BibliothequePlatform:application.bibliotheque.LecteurMenu
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BibliothequePlatform:application.bibliotheque.LecteurMenu.title
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+            overriddenProperties: []
+            deleted: false
         overriddenOrders: []
       - name: AuteurList
         instanceOf: Platform:component.Composition
@@ -5148,210 +5494,452 @@ elements:
           instanceOf: Platform:I18nString
           en: Bibliotheque
           fr: Bibliotheque
-        buttons:
+        routes:
+          - name: Auteurs
+            instanceOf: Platform:Route
+            title:
+              name: title
+              instanceOf: Platform:I18nString
+              en: Auteurs
+              fr: Auteurs
+            page:
+              name: entityScreen
+              instanceOf: Platform:component.ComponentInstance
+              component: PlatformComponents:layout.Page
+              values:
+                - name: title
+                  instanceOf: Platform:component.I18nTextValue
+                  property: PlatformComponents:layout.Page.title
+                  value:
+                    name: title
+                    instanceOf: Platform:I18nString
+                    en: Auteurs
+                    fr: Auteurs
+                - name: style
+                  instanceOf: Platform:component.StyleValue
+                  property: PlatformComponents:layout.Page.style
+                  value:
+                    name: value
+                    instanceOf: Platform:Style
+                    padding:
+                      name: padding
+                      instanceOf: Platform:Sides
+                      all: 0
+                - name: children
+                  instanceOf: Platform:component.ZoneValue
+                  property: PlatformComponents:layout.Page.children
+                  children:
+                    - name: selected
+                      instanceOf: Platform:component.ComponentInstance
+                      component: PlatformComponents:data.State
+                      values:
+                        - name: type
+                          instanceOf: Platform:component.ElementValue
+                          property: PlatformComponents:data.State.type
+                          value:
+                            - Bibliotheque:Auteur
+                    - name: screen
+                      instanceOf: Platform:component.ComponentInstance
+                      component: BibliothequePlatform:application.AuteurScreen
+                      values:
+                        - name: selected
+                          instanceOf: Platform:component.DocumentsValue
+                          property: >-
+                            BibliothequePlatform:application.AuteurScreen.selected
+                          source: >-
+                            BibliothequePlatform:application.bibliotheque.Auteurs.entityScreen.children.selected
+                        - name: onChange
+                          instanceOf: Platform:component.EventValue
+                          property: >-
+                            BibliothequePlatform:application.AuteurScreen.onChange
+                          actions:
+                            - name: ecrire
+                              instanceOf: Platform:actions.SetState
+                              state: >-
+                                BibliothequePlatform:application.bibliotheque.Auteurs.entityScreen.children.selected
           - name: Auteur
-            instanceOf: Platform:ModuleButton
-            path: /bibliotheque/auteurs
+            instanceOf: Platform:Route
             title:
               name: title
               instanceOf: Platform:I18nString
               en: Auteur
               fr: Auteur
+            params:
+              - name: auteur
+                instanceOf: Platform:RouteParam
+                type: Core:String
+            page:
+              name: entityScreen
+              instanceOf: Platform:component.ComponentInstance
+              component: PlatformComponents:layout.Page
+              values:
+                - name: title
+                  instanceOf: Platform:component.I18nTextValue
+                  property: PlatformComponents:layout.Page.title
+                  value:
+                    name: title
+                    instanceOf: Platform:I18nString
+                    en: Auteurs
+                    fr: Auteurs
+                - name: style
+                  instanceOf: Platform:component.StyleValue
+                  property: PlatformComponents:layout.Page.style
+                  value:
+                    name: value
+                    instanceOf: Platform:Style
+                    padding:
+                      name: padding
+                      instanceOf: Platform:Sides
+                      all: 0
+                - name: children
+                  instanceOf: Platform:component.ZoneValue
+                  property: PlatformComponents:layout.Page.children
+                  children:
+                    - name: selected
+                      instanceOf: Platform:component.ComponentInstance
+                      component: PlatformComponents:data.State
+                      values:
+                        - name: type
+                          instanceOf: Platform:component.ElementValue
+                          property: PlatformComponents:data.State.type
+                          value:
+                            - Bibliotheque:Auteur
+                        - name: value
+                          instanceOf: Platform:component.DocumentsValue
+                          property: PlatformComponents:data.State.value
+                          expression:
+                            name: calcul
+                            instanceOf: Platform:Expression
+                            compute: >
+                              export default (scope, docs) => docs.find((doc) =>
+                              String(doc._id) === String(scope.auteur))
+                    - name: screen
+                      instanceOf: Platform:component.ComponentInstance
+                      component: BibliothequePlatform:application.AuteurScreen
+                      values:
+                        - name: selected
+                          instanceOf: Platform:component.DocumentsValue
+                          property: >-
+                            BibliothequePlatform:application.AuteurScreen.selected
+                          source: >-
+                            BibliothequePlatform:application.bibliotheque.Auteur.entityScreen.children.selected
+                        - name: onChange
+                          instanceOf: Platform:component.EventValue
+                          property: >-
+                            BibliothequePlatform:application.AuteurScreen.onChange
+                          actions:
+                            - name: ecrire
+                              instanceOf: Platform:actions.SetState
+                              state: >-
+                                BibliothequePlatform:application.bibliotheque.Auteur.entityScreen.children.selected
+          - name: Livres
+            instanceOf: Platform:Route
+            title:
+              name: title
+              instanceOf: Platform:I18nString
+              en: Livres
+              fr: Livres
+            page:
+              name: entityScreen
+              instanceOf: Platform:component.ComponentInstance
+              component: PlatformComponents:layout.Page
+              values:
+                - name: title
+                  instanceOf: Platform:component.I18nTextValue
+                  property: PlatformComponents:layout.Page.title
+                  value:
+                    name: title
+                    instanceOf: Platform:I18nString
+                    en: Livres
+                    fr: Livres
+                - name: style
+                  instanceOf: Platform:component.StyleValue
+                  property: PlatformComponents:layout.Page.style
+                  value:
+                    name: value
+                    instanceOf: Platform:Style
+                    padding:
+                      name: padding
+                      instanceOf: Platform:Sides
+                      all: 0
+                - name: children
+                  instanceOf: Platform:component.ZoneValue
+                  property: PlatformComponents:layout.Page.children
+                  children:
+                    - name: selected
+                      instanceOf: Platform:component.ComponentInstance
+                      component: PlatformComponents:data.State
+                      values:
+                        - name: type
+                          instanceOf: Platform:component.ElementValue
+                          property: PlatformComponents:data.State.type
+                          value:
+                            - Bibliotheque:Livre
+                    - name: screen
+                      instanceOf: Platform:component.ComponentInstance
+                      component: BibliothequePlatform:application.LivreScreen
+                      values:
+                        - name: selected
+                          instanceOf: Platform:component.DocumentsValue
+                          property: >-
+                            BibliothequePlatform:application.LivreScreen.selected
+                          source: >-
+                            BibliothequePlatform:application.bibliotheque.Livres.entityScreen.children.selected
+                        - name: onChange
+                          instanceOf: Platform:component.EventValue
+                          property: >-
+                            BibliothequePlatform:application.LivreScreen.onChange
+                          actions:
+                            - name: ecrire
+                              instanceOf: Platform:actions.SetState
+                              state: >-
+                                BibliothequePlatform:application.bibliotheque.Livres.entityScreen.children.selected
           - name: Livre
-            instanceOf: Platform:ModuleButton
-            path: /bibliotheque/livres
+            instanceOf: Platform:Route
             title:
               name: title
               instanceOf: Platform:I18nString
               en: Livre
               fr: Livre
+            params:
+              - name: livre
+                instanceOf: Platform:RouteParam
+                type: Core:String
+            page:
+              name: entityScreen
+              instanceOf: Platform:component.ComponentInstance
+              component: PlatformComponents:layout.Page
+              values:
+                - name: title
+                  instanceOf: Platform:component.I18nTextValue
+                  property: PlatformComponents:layout.Page.title
+                  value:
+                    name: title
+                    instanceOf: Platform:I18nString
+                    en: Livres
+                    fr: Livres
+                - name: style
+                  instanceOf: Platform:component.StyleValue
+                  property: PlatformComponents:layout.Page.style
+                  value:
+                    name: value
+                    instanceOf: Platform:Style
+                    padding:
+                      name: padding
+                      instanceOf: Platform:Sides
+                      all: 0
+                - name: children
+                  instanceOf: Platform:component.ZoneValue
+                  property: PlatformComponents:layout.Page.children
+                  children:
+                    - name: selected
+                      instanceOf: Platform:component.ComponentInstance
+                      component: PlatformComponents:data.State
+                      values:
+                        - name: type
+                          instanceOf: Platform:component.ElementValue
+                          property: PlatformComponents:data.State.type
+                          value:
+                            - Bibliotheque:Livre
+                        - name: value
+                          instanceOf: Platform:component.DocumentsValue
+                          property: PlatformComponents:data.State.value
+                          expression:
+                            name: calcul
+                            instanceOf: Platform:Expression
+                            compute: >
+                              export default (scope, docs) => docs.find((doc) =>
+                              String(doc._id) === String(scope.livre))
+                    - name: screen
+                      instanceOf: Platform:component.ComponentInstance
+                      component: BibliothequePlatform:application.LivreScreen
+                      values:
+                        - name: selected
+                          instanceOf: Platform:component.DocumentsValue
+                          property: >-
+                            BibliothequePlatform:application.LivreScreen.selected
+                          source: >-
+                            BibliothequePlatform:application.bibliotheque.Livre.entityScreen.children.selected
+                        - name: onChange
+                          instanceOf: Platform:component.EventValue
+                          property: >-
+                            BibliothequePlatform:application.LivreScreen.onChange
+                          actions:
+                            - name: ecrire
+                              instanceOf: Platform:actions.SetState
+                              state: >-
+                                BibliothequePlatform:application.bibliotheque.Livre.entityScreen.children.selected
+          - name: Lecteurs
+            instanceOf: Platform:Route
+            title:
+              name: title
+              instanceOf: Platform:I18nString
+              en: Lecteurs
+              fr: Lecteurs
+            page:
+              name: entityScreen
+              instanceOf: Platform:component.ComponentInstance
+              component: PlatformComponents:layout.Page
+              values:
+                - name: title
+                  instanceOf: Platform:component.I18nTextValue
+                  property: PlatformComponents:layout.Page.title
+                  value:
+                    name: title
+                    instanceOf: Platform:I18nString
+                    en: Lecteurs
+                    fr: Lecteurs
+                - name: style
+                  instanceOf: Platform:component.StyleValue
+                  property: PlatformComponents:layout.Page.style
+                  value:
+                    name: value
+                    instanceOf: Platform:Style
+                    padding:
+                      name: padding
+                      instanceOf: Platform:Sides
+                      all: 0
+                - name: children
+                  instanceOf: Platform:component.ZoneValue
+                  property: PlatformComponents:layout.Page.children
+                  children:
+                    - name: selected
+                      instanceOf: Platform:component.ComponentInstance
+                      component: PlatformComponents:data.State
+                      values:
+                        - name: type
+                          instanceOf: Platform:component.ElementValue
+                          property: PlatformComponents:data.State.type
+                          value:
+                            - Bibliotheque:Lecteur
+                    - name: screen
+                      instanceOf: Platform:component.ComponentInstance
+                      component: BibliothequePlatform:application.LecteurScreen
+                      values:
+                        - name: selected
+                          instanceOf: Platform:component.DocumentsValue
+                          property: >-
+                            BibliothequePlatform:application.LecteurScreen.selected
+                          source: >-
+                            BibliothequePlatform:application.bibliotheque.Lecteurs.entityScreen.children.selected
+                        - name: onChange
+                          instanceOf: Platform:component.EventValue
+                          property: >-
+                            BibliothequePlatform:application.LecteurScreen.onChange
+                          actions:
+                            - name: ecrire
+                              instanceOf: Platform:actions.SetState
+                              state: >-
+                                BibliothequePlatform:application.bibliotheque.Lecteurs.entityScreen.children.selected
           - name: Lecteur
-            instanceOf: Platform:ModuleButton
-            path: /bibliotheque/lecteurs
+            instanceOf: Platform:Route
             title:
               name: title
               instanceOf: Platform:I18nString
               en: Lecteur
               fr: Lecteur
-        route:
-          name: route
-          instanceOf: Platform:Route
-          path: /bibliotheque
-          children:
-            - name: Auteur
-              instanceOf: Platform:Route
-              path: auteurs
-              page:
-                name: entityScreen
-                instanceOf: Platform:component.ComponentInstance
-                component: PlatformComponents:layout.Page
-                values:
-                  - name: title
-                    instanceOf: Platform:component.I18nTextValue
-                    property: PlatformComponents:layout.Page.title
-                    value:
-                      name: title
-                      instanceOf: Platform:I18nString
-                      en: Auteurs
-                      fr: Auteurs
-                  - name: style
-                    instanceOf: Platform:component.StyleValue
-                    property: PlatformComponents:layout.Page.style
-                    value:
-                      name: value
-                      instanceOf: Platform:Style
-                      padding:
-                        name: padding
-                        instanceOf: Platform:Sides
-                        all: 0
-                  - name: children
-                    instanceOf: Platform:component.ZoneValue
-                    property: PlatformComponents:layout.Page.children
-                    children:
-                      - name: selected
-                        instanceOf: Platform:component.ComponentInstance
-                        component: PlatformComponents:data.State
-                        values:
-                          - name: type
-                            instanceOf: Platform:component.ElementValue
-                            property: PlatformComponents:data.State.type
-                            value:
-                              - Bibliotheque:Auteur
-                      - name: screen
-                        instanceOf: Platform:component.ComponentInstance
-                        component: BibliothequePlatform:application.AuteurScreen
-                        values:
-                          - name: selected
-                            instanceOf: Platform:component.DocumentsValue
-                            property: >-
-                              BibliothequePlatform:application.AuteurScreen.selected
-                            source: >-
-                              BibliothequePlatform:application.bibliotheque.route.Auteur.entityScreen.children.selected
-                          - name: onChange
-                            instanceOf: Platform:component.EventValue
-                            property: >-
-                              BibliothequePlatform:application.AuteurScreen.onChange
-                            actions:
-                              - name: ecrire
-                                instanceOf: Platform:actions.SetState
-                                state: >-
-                                  BibliothequePlatform:application.bibliotheque.route.Auteur.entityScreen.children.selected
-            - name: Livre
-              instanceOf: Platform:Route
-              path: livres
-              page:
-                name: entityScreen
-                instanceOf: Platform:component.ComponentInstance
-                component: PlatformComponents:layout.Page
-                values:
-                  - name: title
-                    instanceOf: Platform:component.I18nTextValue
-                    property: PlatformComponents:layout.Page.title
-                    value:
-                      name: title
-                      instanceOf: Platform:I18nString
-                      en: Livres
-                      fr: Livres
-                  - name: style
-                    instanceOf: Platform:component.StyleValue
-                    property: PlatformComponents:layout.Page.style
-                    value:
-                      name: value
-                      instanceOf: Platform:Style
-                      padding:
-                        name: padding
-                        instanceOf: Platform:Sides
-                        all: 0
-                  - name: children
-                    instanceOf: Platform:component.ZoneValue
-                    property: PlatformComponents:layout.Page.children
-                    children:
-                      - name: selected
-                        instanceOf: Platform:component.ComponentInstance
-                        component: PlatformComponents:data.State
-                        values:
-                          - name: type
-                            instanceOf: Platform:component.ElementValue
-                            property: PlatformComponents:data.State.type
-                            value:
-                              - Bibliotheque:Livre
-                      - name: screen
-                        instanceOf: Platform:component.ComponentInstance
-                        component: BibliothequePlatform:application.LivreScreen
-                        values:
-                          - name: selected
-                            instanceOf: Platform:component.DocumentsValue
-                            property: >-
-                              BibliothequePlatform:application.LivreScreen.selected
-                            source: >-
-                              BibliothequePlatform:application.bibliotheque.route.Livre.entityScreen.children.selected
-                          - name: onChange
-                            instanceOf: Platform:component.EventValue
-                            property: >-
-                              BibliothequePlatform:application.LivreScreen.onChange
-                            actions:
-                              - name: ecrire
-                                instanceOf: Platform:actions.SetState
-                                state: >-
-                                  BibliothequePlatform:application.bibliotheque.route.Livre.entityScreen.children.selected
-            - name: Lecteur
-              instanceOf: Platform:Route
-              path: lecteurs
-              page:
-                name: entityScreen
-                instanceOf: Platform:component.ComponentInstance
-                component: PlatformComponents:layout.Page
-                values:
-                  - name: title
-                    instanceOf: Platform:component.I18nTextValue
-                    property: PlatformComponents:layout.Page.title
-                    value:
-                      name: title
-                      instanceOf: Platform:I18nString
-                      en: Lecteurs
-                      fr: Lecteurs
-                  - name: style
-                    instanceOf: Platform:component.StyleValue
-                    property: PlatformComponents:layout.Page.style
-                    value:
-                      name: value
-                      instanceOf: Platform:Style
-                      padding:
-                        name: padding
-                        instanceOf: Platform:Sides
-                        all: 0
-                  - name: children
-                    instanceOf: Platform:component.ZoneValue
-                    property: PlatformComponents:layout.Page.children
-                    children:
-                      - name: selected
-                        instanceOf: Platform:component.ComponentInstance
-                        component: PlatformComponents:data.State
-                        values:
-                          - name: type
-                            instanceOf: Platform:component.ElementValue
-                            property: PlatformComponents:data.State.type
-                            value:
-                              - Bibliotheque:Lecteur
-                      - name: screen
-                        instanceOf: Platform:component.ComponentInstance
-                        component: BibliothequePlatform:application.LecteurScreen
-                        values:
-                          - name: selected
-                            instanceOf: Platform:component.DocumentsValue
-                            property: >-
-                              BibliothequePlatform:application.LecteurScreen.selected
-                            source: >-
-                              BibliothequePlatform:application.bibliotheque.route.Lecteur.entityScreen.children.selected
-                          - name: onChange
-                            instanceOf: Platform:component.EventValue
-                            property: >-
-                              BibliothequePlatform:application.LecteurScreen.onChange
-                            actions:
-                              - name: ecrire
-                                instanceOf: Platform:actions.SetState
-                                state: >-
-                                  BibliothequePlatform:application.bibliotheque.route.Lecteur.entityScreen.children.selected
+            params:
+              - name: lecteur
+                instanceOf: Platform:RouteParam
+                type: Core:String
+            page:
+              name: entityScreen
+              instanceOf: Platform:component.ComponentInstance
+              component: PlatformComponents:layout.Page
+              values:
+                - name: title
+                  instanceOf: Platform:component.I18nTextValue
+                  property: PlatformComponents:layout.Page.title
+                  value:
+                    name: title
+                    instanceOf: Platform:I18nString
+                    en: Lecteurs
+                    fr: Lecteurs
+                - name: style
+                  instanceOf: Platform:component.StyleValue
+                  property: PlatformComponents:layout.Page.style
+                  value:
+                    name: value
+                    instanceOf: Platform:Style
+                    padding:
+                      name: padding
+                      instanceOf: Platform:Sides
+                      all: 0
+                - name: children
+                  instanceOf: Platform:component.ZoneValue
+                  property: PlatformComponents:layout.Page.children
+                  children:
+                    - name: selected
+                      instanceOf: Platform:component.ComponentInstance
+                      component: PlatformComponents:data.State
+                      values:
+                        - name: type
+                          instanceOf: Platform:component.ElementValue
+                          property: PlatformComponents:data.State.type
+                          value:
+                            - Bibliotheque:Lecteur
+                        - name: value
+                          instanceOf: Platform:component.DocumentsValue
+                          property: PlatformComponents:data.State.value
+                          expression:
+                            name: calcul
+                            instanceOf: Platform:Expression
+                            compute: >
+                              export default (scope, docs) => docs.find((doc) =>
+                              String(doc._id) === String(scope.lecteur))
+                    - name: screen
+                      instanceOf: Platform:component.ComponentInstance
+                      component: BibliothequePlatform:application.LecteurScreen
+                      values:
+                        - name: selected
+                          instanceOf: Platform:component.DocumentsValue
+                          property: >-
+                            BibliothequePlatform:application.LecteurScreen.selected
+                          source: >-
+                            BibliothequePlatform:application.bibliotheque.Lecteur.entityScreen.children.selected
+                        - name: onChange
+                          instanceOf: Platform:component.EventValue
+                          property: >-
+                            BibliothequePlatform:application.LecteurScreen.onChange
+                          actions:
+                            - name: ecrire
+                              instanceOf: Platform:actions.SetState
+                              state: >-
+                                BibliothequePlatform:application.bibliotheque.Lecteur.entityScreen.children.selected
+        menu:
+          - name: AuteurMenu
+            instanceOf: Platform:MenuItem
+            route: BibliothequePlatform:application.bibliotheque.Auteurs
+            title:
+              name: title
+              instanceOf: Platform:I18nString
+              en: Auteur
+              fr: Auteur
+          - name: LivreMenu
+            instanceOf: Platform:MenuItem
+            route: BibliothequePlatform:application.bibliotheque.Livres
+            title:
+              name: title
+              instanceOf: Platform:I18nString
+              en: Livre
+              fr: Livre
+          - name: LecteurMenu
+            instanceOf: Platform:MenuItem
+            route: BibliothequePlatform:application.bibliotheque.Lecteurs
+            title:
+              name: title
+              instanceOf: Platform:I18nString
+              en: Lecteur
+              fr: Lecteur
+      - name: BibliothequeApplication
+        instanceOf: Platform:Application
+        title:
+          name: title
+          instanceOf: Platform:I18nString
+          en: Bibliotheque
+          fr: Bibliotheque
+        modules:
+          - BibliothequePlatform:application.bibliotheque
   - name: code
     instanceOf: Core:Package
     elements:
@@ -5793,19 +6381,22 @@ elements:
                   - name: BibliothequeModule__tsx
                     instanceOf: FileSystem:TypeScriptFile
                     text: >
-                      // The module bibliotheque of the application: its buttons
-                      and its routes.
+                      // The module bibliotheque of the application: its routes
+                      and its menu.
 
                       // Generated from the model: change the model, not this
                       file.
 
-                      import { Page, type ModuleProps } from
+                      import { Page, defineModule, defineRoute, menuItem } from
                       '@kogitec/core/client'
 
-                      import { useState } from 'react'
+                      import { useEffect, useMemo, useRef, useState } from
+                      'react'
 
                       import { Auteur, Lecteur, Livre } from
                       '../common/entities'
+
+                      import { useDocsByLabel } from './values'
 
                       import { AuteurScreen } from './AuteurScreen'
 
@@ -5814,12 +6405,12 @@ elements:
                       import { LivreScreen } from './LivreScreen'
 
 
-                      // The page of the route auteurs: it holds its states.
+                      // The page of the route Auteurs: it holds its states.
 
-                      const AuteurPage = () => {
+                      const AuteursPage = () => {
                         const [selected, setSelected] = useState<Auteur>()
                         return (
-                          <Page title='bibliotheque:bibliotheque.route.Auteur.entityScreen.title' style={{ padding: 0 }}>
+                          <Page title='bibliotheque:bibliotheque.Auteurs.entityScreen.title' style={{ padding: 0 }}>
                             <AuteurScreen
                               selected={selected}
                               onChange={async (value) => {
@@ -5830,12 +6421,51 @@ elements:
                       }
 
 
-                      // The page of the route livres: it holds its states.
+                      type AuteurPageScope = {
+                        auteur?: string
+                        selected?: Auteur
+                      }
 
-                      const LivrePage = () => {
+
+                      // The expressions of the model, as it writes them.
+
+                      const auteurSelectedValue = ((scope, docs) =>
+                      docs.find((doc) => String(doc._id) ===
+                      String(scope.auteur))) satisfies (scope: AuteurPageScope,
+                      docs: Auteur[]) => unknown
+
+
+                      // The page of the route Auteur: it holds its states.
+
+                      const AuteurPage = ({ auteur }: { auteur: string }) => {
+                        const auteurDocs = useDocsByLabel(Auteur)
+                        const selectedComputed = useMemo(() => auteurSelectedValue({ auteur }, auteurDocs), [auteur, auteurDocs])
+                        const [selected, setSelected] = useState<Auteur | undefined>(selectedComputed)
+                        const selectedWritten = useRef(JSON.stringify(selectedComputed))
+                        useEffect(() => {
+                          const content = JSON.stringify(selectedComputed)
+                          if (content === selectedWritten.current) return
+                          selectedWritten.current = content
+                          setSelected(selectedComputed)
+                        }, [selectedComputed])
+                        return (
+                          <Page title='bibliotheque:bibliotheque.Auteur.entityScreen.title' style={{ padding: 0 }}>
+                            <AuteurScreen
+                              selected={selected}
+                              onChange={async (value) => {
+                                setSelected(value)
+                              }} />
+                          </Page>
+                        )
+                      }
+
+
+                      // The page of the route Livres: it holds its states.
+
+                      const LivresPage = () => {
                         const [selected, setSelected] = useState<Livre>()
                         return (
-                          <Page title='bibliotheque:bibliotheque.route.Livre.entityScreen.title' style={{ padding: 0 }}>
+                          <Page title='bibliotheque:bibliotheque.Livres.entityScreen.title' style={{ padding: 0 }}>
                             <LivreScreen
                               selected={selected}
                               onChange={async (value) => {
@@ -5846,12 +6476,51 @@ elements:
                       }
 
 
-                      // The page of the route lecteurs: it holds its states.
+                      type LivrePageScope = {
+                        livre?: string
+                        selected?: Livre
+                      }
 
-                      const LecteurPage = () => {
+
+                      // The expressions of the model, as it writes them.
+
+                      const livreSelectedValue = ((scope, docs) =>
+                      docs.find((doc) => String(doc._id) ===
+                      String(scope.livre))) satisfies (scope: LivrePageScope,
+                      docs: Livre[]) => unknown
+
+
+                      // The page of the route Livre: it holds its states.
+
+                      const LivrePage = ({ livre }: { livre: string }) => {
+                        const livreDocs = useDocsByLabel(Livre)
+                        const selectedComputed = useMemo(() => livreSelectedValue({ livre }, livreDocs), [livre, livreDocs])
+                        const [selected, setSelected] = useState<Livre | undefined>(selectedComputed)
+                        const selectedWritten = useRef(JSON.stringify(selectedComputed))
+                        useEffect(() => {
+                          const content = JSON.stringify(selectedComputed)
+                          if (content === selectedWritten.current) return
+                          selectedWritten.current = content
+                          setSelected(selectedComputed)
+                        }, [selectedComputed])
+                        return (
+                          <Page title='bibliotheque:bibliotheque.Livre.entityScreen.title' style={{ padding: 0 }}>
+                            <LivreScreen
+                              selected={selected}
+                              onChange={async (value) => {
+                                setSelected(value)
+                              }} />
+                          </Page>
+                        )
+                      }
+
+
+                      // The page of the route Lecteurs: it holds its states.
+
+                      const LecteursPage = () => {
                         const [selected, setSelected] = useState<Lecteur>()
                         return (
-                          <Page title='bibliotheque:bibliotheque.route.Lecteur.entityScreen.title' style={{ padding: 0 }}>
+                          <Page title='bibliotheque:bibliotheque.Lecteurs.entityScreen.title' style={{ padding: 0 }}>
                             <LecteurScreen
                               selected={selected}
                               onChange={async (value) => {
@@ -5862,53 +6531,101 @@ elements:
                       }
 
 
-                      export const BibliothequeModule: ModuleProps = {
+                      type LecteurPageScope = {
+                        lecteur?: string
+                        selected?: Lecteur
+                      }
+
+
+                      // The expressions of the model, as it writes them.
+
+                      const lecteurSelectedValue = ((scope, docs) =>
+                      docs.find((doc) => String(doc._id) ===
+                      String(scope.lecteur))) satisfies (scope:
+                      LecteurPageScope, docs: Lecteur[]) => unknown
+
+
+                      // The page of the route Lecteur: it holds its states.
+
+                      const LecteurPage = ({ lecteur }: { lecteur: string }) =>
+                      {
+                        const lecteurDocs = useDocsByLabel(Lecteur)
+                        const selectedComputed = useMemo(() => lecteurSelectedValue({ lecteur }, lecteurDocs), [lecteur, lecteurDocs])
+                        const [selected, setSelected] = useState<Lecteur | undefined>(selectedComputed)
+                        const selectedWritten = useRef(JSON.stringify(selectedComputed))
+                        useEffect(() => {
+                          const content = JSON.stringify(selectedComputed)
+                          if (content === selectedWritten.current) return
+                          selectedWritten.current = content
+                          setSelected(selectedComputed)
+                        }, [selectedComputed])
+                        return (
+                          <Page title='bibliotheque:bibliotheque.Lecteur.entityScreen.title' style={{ padding: 0 }}>
+                            <LecteurScreen
+                              selected={selected}
+                              onChange={async (value) => {
+                                setSelected(value)
+                              }} />
+                          </Page>
+                        )
+                      }
+
+
+                      export const AuteursRoute = defineRoute({
+                        name: 'Auteurs',
+                        title: 'bibliotheque:bibliotheque.Auteurs.title',
+                        Component: AuteursPage
+                      })
+
+
+                      export const AuteurRoute = defineRoute({
+                        name: 'Auteur',
+                        title: 'bibliotheque:bibliotheque.Auteur.title',
+                        params: { auteur: 'string' },
+                        Component: AuteurPage
+                      })
+
+
+                      export const LivresRoute = defineRoute({
+                        name: 'Livres',
+                        title: 'bibliotheque:bibliotheque.Livres.title',
+                        Component: LivresPage
+                      })
+
+
+                      export const LivreRoute = defineRoute({
+                        name: 'Livre',
+                        title: 'bibliotheque:bibliotheque.Livre.title',
+                        params: { livre: 'string' },
+                        Component: LivrePage
+                      })
+
+
+                      export const LecteursRoute = defineRoute({
+                        name: 'Lecteurs',
+                        title: 'bibliotheque:bibliotheque.Lecteurs.title',
+                        Component: LecteursPage
+                      })
+
+
+                      export const LecteurRoute = defineRoute({
+                        name: 'Lecteur',
+                        title: 'bibliotheque:bibliotheque.Lecteur.title',
+                        params: { lecteur: 'string' },
+                        Component: LecteurPage
+                      })
+
+
+                      export const BibliothequeModule = defineModule({
                         name: 'bibliotheque',
                         title: 'bibliotheque:bibliotheque.title',
-                        buttons: [
-                          { title: 'bibliotheque:bibliotheque.Auteur.title', path: '/bibliotheque/auteurs' },
-                          { title: 'bibliotheque:bibliotheque.Livre.title', path: '/bibliotheque/livres' },
-                          { title: 'bibliotheque:bibliotheque.Lecteur.title', path: '/bibliotheque/lecteurs' }
-                        ],
-                        route: {
-                          path: 'bibliotheque',
-                          children: [
-                            {
-                              path: 'auteurs',
-                              children: [
-                                {
-                                  index: true,
-                                  element: (
-                                    <AuteurPage />
-                                  )
-                                }
-                              ]
-                            },
-                            {
-                              path: 'livres',
-                              children: [
-                                {
-                                  index: true,
-                                  element: (
-                                    <LivrePage />
-                                  )
-                                }
-                              ]
-                            },
-                            {
-                              path: 'lecteurs',
-                              children: [
-                                {
-                                  index: true,
-                                  element: (
-                                    <LecteurPage />
-                                  )
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      }
+                        routes: [AuteursRoute, AuteurRoute, LivresRoute, LivreRoute, LecteursRoute, LecteurRoute],
+                        menu: [
+                          menuItem(AuteursRoute, { title: 'bibliotheque:bibliotheque.AuteurMenu.title' }),
+                          menuItem(LivresRoute, { title: 'bibliotheque:bibliotheque.LivreMenu.title' }),
+                          menuItem(LecteursRoute, { title: 'bibliotheque:bibliotheque.LecteurMenu.title' })
+                        ]
+                      })
                   - name: AuteurScreen__tsx
                     instanceOf: FileSystem:TypeScriptFile
                     text: >
@@ -5931,7 +6648,8 @@ elements:
                       import { DocFieldControl, SchemaForm,
                       useDocSubscriptionResult } from '@kogitec/schema/client'
 
-                      import { useEffect, useMemo, useState } from 'react'
+                      import { useEffect, useMemo, useRef, useState } from
+                      'react'
 
 
                       export type AuteurScreenProps = {
@@ -5985,7 +6703,13 @@ elements:
                         const auteurs = useMemo(() => auteursValue({ selected }, auteurDocs), [selected, auteurDocs])
                         const auteurComputed = useMemo(() => auteurValue({ selected, auteurs }, auteurDocs), [selected, auteurs, auteurDocs])
                         const [auteur, setAuteur] = useState<Auteur | undefined>(auteurComputed)
-                        useEffect(() => setAuteur(auteurComputed), [auteurComputed])
+                        const auteurWritten = useRef(JSON.stringify(auteurComputed))
+                        useEffect(() => {
+                          const content = JSON.stringify(auteurComputed)
+                          if (content === auteurWritten.current) return
+                          auteurWritten.current = content
+                          setAuteur(auteurComputed)
+                        }, [auteurComputed])
                         const scope: AuteurScreenScope = { selected, auteurs, auteur }
                         return (
                           <Column gap={0}>
@@ -6148,7 +6872,8 @@ elements:
                       import { DocFieldControl, SchemaForm,
                       useDocSubscriptionResult } from '@kogitec/schema/client'
 
-                      import { useEffect, useMemo, useState } from 'react'
+                      import { useEffect, useMemo, useRef, useState } from
+                      'react'
 
 
                       export type LivreScreenProps = {
@@ -6225,7 +6950,13 @@ elements:
                         const auteurs = useMemo(() => auteursValue({ selected, livres }, auteurDocs), [selected, livres, auteurDocs])
                         const livreComputed = useMemo(() => livreValue({ selected, livres, auteurs }, livreDocs), [selected, livres, auteurs, livreDocs])
                         const [livre, setLivre] = useState<Livre | undefined>(livreComputed)
-                        useEffect(() => setLivre(livreComputed), [livreComputed])
+                        const livreWritten = useRef(JSON.stringify(livreComputed))
+                        useEffect(() => {
+                          const content = JSON.stringify(livreComputed)
+                          if (content === livreWritten.current) return
+                          livreWritten.current = content
+                          setLivre(livreComputed)
+                        }, [livreComputed])
                         const scope: LivreScreenScope = { selected, livres, auteurs, livre }
                         return (
                           <Column gap={0}>
@@ -6392,7 +7123,8 @@ elements:
                       import { DocFieldControl, SchemaForm,
                       useDocSubscriptionResult } from '@kogitec/schema/client'
 
-                      import { useEffect, useMemo, useState } from 'react'
+                      import { useEffect, useMemo, useRef, useState } from
+                      'react'
 
 
                       export type LecteurScreenProps = {
@@ -6446,7 +7178,13 @@ elements:
                         const lecteurs = useMemo(() => lecteursValue({ selected }, lecteurDocs), [selected, lecteurDocs])
                         const lecteurComputed = useMemo(() => lecteurValue({ selected, lecteurs }, lecteurDocs), [selected, lecteurs, lecteurDocs])
                         const [lecteur, setLecteur] = useState<Lecteur | undefined>(lecteurComputed)
-                        useEffect(() => setLecteur(lecteurComputed), [lecteurComputed])
+                        const lecteurWritten = useRef(JSON.stringify(lecteurComputed))
+                        useEffect(() => {
+                          const content = JSON.stringify(lecteurComputed)
+                          if (content === lecteurWritten.current) return
+                          lecteurWritten.current = content
+                          setLecteur(lecteurComputed)
+                        }, [lecteurComputed])
                         const scope: LecteurScreenScope = { selected, lecteurs, lecteur }
                         return (
                           <Column gap={0}>
@@ -6822,31 +7560,50 @@ elements:
                         fr: {
                           bibliotheque: {
                             bibliotheque: {
-                              route: {
-                                Auteur: {
-                                  entityScreen: {
-                                    title: 'Auteurs'
-                                  }
+                              Auteurs: {
+                                entityScreen: {
+                                  title: 'Auteurs'
                                 },
-                                Livre: {
-                                  entityScreen: {
-                                    title: 'Livres'
-                                  }
-                                },
-                                Lecteur: {
-                                  entityScreen: {
-                                    title: 'Lecteurs'
-                                  }
-                                }
+                                title: 'Auteurs'
                               },
-                              title: 'Bibliotheque',
                               Auteur: {
+                                entityScreen: {
+                                  title: 'Auteurs'
+                                },
                                 title: 'Auteur'
                               },
+                              Livres: {
+                                entityScreen: {
+                                  title: 'Livres'
+                                },
+                                title: 'Livres'
+                              },
                               Livre: {
+                                entityScreen: {
+                                  title: 'Livres'
+                                },
                                 title: 'Livre'
                               },
+                              Lecteurs: {
+                                entityScreen: {
+                                  title: 'Lecteurs'
+                                },
+                                title: 'Lecteurs'
+                              },
                               Lecteur: {
+                                entityScreen: {
+                                  title: 'Lecteurs'
+                                },
+                                title: 'Lecteur'
+                              },
+                              title: 'Bibliotheque',
+                              AuteurMenu: {
+                                title: 'Auteur'
+                              },
+                              LivreMenu: {
+                                title: 'Livre'
+                              },
+                              LecteurMenu: {
                                 title: 'Lecteur'
                               }
                             },
@@ -7152,31 +7909,50 @@ elements:
                         en: {
                           bibliotheque: {
                             bibliotheque: {
-                              route: {
-                                Auteur: {
-                                  entityScreen: {
-                                    title: 'Auteurs'
-                                  }
+                              Auteurs: {
+                                entityScreen: {
+                                  title: 'Auteurs'
                                 },
-                                Livre: {
-                                  entityScreen: {
-                                    title: 'Livres'
-                                  }
-                                },
-                                Lecteur: {
-                                  entityScreen: {
-                                    title: 'Lecteurs'
-                                  }
-                                }
+                                title: 'Auteurs'
                               },
-                              title: 'Bibliotheque',
                               Auteur: {
+                                entityScreen: {
+                                  title: 'Auteurs'
+                                },
                                 title: 'Auteur'
                               },
+                              Livres: {
+                                entityScreen: {
+                                  title: 'Livres'
+                                },
+                                title: 'Livres'
+                              },
                               Livre: {
+                                entityScreen: {
+                                  title: 'Livres'
+                                },
                                 title: 'Livre'
                               },
+                              Lecteurs: {
+                                entityScreen: {
+                                  title: 'Lecteurs'
+                                },
+                                title: 'Lecteurs'
+                              },
                               Lecteur: {
+                                entityScreen: {
+                                  title: 'Lecteurs'
+                                },
+                                title: 'Lecteur'
+                              },
+                              title: 'Bibliotheque',
+                              AuteurMenu: {
+                                title: 'Auteur'
+                              },
+                              LivreMenu: {
+                                title: 'Livre'
+                              },
+                              LecteurMenu: {
                                 title: 'Lecteur'
                               }
                             },
@@ -7725,5 +8501,5 @@ depends:
   - Platform
   - FileSystem
   - PlatformComponents
-  - metaltura/platform/EntitiesToPlatform@v2.0.1
-  - metaltura/platform/PlatformToCode@v2.0.1
+  - metaltura/platform/EntitiesToPlatform@PLAT-1324-routes
+  - metaltura/platform/PlatformToCode@PLAT-1324-routes

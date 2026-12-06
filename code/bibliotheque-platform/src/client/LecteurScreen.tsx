@@ -5,7 +5,7 @@ import { LecteurList } from './LecteurList'
 import { asText, deleteDocument, holds, saveDocument, useDocServices, useDocsByLabel } from './values'
 import { Button, Column, FormLayout, Grid, Row, Section, Text, Toolbar } from '@kogitec/core/client'
 import { DocFieldControl, SchemaForm, useDocSubscriptionResult } from '@kogitec/schema/client'
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 
 export type LecteurScreenProps = {
   selected?: Lecteur
@@ -36,7 +36,13 @@ export const LecteurScreen = ({ selected, onChange }: LecteurScreenProps) => {
   const lecteurs = useMemo(() => lecteursValue({ selected }, lecteurDocs), [selected, lecteurDocs])
   const lecteurComputed = useMemo(() => lecteurValue({ selected, lecteurs }, lecteurDocs), [selected, lecteurs, lecteurDocs])
   const [lecteur, setLecteur] = useState<Lecteur | undefined>(lecteurComputed)
-  useEffect(() => setLecteur(lecteurComputed), [lecteurComputed])
+  const lecteurWritten = useRef(JSON.stringify(lecteurComputed))
+  useEffect(() => {
+    const content = JSON.stringify(lecteurComputed)
+    if (content === lecteurWritten.current) return
+    lecteurWritten.current = content
+    setLecteur(lecteurComputed)
+  }, [lecteurComputed])
   const scope: LecteurScreenScope = { selected, lecteurs, lecteur }
   return (
     <Column gap={0}>

@@ -5,7 +5,7 @@ import { CommandeList } from './CommandeList'
 import { asText, deleteDocument, holds, saveDocument, useDocServices, useDocsByLabel } from './values'
 import { Button, Column, FormLayout, Grid, Row, Section, Text, Toolbar } from '@kogitec/core/client'
 import { DocFieldControl, SchemaForm, useDocSubscriptionResult } from '@kogitec/schema/client'
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 
 export type CommandeScreenProps = {
   selected?: Commande
@@ -44,7 +44,13 @@ export const CommandeScreen = ({ selected, onChange }: CommandeScreenProps) => {
   const clients = useMemo(() => clientsValue({ selected, commandes }, clientDocs), [selected, commandes, clientDocs])
   const commandeComputed = useMemo(() => commandeValue({ selected, commandes, clients }, commandeDocs), [selected, commandes, clients, commandeDocs])
   const [commande, setCommande] = useState<Commande | undefined>(commandeComputed)
-  useEffect(() => setCommande(commandeComputed), [commandeComputed])
+  const commandeWritten = useRef(JSON.stringify(commandeComputed))
+  useEffect(() => {
+    const content = JSON.stringify(commandeComputed)
+    if (content === commandeWritten.current) return
+    commandeWritten.current = content
+    setCommande(commandeComputed)
+  }, [commandeComputed])
   const scope: CommandeScreenScope = { selected, commandes, clients, commande }
   return (
     <Column gap={0}>

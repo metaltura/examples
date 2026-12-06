@@ -5,7 +5,7 @@ import { LivreList } from './LivreList'
 import { asText, deleteDocument, holds, saveDocument, useDocServices, useDocsByLabel } from './values'
 import { Button, Column, FormLayout, Grid, Row, Section, Text, Toolbar } from '@kogitec/core/client'
 import { DocFieldControl, SchemaForm, useDocSubscriptionResult } from '@kogitec/schema/client'
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 
 export type LivreScreenProps = {
   selected?: Livre
@@ -42,7 +42,13 @@ export const LivreScreen = ({ selected, onChange }: LivreScreenProps) => {
   const auteurs = useMemo(() => auteursValue({ selected, livres }, auteurDocs), [selected, livres, auteurDocs])
   const livreComputed = useMemo(() => livreValue({ selected, livres, auteurs }, livreDocs), [selected, livres, auteurs, livreDocs])
   const [livre, setLivre] = useState<Livre | undefined>(livreComputed)
-  useEffect(() => setLivre(livreComputed), [livreComputed])
+  const livreWritten = useRef(JSON.stringify(livreComputed))
+  useEffect(() => {
+    const content = JSON.stringify(livreComputed)
+    if (content === livreWritten.current) return
+    livreWritten.current = content
+    setLivre(livreComputed)
+  }, [livreComputed])
   const scope: LivreScreenScope = { selected, livres, auteurs, livre }
   return (
     <Column gap={0}>

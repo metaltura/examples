@@ -5,7 +5,7 @@ import { LigneDeCommandeList } from './LigneDeCommandeList'
 import { asText, deleteDocument, holds, saveDocument, useDocServices, useDocsByLabel } from './values'
 import { Button, Column, FormLayout, Grid, Row, Section, Text, Toolbar } from '@kogitec/core/client'
 import { DocFieldControl, SchemaForm, useDocSubscriptionResult } from '@kogitec/schema/client'
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 
 export type LigneDeCommandeScreenProps = {
   selected?: LigneDeCommande
@@ -37,7 +37,13 @@ export const LigneDeCommandeScreen = ({ selected, onChange }: LigneDeCommandeScr
   const ligneDeCommandes = useMemo(() => ligneDeCommandesValue({ selected }, ligneDeCommandeDocs), [selected, ligneDeCommandeDocs])
   const ligneDeCommandeComputed = useMemo(() => ligneDeCommandeValue({ selected, ligneDeCommandes }, ligneDeCommandeDocs), [selected, ligneDeCommandes, ligneDeCommandeDocs])
   const [ligneDeCommande, setLigneDeCommande] = useState<LigneDeCommande | undefined>(ligneDeCommandeComputed)
-  useEffect(() => setLigneDeCommande(ligneDeCommandeComputed), [ligneDeCommandeComputed])
+  const ligneDeCommandeWritten = useRef(JSON.stringify(ligneDeCommandeComputed))
+  useEffect(() => {
+    const content = JSON.stringify(ligneDeCommandeComputed)
+    if (content === ligneDeCommandeWritten.current) return
+    ligneDeCommandeWritten.current = content
+    setLigneDeCommande(ligneDeCommandeComputed)
+  }, [ligneDeCommandeComputed])
   const scope: LigneDeCommandeScreenScope = { selected, ligneDeCommandes, ligneDeCommande }
   return (
     <Column gap={0}>
