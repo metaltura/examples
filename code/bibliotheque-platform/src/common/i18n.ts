@@ -4,31 +4,50 @@ export const resources = {
   fr: {
     bibliotheque: {
       bibliotheque: {
-        route: {
-          Auteur: {
-            entityScreen: {
-              title: 'Auteurs'
-            }
+        Auteurs: {
+          entityScreen: {
+            title: 'Auteurs'
           },
-          Livre: {
-            entityScreen: {
-              title: 'Livres'
-            }
-          },
-          Lecteur: {
-            entityScreen: {
-              title: 'Lecteurs'
-            }
-          }
+          title: 'Auteurs'
         },
-        title: 'Bibliotheque',
         Auteur: {
+          entityScreen: {
+            title: 'Auteurs'
+          },
           title: 'Auteur'
         },
+        Livres: {
+          entityScreen: {
+            title: 'Livres'
+          },
+          title: 'Livres'
+        },
         Livre: {
+          entityScreen: {
+            title: 'Livres'
+          },
           title: 'Livre'
         },
+        Lecteurs: {
+          entityScreen: {
+            title: 'Lecteurs'
+          },
+          title: 'Lecteurs'
+        },
         Lecteur: {
+          entityScreen: {
+            title: 'Lecteurs'
+          },
+          title: 'Lecteur'
+        },
+        title: 'Bibliotheque',
+        AuteurMenu: {
+          title: 'Auteur'
+        },
+        LivreMenu: {
+          title: 'Livre'
+        },
+        LecteurMenu: {
           title: 'Lecteur'
         }
       },
@@ -334,31 +353,50 @@ export const resources = {
   en: {
     bibliotheque: {
       bibliotheque: {
-        route: {
-          Auteur: {
-            entityScreen: {
-              title: 'Auteurs'
-            }
+        Auteurs: {
+          entityScreen: {
+            title: 'Auteurs'
           },
-          Livre: {
-            entityScreen: {
-              title: 'Livres'
-            }
-          },
-          Lecteur: {
-            entityScreen: {
-              title: 'Lecteurs'
-            }
-          }
+          title: 'Auteurs'
         },
-        title: 'Bibliotheque',
         Auteur: {
+          entityScreen: {
+            title: 'Auteurs'
+          },
           title: 'Auteur'
         },
+        Livres: {
+          entityScreen: {
+            title: 'Livres'
+          },
+          title: 'Livres'
+        },
         Livre: {
+          entityScreen: {
+            title: 'Livres'
+          },
           title: 'Livre'
         },
+        Lecteurs: {
+          entityScreen: {
+            title: 'Lecteurs'
+          },
+          title: 'Lecteurs'
+        },
         Lecteur: {
+          entityScreen: {
+            title: 'Lecteurs'
+          },
+          title: 'Lecteur'
+        },
+        title: 'Bibliotheque',
+        AuteurMenu: {
+          title: 'Auteur'
+        },
+        LivreMenu: {
+          title: 'Livre'
+        },
+        LecteurMenu: {
           title: 'Lecteur'
         }
       },

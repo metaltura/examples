@@ -5,7 +5,7 @@ import { ClientList } from './ClientList'
 import { asText, deleteDocument, holds, saveDocument, useDocServices, useDocsByLabel } from './values'
 import { Button, Column, FormLayout, Grid, Row, Section, Text, Toolbar } from '@kogitec/core/client'
 import { DocFieldControl, SchemaForm, useDocSubscriptionResult } from '@kogitec/schema/client'
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 
 export type ClientScreenProps = {
   selected?: Client
@@ -36,7 +36,13 @@ export const ClientScreen = ({ selected, onChange }: ClientScreenProps) => {
   const clients = useMemo(() => clientsValue({ selected }, clientDocs), [selected, clientDocs])
   const clientComputed = useMemo(() => clientValue({ selected, clients }, clientDocs), [selected, clients, clientDocs])
   const [client, setClient] = useState<Client | undefined>(clientComputed)
-  useEffect(() => setClient(clientComputed), [clientComputed])
+  const clientWritten = useRef(JSON.stringify(clientComputed))
+  useEffect(() => {
+    const content = JSON.stringify(clientComputed)
+    if (content === clientWritten.current) return
+    clientWritten.current = content
+    setClient(clientComputed)
+  }, [clientComputed])
   const scope: ClientScreenScope = { selected, clients, client }
   return (
     <Column gap={0}>

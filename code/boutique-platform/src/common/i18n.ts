@@ -4,39 +4,65 @@ export const resources = {
   fr: {
     boutique: {
       boutique: {
-        route: {
-          Document: {
-            entityScreen: {
-              title: 'Documents'
-            }
+        Documents: {
+          entityScreen: {
+            title: 'Documents'
           },
-          Client: {
-            entityScreen: {
-              title: 'Clients'
-            }
-          },
-          Commande: {
-            entityScreen: {
-              title: 'Commandes'
-            }
-          },
-          LigneDeCommande: {
-            entityScreen: {
-              title: 'Ligne de commandes'
-            }
-          }
+          title: 'Documents'
         },
-        title: 'Boutique',
         Document: {
+          entityScreen: {
+            title: 'Documents'
+          },
           title: 'Document'
         },
+        Clients: {
+          entityScreen: {
+            title: 'Clients'
+          },
+          title: 'Clients'
+        },
         Client: {
+          entityScreen: {
+            title: 'Clients'
+          },
           title: 'Client'
         },
+        Commandes: {
+          entityScreen: {
+            title: 'Commandes'
+          },
+          title: 'Commandes'
+        },
         Commande: {
+          entityScreen: {
+            title: 'Commandes'
+          },
           title: 'Commande'
         },
+        LigneDeCommandes: {
+          entityScreen: {
+            title: 'Ligne de commandes'
+          },
+          title: 'Ligne de commandes'
+        },
         LigneDeCommande: {
+          entityScreen: {
+            title: 'Ligne de commandes'
+          },
+          title: 'Ligne de commande'
+        },
+        title: 'Boutique',
+        DocumentMenu: {
+          title: 'Document'
+        },
+        ClientMenu: {
+          title: 'Client'
+        },
+        CommandeMenu: {
+          title: 'Commande'
+        },
+        LigneDeCommandeMenu: {
           title: 'Ligne de commande'
         }
       },
@@ -443,39 +469,65 @@ export const resources = {
   en: {
     boutique: {
       boutique: {
-        route: {
-          Document: {
-            entityScreen: {
-              title: 'Documents'
-            }
+        Documents: {
+          entityScreen: {
+            title: 'Documents'
           },
-          Client: {
-            entityScreen: {
-              title: 'Clients'
-            }
-          },
-          Commande: {
-            entityScreen: {
-              title: 'Commandes'
-            }
-          },
-          LigneDeCommande: {
-            entityScreen: {
-              title: 'Ligne de commandes'
-            }
-          }
+          title: 'Documents'
         },
-        title: 'Boutique',
         Document: {
+          entityScreen: {
+            title: 'Documents'
+          },
           title: 'Document'
         },
+        Clients: {
+          entityScreen: {
+            title: 'Clients'
+          },
+          title: 'Clients'
+        },
         Client: {
+          entityScreen: {
+            title: 'Clients'
+          },
           title: 'Client'
         },
+        Commandes: {
+          entityScreen: {
+            title: 'Commandes'
+          },
+          title: 'Commandes'
+        },
         Commande: {
+          entityScreen: {
+            title: 'Commandes'
+          },
           title: 'Commande'
         },
+        LigneDeCommandes: {
+          entityScreen: {
+            title: 'Ligne de commandes'
+          },
+          title: 'Ligne de commandes'
+        },
         LigneDeCommande: {
+          entityScreen: {
+            title: 'Ligne de commandes'
+          },
+          title: 'Ligne de commande'
+        },
+        title: 'Boutique',
+        DocumentMenu: {
+          title: 'Document'
+        },
+        ClientMenu: {
+          title: 'Client'
+        },
+        CommandeMenu: {
+          title: 'Commande'
+        },
+        LigneDeCommandeMenu: {
           title: 'Ligne de commande'
         }
       },

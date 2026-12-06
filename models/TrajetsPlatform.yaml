@@ -10,140 +10,6 @@ elements:
         source: Trajets
         target: TrajetsPlatform:application
         mappedElements:
-          - name: trajets
-            instanceOf: Mapping:MappedElement
-            element: TrajetsPlatform:application.trajets
-            subMappedElements:
-              - name: title
-                instanceOf: Mapping:MappedElement
-                element: TrajetsPlatform:application.trajets.title
-                overriddenProperties: []
-                deleted: false
-              - name: Trajet
-                instanceOf: Mapping:MappedElement
-                element: TrajetsPlatform:application.trajets.Trajet
-                subMappedElements:
-                  - name: title
-                    instanceOf: Mapping:MappedElement
-                    element: TrajetsPlatform:application.trajets.Trajet.title
-                    overriddenProperties: []
-                    deleted: false
-                overriddenProperties: []
-                deleted: false
-                overriddenOrders: []
-              - name: route
-                instanceOf: Mapping:MappedElement
-                element: TrajetsPlatform:application.trajets.route
-                subMappedElements:
-                  - name: Trajet
-                    instanceOf: Mapping:MappedElement
-                    element: TrajetsPlatform:application.trajets.route.Trajet
-                    subMappedElements:
-                      - name: entityScreen
-                        instanceOf: Mapping:MappedElement
-                        element: >-
-                          TrajetsPlatform:application.trajets.route.Trajet.entityScreen
-                        subMappedElements:
-                          - name: title
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              TrajetsPlatform:application.trajets.route.Trajet.entityScreen.title
-                            subMappedElements:
-                              - name: title
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  TrajetsPlatform:application.trajets.route.Trajet.entityScreen.title.title
-                                overriddenProperties: []
-                                deleted: false
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                          - name: style
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              TrajetsPlatform:application.trajets.route.Trajet.entityScreen.style
-                            subMappedElements:
-                              - name: value
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  TrajetsPlatform:application.trajets.route.Trajet.entityScreen.style.value
-                                subMappedElements:
-                                  - name: padding
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      TrajetsPlatform:application.trajets.route.Trajet.entityScreen.style.value.padding
-                                    overriddenProperties: []
-                                    deleted: false
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                          - name: children
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              TrajetsPlatform:application.trajets.route.Trajet.entityScreen.children
-                            subMappedElements:
-                              - name: selected
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  TrajetsPlatform:application.trajets.route.Trajet.entityScreen.children.selected
-                                subMappedElements:
-                                  - name: type
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      TrajetsPlatform:application.trajets.route.Trajet.entityScreen.children.selected.type
-                                    subMappedElements: []
-                                    overriddenProperties: []
-                                    deleted: false
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                              - name: screen
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  TrajetsPlatform:application.trajets.route.Trajet.entityScreen.children.screen
-                                subMappedElements:
-                                  - name: selected
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      TrajetsPlatform:application.trajets.route.Trajet.entityScreen.children.screen.selected
-                                    subMappedElements: []
-                                    overriddenProperties: []
-                                    deleted: false
-                                  - name: onChange
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      TrajetsPlatform:application.trajets.route.Trajet.entityScreen.children.screen.onChange
-                                    subMappedElements:
-                                      - name: ecrire
-                                        instanceOf: Mapping:MappedElement
-                                        element: >-
-                                          TrajetsPlatform:application.trajets.route.Trajet.entityScreen.children.screen.onChange.ecrire
-                                        overriddenProperties: []
-                                        deleted: false
-                                    overriddenProperties: []
-                                    deleted: false
-                                    overriddenOrders: []
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                        overriddenProperties: []
-                        deleted: false
-                        overriddenOrders: []
-                    overriddenProperties: []
-                    deleted: false
-                    overriddenOrders: []
-                overriddenProperties: []
-                deleted: false
-                overriddenOrders: []
-            overriddenProperties: []
-            deleted: false
-            overriddenOrders: []
           - name: TrajetList
             instanceOf: Mapping:MappedElement
             element: TrajetsPlatform:application.TrajetList
@@ -1644,6 +1510,254 @@ elements:
             subMappedElements: []
             overriddenProperties: []
             deleted: false
+          - name: TrajetsApplication
+            instanceOf: Mapping:MappedElement
+            element: TrajetsPlatform:application.TrajetsApplication
+            subMappedElements:
+              - name: title
+                instanceOf: Mapping:MappedElement
+                element: TrajetsPlatform:application.TrajetsApplication.title
+                overriddenProperties: []
+                deleted: false
+            overriddenProperties: []
+            deleted: false
+            overriddenOrders: []
+          - name: trajets
+            instanceOf: Mapping:MappedElement
+            element: TrajetsPlatform:application.trajets
+            subMappedElements:
+              - name: title
+                instanceOf: Mapping:MappedElement
+                element: TrajetsPlatform:application.trajets.title
+                overriddenProperties: []
+                deleted: false
+              - name: Trajets
+                instanceOf: Mapping:MappedElement
+                element: TrajetsPlatform:application.trajets.Trajets
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: TrajetsPlatform:application.trajets.Trajets.title
+                    overriddenProperties: []
+                    deleted: false
+                  - name: entityScreen
+                    instanceOf: Mapping:MappedElement
+                    element: TrajetsPlatform:application.trajets.Trajets.entityScreen
+                    subMappedElements:
+                      - name: title
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          TrajetsPlatform:application.trajets.Trajets.entityScreen.title
+                        subMappedElements:
+                          - name: title
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              TrajetsPlatform:application.trajets.Trajets.entityScreen.title.title
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: style
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          TrajetsPlatform:application.trajets.Trajets.entityScreen.style
+                        subMappedElements:
+                          - name: value
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              TrajetsPlatform:application.trajets.Trajets.entityScreen.style.value
+                            subMappedElements:
+                              - name: padding
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  TrajetsPlatform:application.trajets.Trajets.entityScreen.style.value.padding
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: children
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          TrajetsPlatform:application.trajets.Trajets.entityScreen.children
+                        subMappedElements:
+                          - name: selected
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              TrajetsPlatform:application.trajets.Trajets.entityScreen.children.selected
+                            subMappedElements:
+                              - name: type
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  TrajetsPlatform:application.trajets.Trajets.entityScreen.children.selected.type
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                          - name: screen
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              TrajetsPlatform:application.trajets.Trajets.entityScreen.children.screen
+                            subMappedElements:
+                              - name: selected
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  TrajetsPlatform:application.trajets.Trajets.entityScreen.children.screen.selected
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: onChange
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  TrajetsPlatform:application.trajets.Trajets.entityScreen.children.screen.onChange
+                                subMappedElements:
+                                  - name: ecrire
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      TrajetsPlatform:application.trajets.Trajets.entityScreen.children.screen.onChange.ecrire
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: Trajet
+                instanceOf: Mapping:MappedElement
+                element: TrajetsPlatform:application.trajets.Trajet
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: TrajetsPlatform:application.trajets.Trajet.title
+                    overriddenProperties: []
+                    deleted: false
+                  - name: trajet
+                    instanceOf: Mapping:MappedElement
+                    element: TrajetsPlatform:application.trajets.Trajet.trajet
+                    overriddenProperties: []
+                    deleted: false
+                  - name: entityScreen
+                    instanceOf: Mapping:MappedElement
+                    element: TrajetsPlatform:application.trajets.Trajet.entityScreen
+                    subMappedElements:
+                      - name: title
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          TrajetsPlatform:application.trajets.Trajet.entityScreen.title
+                        subMappedElements:
+                          - name: title
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              TrajetsPlatform:application.trajets.Trajet.entityScreen.title.title
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: style
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          TrajetsPlatform:application.trajets.Trajet.entityScreen.style
+                        subMappedElements:
+                          - name: value
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              TrajetsPlatform:application.trajets.Trajet.entityScreen.style.value
+                            subMappedElements:
+                              - name: padding
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  TrajetsPlatform:application.trajets.Trajet.entityScreen.style.value.padding
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: children
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          TrajetsPlatform:application.trajets.Trajet.entityScreen.children
+                        subMappedElements:
+                          - name: selected
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              TrajetsPlatform:application.trajets.Trajet.entityScreen.children.selected
+                            subMappedElements:
+                              - name: type
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  TrajetsPlatform:application.trajets.Trajet.entityScreen.children.selected.type
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: value
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  TrajetsPlatform:application.trajets.Trajet.entityScreen.children.selected.value
+                                subMappedElements:
+                                  - name: calcul
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      TrajetsPlatform:application.trajets.Trajet.entityScreen.children.selected.value.calcul
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                          - name: screen
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              TrajetsPlatform:application.trajets.Trajet.entityScreen.children.screen
+                            subMappedElements:
+                              - name: selected
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  TrajetsPlatform:application.trajets.Trajet.entityScreen.children.screen.selected
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: onChange
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  TrajetsPlatform:application.trajets.Trajet.entityScreen.children.screen.onChange
+                                subMappedElements:
+                                  - name: ecrire
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      TrajetsPlatform:application.trajets.Trajet.entityScreen.children.screen.onChange.ecrire
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: TrajetMenu
+                instanceOf: Mapping:MappedElement
+                element: TrajetsPlatform:application.trajets.TrajetMenu
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: TrajetsPlatform:application.trajets.TrajetMenu.title
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+            overriddenProperties: []
+            deleted: false
         overriddenOrders: []
       - name: TrajetList
         instanceOf: Platform:component.Composition
@@ -2585,76 +2699,158 @@ elements:
           instanceOf: Platform:I18nString
           en: Trajets
           fr: Trajets
-        buttons:
+        routes:
+          - name: Trajets
+            instanceOf: Platform:Route
+            title:
+              name: title
+              instanceOf: Platform:I18nString
+              en: Trajets
+              fr: Trajets
+            page:
+              name: entityScreen
+              instanceOf: Platform:component.ComponentInstance
+              component: PlatformComponents:layout.Page
+              values:
+                - name: title
+                  instanceOf: Platform:component.I18nTextValue
+                  property: PlatformComponents:layout.Page.title
+                  value:
+                    name: title
+                    instanceOf: Platform:I18nString
+                    en: Trajets
+                    fr: Trajets
+                - name: style
+                  instanceOf: Platform:component.StyleValue
+                  property: PlatformComponents:layout.Page.style
+                  value:
+                    name: value
+                    instanceOf: Platform:Style
+                    padding:
+                      name: padding
+                      instanceOf: Platform:Sides
+                      all: 0
+                - name: children
+                  instanceOf: Platform:component.ZoneValue
+                  property: PlatformComponents:layout.Page.children
+                  children:
+                    - name: selected
+                      instanceOf: Platform:component.ComponentInstance
+                      component: PlatformComponents:data.State
+                      values:
+                        - name: type
+                          instanceOf: Platform:component.ElementValue
+                          property: PlatformComponents:data.State.type
+                          value:
+                            - Trajets:Trajet
+                    - name: screen
+                      instanceOf: Platform:component.ComponentInstance
+                      component: TrajetsPlatform:application.TrajetScreen
+                      values:
+                        - name: selected
+                          instanceOf: Platform:component.DocumentsValue
+                          property: TrajetsPlatform:application.TrajetScreen.selected
+                          source: >-
+                            TrajetsPlatform:application.trajets.Trajets.entityScreen.children.selected
+                        - name: onChange
+                          instanceOf: Platform:component.EventValue
+                          property: TrajetsPlatform:application.TrajetScreen.onChange
+                          actions:
+                            - name: ecrire
+                              instanceOf: Platform:actions.SetState
+                              state: >-
+                                TrajetsPlatform:application.trajets.Trajets.entityScreen.children.selected
           - name: Trajet
-            instanceOf: Platform:ModuleButton
-            path: /trajets/trajets
+            instanceOf: Platform:Route
             title:
               name: title
               instanceOf: Platform:I18nString
               en: Trajet
               fr: Trajet
-        route:
-          name: route
-          instanceOf: Platform:Route
-          path: /trajets
-          children:
-            - name: Trajet
-              instanceOf: Platform:Route
-              path: trajets
-              page:
-                name: entityScreen
-                instanceOf: Platform:component.ComponentInstance
-                component: PlatformComponents:layout.Page
-                values:
-                  - name: title
-                    instanceOf: Platform:component.I18nTextValue
-                    property: PlatformComponents:layout.Page.title
-                    value:
-                      name: title
-                      instanceOf: Platform:I18nString
-                      en: Trajets
-                      fr: Trajets
-                  - name: style
-                    instanceOf: Platform:component.StyleValue
-                    property: PlatformComponents:layout.Page.style
-                    value:
-                      name: value
-                      instanceOf: Platform:Style
-                      padding:
-                        name: padding
-                        instanceOf: Platform:Sides
-                        all: 0
-                  - name: children
-                    instanceOf: Platform:component.ZoneValue
-                    property: PlatformComponents:layout.Page.children
-                    children:
-                      - name: selected
-                        instanceOf: Platform:component.ComponentInstance
-                        component: PlatformComponents:data.State
-                        values:
-                          - name: type
-                            instanceOf: Platform:component.ElementValue
-                            property: PlatformComponents:data.State.type
-                            value:
-                              - Trajets:Trajet
-                      - name: screen
-                        instanceOf: Platform:component.ComponentInstance
-                        component: TrajetsPlatform:application.TrajetScreen
-                        values:
-                          - name: selected
-                            instanceOf: Platform:component.DocumentsValue
-                            property: TrajetsPlatform:application.TrajetScreen.selected
-                            source: >-
-                              TrajetsPlatform:application.trajets.route.Trajet.entityScreen.children.selected
-                          - name: onChange
-                            instanceOf: Platform:component.EventValue
-                            property: TrajetsPlatform:application.TrajetScreen.onChange
-                            actions:
-                              - name: ecrire
-                                instanceOf: Platform:actions.SetState
-                                state: >-
-                                  TrajetsPlatform:application.trajets.route.Trajet.entityScreen.children.selected
+            params:
+              - name: trajet
+                instanceOf: Platform:RouteParam
+                type: Core:String
+            page:
+              name: entityScreen
+              instanceOf: Platform:component.ComponentInstance
+              component: PlatformComponents:layout.Page
+              values:
+                - name: title
+                  instanceOf: Platform:component.I18nTextValue
+                  property: PlatformComponents:layout.Page.title
+                  value:
+                    name: title
+                    instanceOf: Platform:I18nString
+                    en: Trajets
+                    fr: Trajets
+                - name: style
+                  instanceOf: Platform:component.StyleValue
+                  property: PlatformComponents:layout.Page.style
+                  value:
+                    name: value
+                    instanceOf: Platform:Style
+                    padding:
+                      name: padding
+                      instanceOf: Platform:Sides
+                      all: 0
+                - name: children
+                  instanceOf: Platform:component.ZoneValue
+                  property: PlatformComponents:layout.Page.children
+                  children:
+                    - name: selected
+                      instanceOf: Platform:component.ComponentInstance
+                      component: PlatformComponents:data.State
+                      values:
+                        - name: type
+                          instanceOf: Platform:component.ElementValue
+                          property: PlatformComponents:data.State.type
+                          value:
+                            - Trajets:Trajet
+                        - name: value
+                          instanceOf: Platform:component.DocumentsValue
+                          property: PlatformComponents:data.State.value
+                          expression:
+                            name: calcul
+                            instanceOf: Platform:Expression
+                            compute: >
+                              export default (scope, docs) => docs.find((doc) =>
+                              String(doc._id) === String(scope.trajet))
+                    - name: screen
+                      instanceOf: Platform:component.ComponentInstance
+                      component: TrajetsPlatform:application.TrajetScreen
+                      values:
+                        - name: selected
+                          instanceOf: Platform:component.DocumentsValue
+                          property: TrajetsPlatform:application.TrajetScreen.selected
+                          source: >-
+                            TrajetsPlatform:application.trajets.Trajet.entityScreen.children.selected
+                        - name: onChange
+                          instanceOf: Platform:component.EventValue
+                          property: TrajetsPlatform:application.TrajetScreen.onChange
+                          actions:
+                            - name: ecrire
+                              instanceOf: Platform:actions.SetState
+                              state: >-
+                                TrajetsPlatform:application.trajets.Trajet.entityScreen.children.selected
+        menu:
+          - name: TrajetMenu
+            instanceOf: Platform:MenuItem
+            route: TrajetsPlatform:application.trajets.Trajets
+            title:
+              name: title
+              instanceOf: Platform:I18nString
+              en: Trajet
+              fr: Trajet
+      - name: TrajetsApplication
+        instanceOf: Platform:Application
+        title:
+          name: title
+          instanceOf: Platform:I18nString
+          en: Trajets
+          fr: Trajets
+        modules:
+          - TrajetsPlatform:application.trajets
   - name: code
     instanceOf: Core:Package
     elements:
@@ -3172,28 +3368,31 @@ elements:
                   - name: TrajetsModule__tsx
                     instanceOf: FileSystem:TypeScriptFile
                     text: >
-                      // The module trajets of the application: its buttons and
-                      its routes.
+                      // The module trajets of the application: its routes and
+                      its menu.
 
                       // Generated from the model: change the model, not this
                       file.
 
-                      import { Page, type ModuleProps } from
+                      import { Page, defineModule, defineRoute, menuItem } from
                       '@kogitec/core/client'
 
-                      import { useState } from 'react'
+                      import { useEffect, useMemo, useRef, useState } from
+                      'react'
 
                       import { Trajet } from '../common/entities'
+
+                      import { useDocsByLabel } from './values'
 
                       import { TrajetScreen } from './TrajetScreen'
 
 
-                      // The page of the route trajets: it holds its states.
+                      // The page of the route Trajets: it holds its states.
 
-                      const TrajetPage = () => {
+                      const TrajetsPage = () => {
                         const [selected, setSelected] = useState<Trajet>()
                         return (
-                          <Page title='trajets:trajets.route.Trajet.entityScreen.title' style={{ padding: 0 }}>
+                          <Page title='trajets:trajets.Trajets.entityScreen.title' style={{ padding: 0 }}>
                             <TrajetScreen
                               selected={selected}
                               onChange={async (value) => {
@@ -3204,29 +3403,68 @@ elements:
                       }
 
 
-                      export const TrajetsModule: ModuleProps = {
+                      type TrajetPageScope = {
+                        trajet?: string
+                        selected?: Trajet
+                      }
+
+
+                      // The expressions of the model, as it writes them.
+
+                      const trajetSelectedValue = ((scope, docs) =>
+                      docs.find((doc) => String(doc._id) ===
+                      String(scope.trajet))) satisfies (scope: TrajetPageScope,
+                      docs: Trajet[]) => unknown
+
+
+                      // The page of the route Trajet: it holds its states.
+
+                      const TrajetPage = ({ trajet }: { trajet: string }) => {
+                        const trajetDocs = useDocsByLabel(Trajet)
+                        const selectedComputed = useMemo(() => trajetSelectedValue({ trajet }, trajetDocs), [trajet, trajetDocs])
+                        const [selected, setSelected] = useState<Trajet | undefined>(selectedComputed)
+                        const selectedWritten = useRef(JSON.stringify(selectedComputed))
+                        useEffect(() => {
+                          const content = JSON.stringify(selectedComputed)
+                          if (content === selectedWritten.current) return
+                          selectedWritten.current = content
+                          setSelected(selectedComputed)
+                        }, [selectedComputed])
+                        return (
+                          <Page title='trajets:trajets.Trajet.entityScreen.title' style={{ padding: 0 }}>
+                            <TrajetScreen
+                              selected={selected}
+                              onChange={async (value) => {
+                                setSelected(value)
+                              }} />
+                          </Page>
+                        )
+                      }
+
+
+                      export const TrajetsRoute = defineRoute({
+                        name: 'Trajets',
+                        title: 'trajets:trajets.Trajets.title',
+                        Component: TrajetsPage
+                      })
+
+
+                      export const TrajetRoute = defineRoute({
+                        name: 'Trajet',
+                        title: 'trajets:trajets.Trajet.title',
+                        params: { trajet: 'string' },
+                        Component: TrajetPage
+                      })
+
+
+                      export const TrajetsModule = defineModule({
                         name: 'trajets',
                         title: 'trajets:trajets.title',
-                        buttons: [
-                          { title: 'trajets:trajets.Trajet.title', path: '/trajets/trajets' }
-                        ],
-                        route: {
-                          path: 'trajets',
-                          children: [
-                            {
-                              path: 'trajets',
-                              children: [
-                                {
-                                  index: true,
-                                  element: (
-                                    <TrajetPage />
-                                  )
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      }
+                        routes: [TrajetsRoute, TrajetRoute],
+                        menu: [
+                          menuItem(TrajetsRoute, { title: 'trajets:trajets.TrajetMenu.title' })
+                        ]
+                      })
                   - name: TrajetScreen__tsx
                     instanceOf: FileSystem:TypeScriptFile
                     text: >
@@ -3249,7 +3487,8 @@ elements:
                       import { DocFieldControl, SchemaForm,
                       useDocSubscriptionResult } from '@kogitec/schema/client'
 
-                      import { useEffect, useMemo, useState } from 'react'
+                      import { useEffect, useMemo, useRef, useState } from
+                      'react'
 
 
                       export type TrajetScreenProps = {
@@ -3372,7 +3611,13 @@ elements:
                         const trajets = useMemo(() => trajetsValue({ selected }, trajetDocs), [selected, trajetDocs])
                         const trajetComputed = useMemo(() => trajetValue({ selected, trajets }, trajetDocs), [selected, trajets, trajetDocs])
                         const [trajet, setTrajet] = useState<Trajet | undefined>(trajetComputed)
-                        useEffect(() => setTrajet(trajetComputed), [trajetComputed])
+                        const trajetWritten = useRef(JSON.stringify(trajetComputed))
+                        useEffect(() => {
+                          const content = JSON.stringify(trajetComputed)
+                          if (content === trajetWritten.current) return
+                          trajetWritten.current = content
+                          setTrajet(trajetComputed)
+                        }, [trajetComputed])
                         const scope: TrajetScreenScope = { selected, trajets, trajet }
                         return (
                           <Column gap={0}>
@@ -3777,15 +4022,20 @@ elements:
                         fr: {
                           trajets: {
                             trajets: {
-                              route: {
-                                Trajet: {
-                                  entityScreen: {
-                                    title: 'Trajets'
-                                  }
-                                }
+                              Trajets: {
+                                entityScreen: {
+                                  title: 'Trajets'
+                                },
+                                title: 'Trajets'
+                              },
+                              Trajet: {
+                                entityScreen: {
+                                  title: 'Trajets'
+                                },
+                                title: 'Trajet'
                               },
                               title: 'Trajets',
-                              Trajet: {
+                              TrajetMenu: {
                                 title: 'Trajet'
                               }
                             },
@@ -3931,15 +4181,20 @@ elements:
                         en: {
                           trajets: {
                             trajets: {
-                              route: {
-                                Trajet: {
-                                  entityScreen: {
-                                    title: 'Trajets'
-                                  }
-                                }
+                              Trajets: {
+                                entityScreen: {
+                                  title: 'Trajets'
+                                },
+                                title: 'Trajets'
+                              },
+                              Trajet: {
+                                entityScreen: {
+                                  title: 'Trajets'
+                                },
+                                title: 'Trajet'
                               },
                               title: 'Trajets',
-                              Trajet: {
+                              TrajetMenu: {
                                 title: 'Trajet'
                               }
                             },
@@ -4287,5 +4542,5 @@ depends:
   - Platform
   - FileSystem
   - PlatformComponents
-  - metaltura/platform/EntitiesToPlatform@v2.0.1
-  - metaltura/platform/PlatformToCode@v2.0.1
+  - metaltura/platform/EntitiesToPlatform@PLAT-1324-routes
+  - metaltura/platform/PlatformToCode@PLAT-1324-routes

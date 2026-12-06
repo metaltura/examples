@@ -4,15 +4,20 @@ export const resources = {
   fr: {
     trajets: {
       trajets: {
-        route: {
-          Trajet: {
-            entityScreen: {
-              title: 'Trajets'
-            }
-          }
+        Trajets: {
+          entityScreen: {
+            title: 'Trajets'
+          },
+          title: 'Trajets'
+        },
+        Trajet: {
+          entityScreen: {
+            title: 'Trajets'
+          },
+          title: 'Trajet'
         },
         title: 'Trajets',
-        Trajet: {
+        TrajetMenu: {
           title: 'Trajet'
         }
       },
@@ -158,15 +163,20 @@ export const resources = {
   en: {
     trajets: {
       trajets: {
-        route: {
-          Trajet: {
-            entityScreen: {
-              title: 'Trajets'
-            }
-          }
+        Trajets: {
+          entityScreen: {
+            title: 'Trajets'
+          },
+          title: 'Trajets'
+        },
+        Trajet: {
+          entityScreen: {
+            title: 'Trajets'
+          },
+          title: 'Trajet'
         },
         title: 'Trajets',
-        Trajet: {
+        TrajetMenu: {
           title: 'Trajet'
         }
       },

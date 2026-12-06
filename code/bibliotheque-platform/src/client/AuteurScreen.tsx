@@ -5,7 +5,7 @@ import { AuteurList } from './AuteurList'
 import { asText, deleteDocument, holds, saveDocument, useDocServices, useDocsByLabel } from './values'
 import { Button, Column, FormLayout, Grid, Row, Section, Text, Toolbar } from '@kogitec/core/client'
 import { DocFieldControl, SchemaForm, useDocSubscriptionResult } from '@kogitec/schema/client'
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 
 export type AuteurScreenProps = {
   selected?: Auteur
@@ -36,7 +36,13 @@ export const AuteurScreen = ({ selected, onChange }: AuteurScreenProps) => {
   const auteurs = useMemo(() => auteursValue({ selected }, auteurDocs), [selected, auteurDocs])
   const auteurComputed = useMemo(() => auteurValue({ selected, auteurs }, auteurDocs), [selected, auteurs, auteurDocs])
   const [auteur, setAuteur] = useState<Auteur | undefined>(auteurComputed)
-  useEffect(() => setAuteur(auteurComputed), [auteurComputed])
+  const auteurWritten = useRef(JSON.stringify(auteurComputed))
+  useEffect(() => {
+    const content = JSON.stringify(auteurComputed)
+    if (content === auteurWritten.current) return
+    auteurWritten.current = content
+    setAuteur(auteurComputed)
+  }, [auteurComputed])
   const scope: AuteurScreenScope = { selected, auteurs, auteur }
   return (
     <Column gap={0}>

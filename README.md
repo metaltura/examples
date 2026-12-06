@@ -12,21 +12,21 @@ Les exemples de la librairie metaltura : une boutique branchée sur chacune des 
   - `application` : le Mapping `versSpring`, qui branche `BoutiqueDomain` sur `domainToSpring`. Il produit l'Application `Boutique` (base SQL, API), le contexte Spring `spring.boutique` et l'interface Angular `angular.web` ;
   - `code` : le dossier système `boutique-spring` et le Mapping `versCode`, qui branche le contexte sur `springAngularToCode`. Le projet produit (le serveur Spring et le client Angular) est écrit sous `code/boutique-spring/`.
 - `models/BoutiquePlatform.yaml` — la boutique sur la plateforme, de la même forme (PLAT-1157) :
-  - `application` : le Mapping `versPlateforme`, qui branche `BoutiqueDomain` sur `domainToPlatform`. Il produit les entités modélisées `Document`, `Client`, `Commande` et `LigneDeCommande`, et le module `boutique` avec ses quatre boutons et ses quatre écrans (`/boutique/clients`…). Le module est rangé dans le paquet `application` : le menu latéral d'une instance de la plateforme ne lit aujourd'hui que les modules posés à la racine d'un modèle, et la catégorie « Boutique » n'y paraît pas. PLAT-1586 l'étend aux modules rangés dans un paquet ;
+  - `application` : le Mapping `versPlateforme`, qui branche `BoutiqueDomain` sur `domainToPlatform`. Il produit les entités modélisées `Document`, `Client`, `Commande` et `LigneDeCommande`, le module `boutique` et l'application `BoutiqueApplication` qui le nomme. Le module a deux routes par entité, celle de sa liste (`/boutique/clients`) et celle d'un document (`/boutique/client/<clé>`), et un menu de quatre entrées qui ouvrent les listes. Une adresse à plusieurs mots sépare ses mots par des tirets (`/boutique/ligne-de-commandes`). Le module est rangé dans le paquet `application` : le menu latéral d'une instance de la plateforme ne lit aujourd'hui que les modules posés à la racine d'un modèle, et la catégorie « Boutique » n'y paraît pas. PLAT-1586 l'étend aux modules rangés dans un paquet ;
   - `code` : le dossier système `boutique-platform` et le Mapping `versCode`, qui branche le paquet `application` sur `platformToCode`. Le projet produit est écrit sous `code/boutique-platform/`. Comme tout projet que `platformToCode` écrit, il porte un `Dockerfile` et un `.dockerignore` qui le construisent en image Docker (PLAT-1461).
 - `models/Bibliotheque.yaml` — un modèle d'entités déjà dessinées (PLAT-1459) : trois documents de la plateforme.
   - `Auteur` : `nom`.
   - `Livre` : `titre`, et la relation `auteur` vers `Auteur`.
   - `Lecteur` : `nom` et `courriel`.
 - `models/BibliothequePlatform.yaml` — la bibliothèque sur la plateforme, de la même forme que `BoutiquePlatform` :
-  - `application` : le Mapping `versPlateforme`, qui branche `Bibliotheque` sur `entitiesToPlatform`. Il produit le module `bibliotheque` avec ses trois boutons et ses trois écrans (`/bibliotheque/livres`…), et aucune entité. Comme celui de la boutique, le module est rangé dans le paquet `application` et ne paraît pas au menu latéral d'une instance avant PLAT-1586 ;
+  - `application` : le Mapping `versPlateforme`, qui branche `Bibliotheque` sur `entitiesToPlatform`. Il produit le module `bibliotheque`, avec la route de la liste et la route d'un document de chaque entité (`/bibliotheque/livres`, `/bibliotheque/livre/<clé>`) et un menu de trois entrées, puis l'application `BibliothequeApplication`, et aucune entité. Comme celui de la boutique, le module est rangé dans le paquet `application` et ne paraît pas au menu latéral d'une instance avant PLAT-1586 ;
   - `code` : le dossier système `bibliotheque-platform` et le Mapping `versCode`, qui branche le paquet `application` sur `platformToCode`. Le projet produit est écrit sous `code/bibliotheque-platform/` : ses schémas sont ceux des entités de `Bibliotheque`, que les écrans nomment.
 - `models/Trajets.yaml` — un modèle d'entités déjà dessinées gardé dans une base PostgreSQL existante (PLAT-1460) : l'entité `Trajet` du guide PostgreSQL de la plateforme (un guide interne de Kogitec, qui ne se lit pas depuis ce dépôt), sur la table `kitchen_trips`.
   - Ses huit champs nomment leur colonne : `conducteur` est lu dans `driver_name`, `prix` dans `price`…
   - Elle emploie les six sortes d'une base existante, dont `prix` en décimal à deux décimales (`scale: 2`).
   - Elle se lit et se modifie par le rôle `user` (`readRoles`, `updateRoles`), sans création ni suppression.
 - `models/TrajetsPlatform.yaml` — les trajets sur la plateforme, de la même forme que `BibliothequePlatform` :
-  - `application` : le Mapping `versPlateforme`, qui branche `Trajets` sur `entitiesToPlatform`. Il produit le module `trajets` avec son bouton et son écran (`/trajets/trajets`) ;
+  - `application` : le Mapping `versPlateforme`, qui branche `Trajets` sur `entitiesToPlatform`. Il produit le module `trajets`, avec la route de la liste (`/trajets/trajets`), la route d'un trajet (`/trajets/trajet/<clé>`) et une entrée du menu, puis l'application `TrajetsApplication` ;
   - `code` : le dossier système `trajets-platform` et le Mapping `versCode`, qui branche le paquet `application` sur `platformToCode`. Le projet produit est écrit sous `code/trajets-platform/` : son schéma `Trajet` porte la table, les colonnes, les sortes et les droits, et son `README.md` dit comment le pointer sur la base.
 
 On branche une pile sur un domaine dans un modèle d'exemple de cette forme :
@@ -58,7 +58,7 @@ C'est le nom de l'ancien dépôt de ces modèles. Les projets produits n'ont pas
 
 ## Ce dont il dépend
 
-Des neuf autres dépôts de la librairie, chacun à `v2.0.1` :
+Des neuf autres dépôts de la librairie, chacun à `v2.0.1`, sauf `metaltura/platform`, nommé à la branche `PLAT-1324-routes` jusqu'à la publication de `v2.1.0` (PLAT-1324) :
 
 | Dépôt | Ce que les exemples en emploient | Ligne `depends` |
 | --- | --- | --- |
@@ -70,7 +70,7 @@ Des neuf autres dépôts de la librairie, chacun à `v2.0.1` :
 | `metaltura/angular` | `Angular` | `metaltura/angular/Angular@v2.0.1` |
 | `metaltura/node-react` | `DomainToNodeReact` et `NodeReactToCode` | `metaltura/node-react/DomainToNodeReact@v2.0.1`<br>`metaltura/node-react/NodeReactToCode@v2.0.1` |
 | `metaltura/spring-angular` | `DomainToSpringAngular` et `SpringAngularToCode` | `metaltura/spring-angular/DomainToSpringAngular@v2.0.1`<br>`metaltura/spring-angular/SpringAngularToCode@v2.0.1` |
-| `metaltura/platform` | `DomainToPlatform`, `EntitiesToPlatform` et `PlatformToCode` | `metaltura/platform/DomainToPlatform@v2.0.1`<br>`metaltura/platform/EntitiesToPlatform@v2.0.1`<br>`metaltura/platform/PlatformToCode@v2.0.1` |
+| `metaltura/platform` | `DomainToPlatform`, `EntitiesToPlatform` et `PlatformToCode` | `metaltura/platform/DomainToPlatform@PLAT-1324-routes`<br>`metaltura/platform/EntitiesToPlatform@PLAT-1324-routes`<br>`metaltura/platform/PlatformToCode@PLAT-1324-routes` |
 
 Chaque modèle d'exemple écrit ces lignes à la fin de son fichier, pour les seuls modèles qu'il emploie. Par exemple `BoutiqueNodeReact` :
 
@@ -152,7 +152,7 @@ npm install    # les paquets de la plateforme
 npm start      # construit l'interface, puis le serveur sert l'application sur http://localhost:8081
 ```
 
-Le menu latéral montre la catégorie « Boutique » et ses quatre boutons. L'écran de chaque entité montre sa liste à gauche, sa fiche et son formulaire à droite. Sans fournisseur de connexion, l'application s'ouvre sous l'identité « Développeur local ». `MONGO_URL` change la base (par défaut `mongodb://localhost:27017/kogitec`), `PORT` le port. Sans jeton, `npm install` échoue sur le premier paquet `@kogitec/*` (« npm error code E401 ») : le README du projet dit pourquoi. `npm run typecheck` vérifie les types. Le `package-lock.json`, `node_modules` et `dist` que ces commandes créent ne se commitent pas.
+Le menu latéral montre la catégorie « Boutique » et ses quatre entrées. L'écran de chaque entité montre sa liste à gauche, sa fiche et son formulaire à droite. L'adresse d'un document, `/boutique/commande/<clé>`, ouvre l'écran des commandes avec cette commande choisie ; un clic sur une autre ligne la choisit sans changer l'adresse. L'adresse `/` montre la barre et le menu seuls. Sans fournisseur de connexion, l'application s'ouvre sous l'identité « Développeur local ». `MONGO_URL` change la base (par défaut `mongodb://localhost:27017/kogitec`), `PORT` le port. Sans jeton, `npm install` échoue sur le premier paquet `@kogitec/*` (« npm error code E401 ») : le README du projet dit pourquoi. `npm run typecheck` vérifie les types. Le `package-lock.json`, `node_modules` et `dist` que ces commandes créent ne se commitent pas.
 
 Le même projet se construit en image Docker, le jeton passé à la construction comme secret : il ne reste dans aucune couche de l'image. L'image ouvre la connexion obligatoire par défaut ; `REQUIRE_AUTH=false` l'essaie sous l'identité « Développeur local » :
 
@@ -168,12 +168,12 @@ Le projet se compare à celui de la pile Node + React par ses lignes, comptées 
 find <dossier> -type f -not -path '*/node_modules/*' -not -path '*/dist/*' -not -name package-lock.json | xargs cat | wc -l
 ```
 
-| Projet | Lignes au 2026-10-31 | Lignes au 2026-11-11 |
-| --- | --- | --- |
-| `code/boutique` (Node + React) | 2 429 | 2 429 |
-| `code/boutique-platform` (la plateforme) | 375 | 2 138 |
+| Projet | Lignes au 2026-10-31 | Lignes au 2026-11-11 | Lignes au 2026-12-05 |
+| --- | --- | --- | --- |
+| `code/boutique` (Node + React) | 2 429 | 2 429 | 2 429 |
+| `code/boutique-platform` (la plateforme) | 375 | 2 138 | 2 343 |
 
-Depuis le 11 novembre (PLAT-1046), chaque écran d'entité est écrit en entier, une composante par composition, et `src/common/i18n.ts` porte leurs textes en français et en anglais : il fait à lui seul 882 lignes.
+Depuis le 11 novembre (PLAT-1046), chaque écran d'entité est écrit en entier, une composante par composition, et `src/common/i18n.ts` porte leurs textes en français et en anglais : il fait à lui seul 882 lignes. Depuis le 5 décembre (PLAT-1324), le module déclare deux routes par entité, la page de chacune et son menu : `src/common/i18n.ts` fait 934 lignes.
 
 ### Lancer l'application plateforme de la bibliothèque sur un poste
 
@@ -189,7 +189,7 @@ npm install    # les paquets de la plateforme
 npm start      # construit l'interface, puis le serveur sert l'application sur http://localhost:8081
 ```
 
-Le menu latéral montre la catégorie « Bibliotheque » et ses trois boutons :
+Le menu latéral montre la catégorie « Bibliotheque » et ses trois entrées :
 
 - « Auteur » ;
 - « Livre » ;
@@ -235,7 +235,7 @@ Le SQL est celui du guide, entre ses marques `kitchen_trips:start` et `kitchen_t
 [schema] PostgreSQL changes are followed by logical replication (publication platform)
 ```
 
-puis, une seule fois, que MongoDB ne répond pas : le serveur tourne quand même. Le menu latéral montre la catégorie « Trajets » et son bouton « Trajet ». La liste montre les trois lignes de la table ; une modification enregistrée dans le formulaire est écrite dans `kitchen_trips`, et une ligne modifiée dans `psql` paraît dans la liste sans recharger la page. L'entité ne donne au rôle `user` que la lecture et la modification : ni création ni suppression. Un port 8081 déjà pris : `PORT=8091` devant `npm start`.
+puis, une seule fois, que MongoDB ne répond pas : le serveur tourne quand même. Le menu latéral montre la catégorie « Trajets » et son entrée « Trajet ». La liste montre les trois lignes de la table ; une modification enregistrée dans le formulaire est écrite dans `kitchen_trips`, et une ligne modifiée dans `psql` paraît dans la liste sans recharger la page. L'entité ne donne au rôle `user` que la lecture et la modification : ni création ni suppression. Un port 8081 déjà pris : `PORT=8091` devant `npm start`.
 
 Pour tout retirer : `docker rm -f kitchen-pg`. Le `package-lock.json`, `node_modules` et `dist` que ces commandes créent ne se commitent pas.
 

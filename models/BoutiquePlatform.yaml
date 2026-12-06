@@ -88,487 +88,6 @@ elements:
             overriddenProperties: []
             deleted: false
             overriddenOrders: []
-          - name: boutique
-            instanceOf: Mapping:MappedElement
-            element: BoutiquePlatform:application.boutique
-            subMappedElements:
-              - name: title
-                instanceOf: Mapping:MappedElement
-                element: BoutiquePlatform:application.boutique.title
-                overriddenProperties: []
-                deleted: false
-              - name: Document
-                instanceOf: Mapping:MappedElement
-                element: BoutiquePlatform:application.boutique.Document
-                subMappedElements:
-                  - name: title
-                    instanceOf: Mapping:MappedElement
-                    element: BoutiquePlatform:application.boutique.Document.title
-                    overriddenProperties: []
-                    deleted: false
-                overriddenProperties: []
-                deleted: false
-                overriddenOrders: []
-              - name: Client
-                instanceOf: Mapping:MappedElement
-                element: BoutiquePlatform:application.boutique.Client
-                subMappedElements:
-                  - name: title
-                    instanceOf: Mapping:MappedElement
-                    element: BoutiquePlatform:application.boutique.Client.title
-                    overriddenProperties: []
-                    deleted: false
-                overriddenProperties: []
-                deleted: false
-                overriddenOrders: []
-              - name: Commande
-                instanceOf: Mapping:MappedElement
-                element: BoutiquePlatform:application.boutique.Commande
-                subMappedElements:
-                  - name: title
-                    instanceOf: Mapping:MappedElement
-                    element: BoutiquePlatform:application.boutique.Commande.title
-                    overriddenProperties: []
-                    deleted: false
-                overriddenProperties: []
-                deleted: false
-                overriddenOrders: []
-              - name: LigneDeCommande
-                instanceOf: Mapping:MappedElement
-                element: BoutiquePlatform:application.boutique.LigneDeCommande
-                subMappedElements:
-                  - name: title
-                    instanceOf: Mapping:MappedElement
-                    element: >-
-                      BoutiquePlatform:application.boutique.LigneDeCommande.title
-                    overriddenProperties: []
-                    deleted: false
-                overriddenProperties: []
-                deleted: false
-                overriddenOrders: []
-              - name: route
-                instanceOf: Mapping:MappedElement
-                element: BoutiquePlatform:application.boutique.route
-                subMappedElements:
-                  - name: Document
-                    instanceOf: Mapping:MappedElement
-                    element: BoutiquePlatform:application.boutique.route.Document
-                    subMappedElements:
-                      - name: entityScreen
-                        instanceOf: Mapping:MappedElement
-                        element: >-
-                          BoutiquePlatform:application.boutique.route.Document.entityScreen
-                        subMappedElements:
-                          - name: title
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BoutiquePlatform:application.boutique.route.Document.entityScreen.title
-                            subMappedElements:
-                              - name: title
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BoutiquePlatform:application.boutique.route.Document.entityScreen.title.title
-                                overriddenProperties: []
-                                deleted: false
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                          - name: style
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BoutiquePlatform:application.boutique.route.Document.entityScreen.style
-                            subMappedElements:
-                              - name: value
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BoutiquePlatform:application.boutique.route.Document.entityScreen.style.value
-                                subMappedElements:
-                                  - name: padding
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BoutiquePlatform:application.boutique.route.Document.entityScreen.style.value.padding
-                                    overriddenProperties: []
-                                    deleted: false
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                          - name: children
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BoutiquePlatform:application.boutique.route.Document.entityScreen.children
-                            subMappedElements:
-                              - name: selected
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BoutiquePlatform:application.boutique.route.Document.entityScreen.children.selected
-                                subMappedElements:
-                                  - name: type
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BoutiquePlatform:application.boutique.route.Document.entityScreen.children.selected.type
-                                    subMappedElements: []
-                                    overriddenProperties: []
-                                    deleted: false
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                              - name: screen
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BoutiquePlatform:application.boutique.route.Document.entityScreen.children.screen
-                                subMappedElements:
-                                  - name: selected
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BoutiquePlatform:application.boutique.route.Document.entityScreen.children.screen.selected
-                                    subMappedElements: []
-                                    overriddenProperties: []
-                                    deleted: false
-                                  - name: onChange
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BoutiquePlatform:application.boutique.route.Document.entityScreen.children.screen.onChange
-                                    subMappedElements:
-                                      - name: ecrire
-                                        instanceOf: Mapping:MappedElement
-                                        element: >-
-                                          BoutiquePlatform:application.boutique.route.Document.entityScreen.children.screen.onChange.ecrire
-                                        overriddenProperties: []
-                                        deleted: false
-                                    overriddenProperties: []
-                                    deleted: false
-                                    overriddenOrders: []
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                        overriddenProperties: []
-                        deleted: false
-                        overriddenOrders: []
-                    overriddenProperties: []
-                    deleted: false
-                    overriddenOrders: []
-                  - name: Client
-                    instanceOf: Mapping:MappedElement
-                    element: BoutiquePlatform:application.boutique.route.Client
-                    subMappedElements:
-                      - name: entityScreen
-                        instanceOf: Mapping:MappedElement
-                        element: >-
-                          BoutiquePlatform:application.boutique.route.Client.entityScreen
-                        subMappedElements:
-                          - name: title
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BoutiquePlatform:application.boutique.route.Client.entityScreen.title
-                            subMappedElements:
-                              - name: title
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BoutiquePlatform:application.boutique.route.Client.entityScreen.title.title
-                                overriddenProperties: []
-                                deleted: false
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                          - name: style
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BoutiquePlatform:application.boutique.route.Client.entityScreen.style
-                            subMappedElements:
-                              - name: value
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BoutiquePlatform:application.boutique.route.Client.entityScreen.style.value
-                                subMappedElements:
-                                  - name: padding
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BoutiquePlatform:application.boutique.route.Client.entityScreen.style.value.padding
-                                    overriddenProperties: []
-                                    deleted: false
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                          - name: children
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BoutiquePlatform:application.boutique.route.Client.entityScreen.children
-                            subMappedElements:
-                              - name: selected
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BoutiquePlatform:application.boutique.route.Client.entityScreen.children.selected
-                                subMappedElements:
-                                  - name: type
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BoutiquePlatform:application.boutique.route.Client.entityScreen.children.selected.type
-                                    subMappedElements: []
-                                    overriddenProperties: []
-                                    deleted: false
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                              - name: screen
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BoutiquePlatform:application.boutique.route.Client.entityScreen.children.screen
-                                subMappedElements:
-                                  - name: selected
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BoutiquePlatform:application.boutique.route.Client.entityScreen.children.screen.selected
-                                    subMappedElements: []
-                                    overriddenProperties: []
-                                    deleted: false
-                                  - name: onChange
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BoutiquePlatform:application.boutique.route.Client.entityScreen.children.screen.onChange
-                                    subMappedElements:
-                                      - name: ecrire
-                                        instanceOf: Mapping:MappedElement
-                                        element: >-
-                                          BoutiquePlatform:application.boutique.route.Client.entityScreen.children.screen.onChange.ecrire
-                                        overriddenProperties: []
-                                        deleted: false
-                                    overriddenProperties: []
-                                    deleted: false
-                                    overriddenOrders: []
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                        overriddenProperties: []
-                        deleted: false
-                        overriddenOrders: []
-                    overriddenProperties: []
-                    deleted: false
-                    overriddenOrders: []
-                  - name: Commande
-                    instanceOf: Mapping:MappedElement
-                    element: BoutiquePlatform:application.boutique.route.Commande
-                    subMappedElements:
-                      - name: entityScreen
-                        instanceOf: Mapping:MappedElement
-                        element: >-
-                          BoutiquePlatform:application.boutique.route.Commande.entityScreen
-                        subMappedElements:
-                          - name: title
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BoutiquePlatform:application.boutique.route.Commande.entityScreen.title
-                            subMappedElements:
-                              - name: title
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BoutiquePlatform:application.boutique.route.Commande.entityScreen.title.title
-                                overriddenProperties: []
-                                deleted: false
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                          - name: style
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BoutiquePlatform:application.boutique.route.Commande.entityScreen.style
-                            subMappedElements:
-                              - name: value
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BoutiquePlatform:application.boutique.route.Commande.entityScreen.style.value
-                                subMappedElements:
-                                  - name: padding
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BoutiquePlatform:application.boutique.route.Commande.entityScreen.style.value.padding
-                                    overriddenProperties: []
-                                    deleted: false
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                          - name: children
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BoutiquePlatform:application.boutique.route.Commande.entityScreen.children
-                            subMappedElements:
-                              - name: selected
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BoutiquePlatform:application.boutique.route.Commande.entityScreen.children.selected
-                                subMappedElements:
-                                  - name: type
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BoutiquePlatform:application.boutique.route.Commande.entityScreen.children.selected.type
-                                    subMappedElements: []
-                                    overriddenProperties: []
-                                    deleted: false
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                              - name: screen
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BoutiquePlatform:application.boutique.route.Commande.entityScreen.children.screen
-                                subMappedElements:
-                                  - name: selected
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BoutiquePlatform:application.boutique.route.Commande.entityScreen.children.screen.selected
-                                    subMappedElements: []
-                                    overriddenProperties: []
-                                    deleted: false
-                                  - name: onChange
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BoutiquePlatform:application.boutique.route.Commande.entityScreen.children.screen.onChange
-                                    subMappedElements:
-                                      - name: ecrire
-                                        instanceOf: Mapping:MappedElement
-                                        element: >-
-                                          BoutiquePlatform:application.boutique.route.Commande.entityScreen.children.screen.onChange.ecrire
-                                        overriddenProperties: []
-                                        deleted: false
-                                    overriddenProperties: []
-                                    deleted: false
-                                    overriddenOrders: []
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                        overriddenProperties: []
-                        deleted: false
-                        overriddenOrders: []
-                    overriddenProperties: []
-                    deleted: false
-                    overriddenOrders: []
-                  - name: LigneDeCommande
-                    instanceOf: Mapping:MappedElement
-                    element: >-
-                      BoutiquePlatform:application.boutique.route.LigneDeCommande
-                    subMappedElements:
-                      - name: entityScreen
-                        instanceOf: Mapping:MappedElement
-                        element: >-
-                          BoutiquePlatform:application.boutique.route.LigneDeCommande.entityScreen
-                        subMappedElements:
-                          - name: title
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BoutiquePlatform:application.boutique.route.LigneDeCommande.entityScreen.title
-                            subMappedElements:
-                              - name: title
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BoutiquePlatform:application.boutique.route.LigneDeCommande.entityScreen.title.title
-                                overriddenProperties: []
-                                deleted: false
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                          - name: style
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BoutiquePlatform:application.boutique.route.LigneDeCommande.entityScreen.style
-                            subMappedElements:
-                              - name: value
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BoutiquePlatform:application.boutique.route.LigneDeCommande.entityScreen.style.value
-                                subMappedElements:
-                                  - name: padding
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BoutiquePlatform:application.boutique.route.LigneDeCommande.entityScreen.style.value.padding
-                                    overriddenProperties: []
-                                    deleted: false
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                          - name: children
-                            instanceOf: Mapping:MappedElement
-                            element: >-
-                              BoutiquePlatform:application.boutique.route.LigneDeCommande.entityScreen.children
-                            subMappedElements:
-                              - name: selected
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BoutiquePlatform:application.boutique.route.LigneDeCommande.entityScreen.children.selected
-                                subMappedElements:
-                                  - name: type
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BoutiquePlatform:application.boutique.route.LigneDeCommande.entityScreen.children.selected.type
-                                    subMappedElements: []
-                                    overriddenProperties: []
-                                    deleted: false
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                              - name: screen
-                                instanceOf: Mapping:MappedElement
-                                element: >-
-                                  BoutiquePlatform:application.boutique.route.LigneDeCommande.entityScreen.children.screen
-                                subMappedElements:
-                                  - name: selected
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BoutiquePlatform:application.boutique.route.LigneDeCommande.entityScreen.children.screen.selected
-                                    subMappedElements: []
-                                    overriddenProperties: []
-                                    deleted: false
-                                  - name: onChange
-                                    instanceOf: Mapping:MappedElement
-                                    element: >-
-                                      BoutiquePlatform:application.boutique.route.LigneDeCommande.entityScreen.children.screen.onChange
-                                    subMappedElements:
-                                      - name: ecrire
-                                        instanceOf: Mapping:MappedElement
-                                        element: >-
-                                          BoutiquePlatform:application.boutique.route.LigneDeCommande.entityScreen.children.screen.onChange.ecrire
-                                        overriddenProperties: []
-                                        deleted: false
-                                    overriddenProperties: []
-                                    deleted: false
-                                    overriddenOrders: []
-                                overriddenProperties: []
-                                deleted: false
-                                overriddenOrders: []
-                            overriddenProperties: []
-                            deleted: false
-                            overriddenOrders: []
-                        overriddenProperties: []
-                        deleted: false
-                        overriddenOrders: []
-                    overriddenProperties: []
-                    deleted: false
-                    overriddenOrders: []
-                overriddenProperties: []
-                deleted: false
-                overriddenOrders: []
-            overriddenProperties: []
-            deleted: false
-            overriddenOrders: []
           - name: DocumentList
             instanceOf: Mapping:MappedElement
             element: BoutiquePlatform:application.DocumentList
@@ -4667,6 +4186,939 @@ elements:
             subMappedElements: []
             overriddenProperties: []
             deleted: false
+          - name: BoutiqueApplication
+            instanceOf: Mapping:MappedElement
+            element: BoutiquePlatform:application.BoutiqueApplication
+            subMappedElements:
+              - name: title
+                instanceOf: Mapping:MappedElement
+                element: BoutiquePlatform:application.BoutiqueApplication.title
+                overriddenProperties: []
+                deleted: false
+            overriddenProperties: []
+            deleted: false
+            overriddenOrders: []
+          - name: boutique
+            instanceOf: Mapping:MappedElement
+            element: BoutiquePlatform:application.boutique
+            subMappedElements:
+              - name: title
+                instanceOf: Mapping:MappedElement
+                element: BoutiquePlatform:application.boutique.title
+                overriddenProperties: []
+                deleted: false
+              - name: Documents
+                instanceOf: Mapping:MappedElement
+                element: BoutiquePlatform:application.boutique.Documents
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: BoutiquePlatform:application.boutique.Documents.title
+                    overriddenProperties: []
+                    deleted: false
+                  - name: entityScreen
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BoutiquePlatform:application.boutique.Documents.entityScreen
+                    subMappedElements:
+                      - name: title
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.Documents.entityScreen.title
+                        subMappedElements:
+                          - name: title
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Documents.entityScreen.title.title
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: style
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.Documents.entityScreen.style
+                        subMappedElements:
+                          - name: value
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Documents.entityScreen.style.value
+                            subMappedElements:
+                              - name: padding
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Documents.entityScreen.style.value.padding
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: children
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.Documents.entityScreen.children
+                        subMappedElements:
+                          - name: selected
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Documents.entityScreen.children.selected
+                            subMappedElements:
+                              - name: type
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Documents.entityScreen.children.selected.type
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                          - name: screen
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Documents.entityScreen.children.screen
+                            subMappedElements:
+                              - name: selected
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Documents.entityScreen.children.screen.selected
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: onChange
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Documents.entityScreen.children.screen.onChange
+                                subMappedElements:
+                                  - name: ecrire
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BoutiquePlatform:application.boutique.Documents.entityScreen.children.screen.onChange.ecrire
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: Document
+                instanceOf: Mapping:MappedElement
+                element: BoutiquePlatform:application.boutique.Document
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: BoutiquePlatform:application.boutique.Document.title
+                    overriddenProperties: []
+                    deleted: false
+                  - name: document
+                    instanceOf: Mapping:MappedElement
+                    element: BoutiquePlatform:application.boutique.Document.document
+                    overriddenProperties: []
+                    deleted: false
+                  - name: entityScreen
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BoutiquePlatform:application.boutique.Document.entityScreen
+                    subMappedElements:
+                      - name: title
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.Document.entityScreen.title
+                        subMappedElements:
+                          - name: title
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Document.entityScreen.title.title
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: style
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.Document.entityScreen.style
+                        subMappedElements:
+                          - name: value
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Document.entityScreen.style.value
+                            subMappedElements:
+                              - name: padding
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Document.entityScreen.style.value.padding
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: children
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.Document.entityScreen.children
+                        subMappedElements:
+                          - name: selected
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Document.entityScreen.children.selected
+                            subMappedElements:
+                              - name: type
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Document.entityScreen.children.selected.type
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: value
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Document.entityScreen.children.selected.value
+                                subMappedElements:
+                                  - name: calcul
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BoutiquePlatform:application.boutique.Document.entityScreen.children.selected.value.calcul
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                          - name: screen
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Document.entityScreen.children.screen
+                            subMappedElements:
+                              - name: selected
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Document.entityScreen.children.screen.selected
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: onChange
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Document.entityScreen.children.screen.onChange
+                                subMappedElements:
+                                  - name: ecrire
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BoutiquePlatform:application.boutique.Document.entityScreen.children.screen.onChange.ecrire
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: Clients
+                instanceOf: Mapping:MappedElement
+                element: BoutiquePlatform:application.boutique.Clients
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: BoutiquePlatform:application.boutique.Clients.title
+                    overriddenProperties: []
+                    deleted: false
+                  - name: entityScreen
+                    instanceOf: Mapping:MappedElement
+                    element: BoutiquePlatform:application.boutique.Clients.entityScreen
+                    subMappedElements:
+                      - name: title
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.Clients.entityScreen.title
+                        subMappedElements:
+                          - name: title
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Clients.entityScreen.title.title
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: style
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.Clients.entityScreen.style
+                        subMappedElements:
+                          - name: value
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Clients.entityScreen.style.value
+                            subMappedElements:
+                              - name: padding
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Clients.entityScreen.style.value.padding
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: children
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.Clients.entityScreen.children
+                        subMappedElements:
+                          - name: selected
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Clients.entityScreen.children.selected
+                            subMappedElements:
+                              - name: type
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Clients.entityScreen.children.selected.type
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                          - name: screen
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Clients.entityScreen.children.screen
+                            subMappedElements:
+                              - name: selected
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Clients.entityScreen.children.screen.selected
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: onChange
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Clients.entityScreen.children.screen.onChange
+                                subMappedElements:
+                                  - name: ecrire
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BoutiquePlatform:application.boutique.Clients.entityScreen.children.screen.onChange.ecrire
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: Client
+                instanceOf: Mapping:MappedElement
+                element: BoutiquePlatform:application.boutique.Client
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: BoutiquePlatform:application.boutique.Client.title
+                    overriddenProperties: []
+                    deleted: false
+                  - name: client
+                    instanceOf: Mapping:MappedElement
+                    element: BoutiquePlatform:application.boutique.Client.client
+                    overriddenProperties: []
+                    deleted: false
+                  - name: entityScreen
+                    instanceOf: Mapping:MappedElement
+                    element: BoutiquePlatform:application.boutique.Client.entityScreen
+                    subMappedElements:
+                      - name: title
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.Client.entityScreen.title
+                        subMappedElements:
+                          - name: title
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Client.entityScreen.title.title
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: style
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.Client.entityScreen.style
+                        subMappedElements:
+                          - name: value
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Client.entityScreen.style.value
+                            subMappedElements:
+                              - name: padding
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Client.entityScreen.style.value.padding
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: children
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.Client.entityScreen.children
+                        subMappedElements:
+                          - name: selected
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Client.entityScreen.children.selected
+                            subMappedElements:
+                              - name: type
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Client.entityScreen.children.selected.type
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: value
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Client.entityScreen.children.selected.value
+                                subMappedElements:
+                                  - name: calcul
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BoutiquePlatform:application.boutique.Client.entityScreen.children.selected.value.calcul
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                          - name: screen
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Client.entityScreen.children.screen
+                            subMappedElements:
+                              - name: selected
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Client.entityScreen.children.screen.selected
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: onChange
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Client.entityScreen.children.screen.onChange
+                                subMappedElements:
+                                  - name: ecrire
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BoutiquePlatform:application.boutique.Client.entityScreen.children.screen.onChange.ecrire
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: Commandes
+                instanceOf: Mapping:MappedElement
+                element: BoutiquePlatform:application.boutique.Commandes
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: BoutiquePlatform:application.boutique.Commandes.title
+                    overriddenProperties: []
+                    deleted: false
+                  - name: entityScreen
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BoutiquePlatform:application.boutique.Commandes.entityScreen
+                    subMappedElements:
+                      - name: title
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.Commandes.entityScreen.title
+                        subMappedElements:
+                          - name: title
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Commandes.entityScreen.title.title
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: style
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.Commandes.entityScreen.style
+                        subMappedElements:
+                          - name: value
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Commandes.entityScreen.style.value
+                            subMappedElements:
+                              - name: padding
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Commandes.entityScreen.style.value.padding
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: children
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.Commandes.entityScreen.children
+                        subMappedElements:
+                          - name: selected
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Commandes.entityScreen.children.selected
+                            subMappedElements:
+                              - name: type
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Commandes.entityScreen.children.selected.type
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                          - name: screen
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Commandes.entityScreen.children.screen
+                            subMappedElements:
+                              - name: selected
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Commandes.entityScreen.children.screen.selected
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: onChange
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Commandes.entityScreen.children.screen.onChange
+                                subMappedElements:
+                                  - name: ecrire
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BoutiquePlatform:application.boutique.Commandes.entityScreen.children.screen.onChange.ecrire
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: Commande
+                instanceOf: Mapping:MappedElement
+                element: BoutiquePlatform:application.boutique.Commande
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: BoutiquePlatform:application.boutique.Commande.title
+                    overriddenProperties: []
+                    deleted: false
+                  - name: commande
+                    instanceOf: Mapping:MappedElement
+                    element: BoutiquePlatform:application.boutique.Commande.commande
+                    overriddenProperties: []
+                    deleted: false
+                  - name: entityScreen
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BoutiquePlatform:application.boutique.Commande.entityScreen
+                    subMappedElements:
+                      - name: title
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.Commande.entityScreen.title
+                        subMappedElements:
+                          - name: title
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Commande.entityScreen.title.title
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: style
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.Commande.entityScreen.style
+                        subMappedElements:
+                          - name: value
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Commande.entityScreen.style.value
+                            subMappedElements:
+                              - name: padding
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Commande.entityScreen.style.value.padding
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: children
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.Commande.entityScreen.children
+                        subMappedElements:
+                          - name: selected
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Commande.entityScreen.children.selected
+                            subMappedElements:
+                              - name: type
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Commande.entityScreen.children.selected.type
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: value
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Commande.entityScreen.children.selected.value
+                                subMappedElements:
+                                  - name: calcul
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BoutiquePlatform:application.boutique.Commande.entityScreen.children.selected.value.calcul
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                          - name: screen
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.Commande.entityScreen.children.screen
+                            subMappedElements:
+                              - name: selected
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Commande.entityScreen.children.screen.selected
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: onChange
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.Commande.entityScreen.children.screen.onChange
+                                subMappedElements:
+                                  - name: ecrire
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BoutiquePlatform:application.boutique.Commande.entityScreen.children.screen.onChange.ecrire
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: LigneDeCommandes
+                instanceOf: Mapping:MappedElement
+                element: BoutiquePlatform:application.boutique.LigneDeCommandes
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BoutiquePlatform:application.boutique.LigneDeCommandes.title
+                    overriddenProperties: []
+                    deleted: false
+                  - name: entityScreen
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BoutiquePlatform:application.boutique.LigneDeCommandes.entityScreen
+                    subMappedElements:
+                      - name: title
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.LigneDeCommandes.entityScreen.title
+                        subMappedElements:
+                          - name: title
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.LigneDeCommandes.entityScreen.title.title
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: style
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.LigneDeCommandes.entityScreen.style
+                        subMappedElements:
+                          - name: value
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.LigneDeCommandes.entityScreen.style.value
+                            subMappedElements:
+                              - name: padding
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.LigneDeCommandes.entityScreen.style.value.padding
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: children
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.LigneDeCommandes.entityScreen.children
+                        subMappedElements:
+                          - name: selected
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.LigneDeCommandes.entityScreen.children.selected
+                            subMappedElements:
+                              - name: type
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.LigneDeCommandes.entityScreen.children.selected.type
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                          - name: screen
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.LigneDeCommandes.entityScreen.children.screen
+                            subMappedElements:
+                              - name: selected
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.LigneDeCommandes.entityScreen.children.screen.selected
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: onChange
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.LigneDeCommandes.entityScreen.children.screen.onChange
+                                subMappedElements:
+                                  - name: ecrire
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BoutiquePlatform:application.boutique.LigneDeCommandes.entityScreen.children.screen.onChange.ecrire
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: LigneDeCommande
+                instanceOf: Mapping:MappedElement
+                element: BoutiquePlatform:application.boutique.LigneDeCommande
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BoutiquePlatform:application.boutique.LigneDeCommande.title
+                    overriddenProperties: []
+                    deleted: false
+                  - name: ligneDeCommande
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BoutiquePlatform:application.boutique.LigneDeCommande.ligneDeCommande
+                    overriddenProperties: []
+                    deleted: false
+                  - name: entityScreen
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BoutiquePlatform:application.boutique.LigneDeCommande.entityScreen
+                    subMappedElements:
+                      - name: title
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.LigneDeCommande.entityScreen.title
+                        subMappedElements:
+                          - name: title
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.LigneDeCommande.entityScreen.title.title
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: style
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.LigneDeCommande.entityScreen.style
+                        subMappedElements:
+                          - name: value
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.LigneDeCommande.entityScreen.style.value
+                            subMappedElements:
+                              - name: padding
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.LigneDeCommande.entityScreen.style.value.padding
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                      - name: children
+                        instanceOf: Mapping:MappedElement
+                        element: >-
+                          BoutiquePlatform:application.boutique.LigneDeCommande.entityScreen.children
+                        subMappedElements:
+                          - name: selected
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.LigneDeCommande.entityScreen.children.selected
+                            subMappedElements:
+                              - name: type
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.LigneDeCommande.entityScreen.children.selected.type
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: value
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.LigneDeCommande.entityScreen.children.selected.value
+                                subMappedElements:
+                                  - name: calcul
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BoutiquePlatform:application.boutique.LigneDeCommande.entityScreen.children.selected.value.calcul
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                          - name: screen
+                            instanceOf: Mapping:MappedElement
+                            element: >-
+                              BoutiquePlatform:application.boutique.LigneDeCommande.entityScreen.children.screen
+                            subMappedElements:
+                              - name: selected
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.LigneDeCommande.entityScreen.children.screen.selected
+                                subMappedElements: []
+                                overriddenProperties: []
+                                deleted: false
+                              - name: onChange
+                                instanceOf: Mapping:MappedElement
+                                element: >-
+                                  BoutiquePlatform:application.boutique.LigneDeCommande.entityScreen.children.screen.onChange
+                                subMappedElements:
+                                  - name: ecrire
+                                    instanceOf: Mapping:MappedElement
+                                    element: >-
+                                      BoutiquePlatform:application.boutique.LigneDeCommande.entityScreen.children.screen.onChange.ecrire
+                                    overriddenProperties: []
+                                    deleted: false
+                                overriddenProperties: []
+                                deleted: false
+                            overriddenProperties: []
+                            deleted: false
+                        overriddenProperties: []
+                        deleted: false
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: DocumentMenu
+                instanceOf: Mapping:MappedElement
+                element: BoutiquePlatform:application.boutique.DocumentMenu
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: BoutiquePlatform:application.boutique.DocumentMenu.title
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: ClientMenu
+                instanceOf: Mapping:MappedElement
+                element: BoutiquePlatform:application.boutique.ClientMenu
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: BoutiquePlatform:application.boutique.ClientMenu.title
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: CommandeMenu
+                instanceOf: Mapping:MappedElement
+                element: BoutiquePlatform:application.boutique.CommandeMenu
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: BoutiquePlatform:application.boutique.CommandeMenu.title
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+              - name: LigneDeCommandeMenu
+                instanceOf: Mapping:MappedElement
+                element: BoutiquePlatform:application.boutique.LigneDeCommandeMenu
+                subMappedElements:
+                  - name: title
+                    instanceOf: Mapping:MappedElement
+                    element: >-
+                      BoutiquePlatform:application.boutique.LigneDeCommandeMenu.title
+                    overriddenProperties: []
+                    deleted: false
+                overriddenProperties: []
+                deleted: false
+            overriddenProperties: []
+            deleted: false
         overriddenOrders: []
       - name: Document
         instanceOf: Platform:Entity
@@ -7135,274 +7587,585 @@ elements:
           instanceOf: Platform:I18nString
           en: Boutique
           fr: Boutique
-        buttons:
+        routes:
+          - name: Documents
+            instanceOf: Platform:Route
+            title:
+              name: title
+              instanceOf: Platform:I18nString
+              en: Documents
+              fr: Documents
+            page:
+              name: entityScreen
+              instanceOf: Platform:component.ComponentInstance
+              component: PlatformComponents:layout.Page
+              values:
+                - name: title
+                  instanceOf: Platform:component.I18nTextValue
+                  property: PlatformComponents:layout.Page.title
+                  value:
+                    name: title
+                    instanceOf: Platform:I18nString
+                    en: Documents
+                    fr: Documents
+                - name: style
+                  instanceOf: Platform:component.StyleValue
+                  property: PlatformComponents:layout.Page.style
+                  value:
+                    name: value
+                    instanceOf: Platform:Style
+                    padding:
+                      name: padding
+                      instanceOf: Platform:Sides
+                      all: 0
+                - name: children
+                  instanceOf: Platform:component.ZoneValue
+                  property: PlatformComponents:layout.Page.children
+                  children:
+                    - name: selected
+                      instanceOf: Platform:component.ComponentInstance
+                      component: PlatformComponents:data.State
+                      values:
+                        - name: type
+                          instanceOf: Platform:component.ElementValue
+                          property: PlatformComponents:data.State.type
+                          value:
+                            - BoutiquePlatform:application.Document
+                    - name: screen
+                      instanceOf: Platform:component.ComponentInstance
+                      component: BoutiquePlatform:application.DocumentScreen
+                      values:
+                        - name: selected
+                          instanceOf: Platform:component.DocumentsValue
+                          property: BoutiquePlatform:application.DocumentScreen.selected
+                          source: >-
+                            BoutiquePlatform:application.boutique.Documents.entityScreen.children.selected
+                        - name: onChange
+                          instanceOf: Platform:component.EventValue
+                          property: BoutiquePlatform:application.DocumentScreen.onChange
+                          actions:
+                            - name: ecrire
+                              instanceOf: Platform:actions.SetState
+                              state: >-
+                                BoutiquePlatform:application.boutique.Documents.entityScreen.children.selected
           - name: Document
-            instanceOf: Platform:ModuleButton
-            path: /boutique/documents
+            instanceOf: Platform:Route
             title:
               name: title
               instanceOf: Platform:I18nString
               en: Document
               fr: Document
+            params:
+              - name: document
+                instanceOf: Platform:RouteParam
+                type: Core:String
+            page:
+              name: entityScreen
+              instanceOf: Platform:component.ComponentInstance
+              component: PlatformComponents:layout.Page
+              values:
+                - name: title
+                  instanceOf: Platform:component.I18nTextValue
+                  property: PlatformComponents:layout.Page.title
+                  value:
+                    name: title
+                    instanceOf: Platform:I18nString
+                    en: Documents
+                    fr: Documents
+                - name: style
+                  instanceOf: Platform:component.StyleValue
+                  property: PlatformComponents:layout.Page.style
+                  value:
+                    name: value
+                    instanceOf: Platform:Style
+                    padding:
+                      name: padding
+                      instanceOf: Platform:Sides
+                      all: 0
+                - name: children
+                  instanceOf: Platform:component.ZoneValue
+                  property: PlatformComponents:layout.Page.children
+                  children:
+                    - name: selected
+                      instanceOf: Platform:component.ComponentInstance
+                      component: PlatformComponents:data.State
+                      values:
+                        - name: type
+                          instanceOf: Platform:component.ElementValue
+                          property: PlatformComponents:data.State.type
+                          value:
+                            - BoutiquePlatform:application.Document
+                        - name: value
+                          instanceOf: Platform:component.DocumentsValue
+                          property: PlatformComponents:data.State.value
+                          expression:
+                            name: calcul
+                            instanceOf: Platform:Expression
+                            compute: >
+                              export default (scope, docs) => docs.find((doc) =>
+                              String(doc._id) === String(scope.document))
+                    - name: screen
+                      instanceOf: Platform:component.ComponentInstance
+                      component: BoutiquePlatform:application.DocumentScreen
+                      values:
+                        - name: selected
+                          instanceOf: Platform:component.DocumentsValue
+                          property: BoutiquePlatform:application.DocumentScreen.selected
+                          source: >-
+                            BoutiquePlatform:application.boutique.Document.entityScreen.children.selected
+                        - name: onChange
+                          instanceOf: Platform:component.EventValue
+                          property: BoutiquePlatform:application.DocumentScreen.onChange
+                          actions:
+                            - name: ecrire
+                              instanceOf: Platform:actions.SetState
+                              state: >-
+                                BoutiquePlatform:application.boutique.Document.entityScreen.children.selected
+          - name: Clients
+            instanceOf: Platform:Route
+            title:
+              name: title
+              instanceOf: Platform:I18nString
+              en: Clients
+              fr: Clients
+            page:
+              name: entityScreen
+              instanceOf: Platform:component.ComponentInstance
+              component: PlatformComponents:layout.Page
+              values:
+                - name: title
+                  instanceOf: Platform:component.I18nTextValue
+                  property: PlatformComponents:layout.Page.title
+                  value:
+                    name: title
+                    instanceOf: Platform:I18nString
+                    en: Clients
+                    fr: Clients
+                - name: style
+                  instanceOf: Platform:component.StyleValue
+                  property: PlatformComponents:layout.Page.style
+                  value:
+                    name: value
+                    instanceOf: Platform:Style
+                    padding:
+                      name: padding
+                      instanceOf: Platform:Sides
+                      all: 0
+                - name: children
+                  instanceOf: Platform:component.ZoneValue
+                  property: PlatformComponents:layout.Page.children
+                  children:
+                    - name: selected
+                      instanceOf: Platform:component.ComponentInstance
+                      component: PlatformComponents:data.State
+                      values:
+                        - name: type
+                          instanceOf: Platform:component.ElementValue
+                          property: PlatformComponents:data.State.type
+                          value:
+                            - BoutiquePlatform:application.Client
+                    - name: screen
+                      instanceOf: Platform:component.ComponentInstance
+                      component: BoutiquePlatform:application.ClientScreen
+                      values:
+                        - name: selected
+                          instanceOf: Platform:component.DocumentsValue
+                          property: BoutiquePlatform:application.ClientScreen.selected
+                          source: >-
+                            BoutiquePlatform:application.boutique.Clients.entityScreen.children.selected
+                        - name: onChange
+                          instanceOf: Platform:component.EventValue
+                          property: BoutiquePlatform:application.ClientScreen.onChange
+                          actions:
+                            - name: ecrire
+                              instanceOf: Platform:actions.SetState
+                              state: >-
+                                BoutiquePlatform:application.boutique.Clients.entityScreen.children.selected
           - name: Client
-            instanceOf: Platform:ModuleButton
-            path: /boutique/clients
+            instanceOf: Platform:Route
             title:
               name: title
               instanceOf: Platform:I18nString
               en: Client
               fr: Client
+            params:
+              - name: client
+                instanceOf: Platform:RouteParam
+                type: Core:String
+            page:
+              name: entityScreen
+              instanceOf: Platform:component.ComponentInstance
+              component: PlatformComponents:layout.Page
+              values:
+                - name: title
+                  instanceOf: Platform:component.I18nTextValue
+                  property: PlatformComponents:layout.Page.title
+                  value:
+                    name: title
+                    instanceOf: Platform:I18nString
+                    en: Clients
+                    fr: Clients
+                - name: style
+                  instanceOf: Platform:component.StyleValue
+                  property: PlatformComponents:layout.Page.style
+                  value:
+                    name: value
+                    instanceOf: Platform:Style
+                    padding:
+                      name: padding
+                      instanceOf: Platform:Sides
+                      all: 0
+                - name: children
+                  instanceOf: Platform:component.ZoneValue
+                  property: PlatformComponents:layout.Page.children
+                  children:
+                    - name: selected
+                      instanceOf: Platform:component.ComponentInstance
+                      component: PlatformComponents:data.State
+                      values:
+                        - name: type
+                          instanceOf: Platform:component.ElementValue
+                          property: PlatformComponents:data.State.type
+                          value:
+                            - BoutiquePlatform:application.Client
+                        - name: value
+                          instanceOf: Platform:component.DocumentsValue
+                          property: PlatformComponents:data.State.value
+                          expression:
+                            name: calcul
+                            instanceOf: Platform:Expression
+                            compute: >
+                              export default (scope, docs) => docs.find((doc) =>
+                              String(doc._id) === String(scope.client))
+                    - name: screen
+                      instanceOf: Platform:component.ComponentInstance
+                      component: BoutiquePlatform:application.ClientScreen
+                      values:
+                        - name: selected
+                          instanceOf: Platform:component.DocumentsValue
+                          property: BoutiquePlatform:application.ClientScreen.selected
+                          source: >-
+                            BoutiquePlatform:application.boutique.Client.entityScreen.children.selected
+                        - name: onChange
+                          instanceOf: Platform:component.EventValue
+                          property: BoutiquePlatform:application.ClientScreen.onChange
+                          actions:
+                            - name: ecrire
+                              instanceOf: Platform:actions.SetState
+                              state: >-
+                                BoutiquePlatform:application.boutique.Client.entityScreen.children.selected
+          - name: Commandes
+            instanceOf: Platform:Route
+            title:
+              name: title
+              instanceOf: Platform:I18nString
+              en: Commandes
+              fr: Commandes
+            page:
+              name: entityScreen
+              instanceOf: Platform:component.ComponentInstance
+              component: PlatformComponents:layout.Page
+              values:
+                - name: title
+                  instanceOf: Platform:component.I18nTextValue
+                  property: PlatformComponents:layout.Page.title
+                  value:
+                    name: title
+                    instanceOf: Platform:I18nString
+                    en: Commandes
+                    fr: Commandes
+                - name: style
+                  instanceOf: Platform:component.StyleValue
+                  property: PlatformComponents:layout.Page.style
+                  value:
+                    name: value
+                    instanceOf: Platform:Style
+                    padding:
+                      name: padding
+                      instanceOf: Platform:Sides
+                      all: 0
+                - name: children
+                  instanceOf: Platform:component.ZoneValue
+                  property: PlatformComponents:layout.Page.children
+                  children:
+                    - name: selected
+                      instanceOf: Platform:component.ComponentInstance
+                      component: PlatformComponents:data.State
+                      values:
+                        - name: type
+                          instanceOf: Platform:component.ElementValue
+                          property: PlatformComponents:data.State.type
+                          value:
+                            - BoutiquePlatform:application.Commande
+                    - name: screen
+                      instanceOf: Platform:component.ComponentInstance
+                      component: BoutiquePlatform:application.CommandeScreen
+                      values:
+                        - name: selected
+                          instanceOf: Platform:component.DocumentsValue
+                          property: BoutiquePlatform:application.CommandeScreen.selected
+                          source: >-
+                            BoutiquePlatform:application.boutique.Commandes.entityScreen.children.selected
+                        - name: onChange
+                          instanceOf: Platform:component.EventValue
+                          property: BoutiquePlatform:application.CommandeScreen.onChange
+                          actions:
+                            - name: ecrire
+                              instanceOf: Platform:actions.SetState
+                              state: >-
+                                BoutiquePlatform:application.boutique.Commandes.entityScreen.children.selected
           - name: Commande
-            instanceOf: Platform:ModuleButton
-            path: /boutique/commandes
+            instanceOf: Platform:Route
             title:
               name: title
               instanceOf: Platform:I18nString
               en: Commande
               fr: Commande
+            params:
+              - name: commande
+                instanceOf: Platform:RouteParam
+                type: Core:String
+            page:
+              name: entityScreen
+              instanceOf: Platform:component.ComponentInstance
+              component: PlatformComponents:layout.Page
+              values:
+                - name: title
+                  instanceOf: Platform:component.I18nTextValue
+                  property: PlatformComponents:layout.Page.title
+                  value:
+                    name: title
+                    instanceOf: Platform:I18nString
+                    en: Commandes
+                    fr: Commandes
+                - name: style
+                  instanceOf: Platform:component.StyleValue
+                  property: PlatformComponents:layout.Page.style
+                  value:
+                    name: value
+                    instanceOf: Platform:Style
+                    padding:
+                      name: padding
+                      instanceOf: Platform:Sides
+                      all: 0
+                - name: children
+                  instanceOf: Platform:component.ZoneValue
+                  property: PlatformComponents:layout.Page.children
+                  children:
+                    - name: selected
+                      instanceOf: Platform:component.ComponentInstance
+                      component: PlatformComponents:data.State
+                      values:
+                        - name: type
+                          instanceOf: Platform:component.ElementValue
+                          property: PlatformComponents:data.State.type
+                          value:
+                            - BoutiquePlatform:application.Commande
+                        - name: value
+                          instanceOf: Platform:component.DocumentsValue
+                          property: PlatformComponents:data.State.value
+                          expression:
+                            name: calcul
+                            instanceOf: Platform:Expression
+                            compute: >
+                              export default (scope, docs) => docs.find((doc) =>
+                              String(doc._id) === String(scope.commande))
+                    - name: screen
+                      instanceOf: Platform:component.ComponentInstance
+                      component: BoutiquePlatform:application.CommandeScreen
+                      values:
+                        - name: selected
+                          instanceOf: Platform:component.DocumentsValue
+                          property: BoutiquePlatform:application.CommandeScreen.selected
+                          source: >-
+                            BoutiquePlatform:application.boutique.Commande.entityScreen.children.selected
+                        - name: onChange
+                          instanceOf: Platform:component.EventValue
+                          property: BoutiquePlatform:application.CommandeScreen.onChange
+                          actions:
+                            - name: ecrire
+                              instanceOf: Platform:actions.SetState
+                              state: >-
+                                BoutiquePlatform:application.boutique.Commande.entityScreen.children.selected
+          - name: LigneDeCommandes
+            instanceOf: Platform:Route
+            title:
+              name: title
+              instanceOf: Platform:I18nString
+              en: Ligne de commandes
+              fr: Ligne de commandes
+            page:
+              name: entityScreen
+              instanceOf: Platform:component.ComponentInstance
+              component: PlatformComponents:layout.Page
+              values:
+                - name: title
+                  instanceOf: Platform:component.I18nTextValue
+                  property: PlatformComponents:layout.Page.title
+                  value:
+                    name: title
+                    instanceOf: Platform:I18nString
+                    en: Ligne de commandes
+                    fr: Ligne de commandes
+                - name: style
+                  instanceOf: Platform:component.StyleValue
+                  property: PlatformComponents:layout.Page.style
+                  value:
+                    name: value
+                    instanceOf: Platform:Style
+                    padding:
+                      name: padding
+                      instanceOf: Platform:Sides
+                      all: 0
+                - name: children
+                  instanceOf: Platform:component.ZoneValue
+                  property: PlatformComponents:layout.Page.children
+                  children:
+                    - name: selected
+                      instanceOf: Platform:component.ComponentInstance
+                      component: PlatformComponents:data.State
+                      values:
+                        - name: type
+                          instanceOf: Platform:component.ElementValue
+                          property: PlatformComponents:data.State.type
+                          value:
+                            - BoutiquePlatform:application.LigneDeCommande
+                    - name: screen
+                      instanceOf: Platform:component.ComponentInstance
+                      component: BoutiquePlatform:application.LigneDeCommandeScreen
+                      values:
+                        - name: selected
+                          instanceOf: Platform:component.DocumentsValue
+                          property: >-
+                            BoutiquePlatform:application.LigneDeCommandeScreen.selected
+                          source: >-
+                            BoutiquePlatform:application.boutique.LigneDeCommandes.entityScreen.children.selected
+                        - name: onChange
+                          instanceOf: Platform:component.EventValue
+                          property: >-
+                            BoutiquePlatform:application.LigneDeCommandeScreen.onChange
+                          actions:
+                            - name: ecrire
+                              instanceOf: Platform:actions.SetState
+                              state: >-
+                                BoutiquePlatform:application.boutique.LigneDeCommandes.entityScreen.children.selected
           - name: LigneDeCommande
-            instanceOf: Platform:ModuleButton
-            path: /boutique/lignedecommandes
+            instanceOf: Platform:Route
             title:
               name: title
               instanceOf: Platform:I18nString
               en: Ligne de commande
               fr: Ligne de commande
-        route:
-          name: route
-          instanceOf: Platform:Route
-          path: /boutique
-          children:
-            - name: Document
-              instanceOf: Platform:Route
-              path: documents
-              page:
-                name: entityScreen
-                instanceOf: Platform:component.ComponentInstance
-                component: PlatformComponents:layout.Page
-                values:
-                  - name: title
-                    instanceOf: Platform:component.I18nTextValue
-                    property: PlatformComponents:layout.Page.title
-                    value:
-                      name: title
-                      instanceOf: Platform:I18nString
-                      en: Documents
-                      fr: Documents
-                  - name: style
-                    instanceOf: Platform:component.StyleValue
-                    property: PlatformComponents:layout.Page.style
-                    value:
-                      name: value
-                      instanceOf: Platform:Style
-                      padding:
-                        name: padding
-                        instanceOf: Platform:Sides
-                        all: 0
-                  - name: children
-                    instanceOf: Platform:component.ZoneValue
-                    property: PlatformComponents:layout.Page.children
-                    children:
-                      - name: selected
-                        instanceOf: Platform:component.ComponentInstance
-                        component: PlatformComponents:data.State
-                        values:
-                          - name: type
-                            instanceOf: Platform:component.ElementValue
-                            property: PlatformComponents:data.State.type
-                            value:
-                              - BoutiquePlatform:application.Document
-                      - name: screen
-                        instanceOf: Platform:component.ComponentInstance
-                        component: BoutiquePlatform:application.DocumentScreen
-                        values:
-                          - name: selected
-                            instanceOf: Platform:component.DocumentsValue
-                            property: >-
-                              BoutiquePlatform:application.DocumentScreen.selected
-                            source: >-
-                              BoutiquePlatform:application.boutique.route.Document.entityScreen.children.selected
-                          - name: onChange
-                            instanceOf: Platform:component.EventValue
-                            property: >-
-                              BoutiquePlatform:application.DocumentScreen.onChange
-                            actions:
-                              - name: ecrire
-                                instanceOf: Platform:actions.SetState
-                                state: >-
-                                  BoutiquePlatform:application.boutique.route.Document.entityScreen.children.selected
-            - name: Client
-              instanceOf: Platform:Route
-              path: clients
-              page:
-                name: entityScreen
-                instanceOf: Platform:component.ComponentInstance
-                component: PlatformComponents:layout.Page
-                values:
-                  - name: title
-                    instanceOf: Platform:component.I18nTextValue
-                    property: PlatformComponents:layout.Page.title
-                    value:
-                      name: title
-                      instanceOf: Platform:I18nString
-                      en: Clients
-                      fr: Clients
-                  - name: style
-                    instanceOf: Platform:component.StyleValue
-                    property: PlatformComponents:layout.Page.style
-                    value:
-                      name: value
-                      instanceOf: Platform:Style
-                      padding:
-                        name: padding
-                        instanceOf: Platform:Sides
-                        all: 0
-                  - name: children
-                    instanceOf: Platform:component.ZoneValue
-                    property: PlatformComponents:layout.Page.children
-                    children:
-                      - name: selected
-                        instanceOf: Platform:component.ComponentInstance
-                        component: PlatformComponents:data.State
-                        values:
-                          - name: type
-                            instanceOf: Platform:component.ElementValue
-                            property: PlatformComponents:data.State.type
-                            value:
-                              - BoutiquePlatform:application.Client
-                      - name: screen
-                        instanceOf: Platform:component.ComponentInstance
-                        component: BoutiquePlatform:application.ClientScreen
-                        values:
-                          - name: selected
-                            instanceOf: Platform:component.DocumentsValue
-                            property: BoutiquePlatform:application.ClientScreen.selected
-                            source: >-
-                              BoutiquePlatform:application.boutique.route.Client.entityScreen.children.selected
-                          - name: onChange
-                            instanceOf: Platform:component.EventValue
-                            property: BoutiquePlatform:application.ClientScreen.onChange
-                            actions:
-                              - name: ecrire
-                                instanceOf: Platform:actions.SetState
-                                state: >-
-                                  BoutiquePlatform:application.boutique.route.Client.entityScreen.children.selected
-            - name: Commande
-              instanceOf: Platform:Route
-              path: commandes
-              page:
-                name: entityScreen
-                instanceOf: Platform:component.ComponentInstance
-                component: PlatformComponents:layout.Page
-                values:
-                  - name: title
-                    instanceOf: Platform:component.I18nTextValue
-                    property: PlatformComponents:layout.Page.title
-                    value:
-                      name: title
-                      instanceOf: Platform:I18nString
-                      en: Commandes
-                      fr: Commandes
-                  - name: style
-                    instanceOf: Platform:component.StyleValue
-                    property: PlatformComponents:layout.Page.style
-                    value:
-                      name: value
-                      instanceOf: Platform:Style
-                      padding:
-                        name: padding
-                        instanceOf: Platform:Sides
-                        all: 0
-                  - name: children
-                    instanceOf: Platform:component.ZoneValue
-                    property: PlatformComponents:layout.Page.children
-                    children:
-                      - name: selected
-                        instanceOf: Platform:component.ComponentInstance
-                        component: PlatformComponents:data.State
-                        values:
-                          - name: type
-                            instanceOf: Platform:component.ElementValue
-                            property: PlatformComponents:data.State.type
-                            value:
-                              - BoutiquePlatform:application.Commande
-                      - name: screen
-                        instanceOf: Platform:component.ComponentInstance
-                        component: BoutiquePlatform:application.CommandeScreen
-                        values:
-                          - name: selected
-                            instanceOf: Platform:component.DocumentsValue
-                            property: >-
-                              BoutiquePlatform:application.CommandeScreen.selected
-                            source: >-
-                              BoutiquePlatform:application.boutique.route.Commande.entityScreen.children.selected
-                          - name: onChange
-                            instanceOf: Platform:component.EventValue
-                            property: >-
-                              BoutiquePlatform:application.CommandeScreen.onChange
-                            actions:
-                              - name: ecrire
-                                instanceOf: Platform:actions.SetState
-                                state: >-
-                                  BoutiquePlatform:application.boutique.route.Commande.entityScreen.children.selected
-            - name: LigneDeCommande
-              instanceOf: Platform:Route
-              path: lignedecommandes
-              page:
-                name: entityScreen
-                instanceOf: Platform:component.ComponentInstance
-                component: PlatformComponents:layout.Page
-                values:
-                  - name: title
-                    instanceOf: Platform:component.I18nTextValue
-                    property: PlatformComponents:layout.Page.title
-                    value:
-                      name: title
-                      instanceOf: Platform:I18nString
-                      en: Ligne de commandes
-                      fr: Ligne de commandes
-                  - name: style
-                    instanceOf: Platform:component.StyleValue
-                    property: PlatformComponents:layout.Page.style
-                    value:
-                      name: value
-                      instanceOf: Platform:Style
-                      padding:
-                        name: padding
-                        instanceOf: Platform:Sides
-                        all: 0
-                  - name: children
-                    instanceOf: Platform:component.ZoneValue
-                    property: PlatformComponents:layout.Page.children
-                    children:
-                      - name: selected
-                        instanceOf: Platform:component.ComponentInstance
-                        component: PlatformComponents:data.State
-                        values:
-                          - name: type
-                            instanceOf: Platform:component.ElementValue
-                            property: PlatformComponents:data.State.type
-                            value:
-                              - BoutiquePlatform:application.LigneDeCommande
-                      - name: screen
-                        instanceOf: Platform:component.ComponentInstance
-                        component: BoutiquePlatform:application.LigneDeCommandeScreen
-                        values:
-                          - name: selected
-                            instanceOf: Platform:component.DocumentsValue
-                            property: >-
-                              BoutiquePlatform:application.LigneDeCommandeScreen.selected
-                            source: >-
-                              BoutiquePlatform:application.boutique.route.LigneDeCommande.entityScreen.children.selected
-                          - name: onChange
-                            instanceOf: Platform:component.EventValue
-                            property: >-
-                              BoutiquePlatform:application.LigneDeCommandeScreen.onChange
-                            actions:
-                              - name: ecrire
-                                instanceOf: Platform:actions.SetState
-                                state: >-
-                                  BoutiquePlatform:application.boutique.route.LigneDeCommande.entityScreen.children.selected
+            params:
+              - name: ligneDeCommande
+                instanceOf: Platform:RouteParam
+                type: Core:String
+            page:
+              name: entityScreen
+              instanceOf: Platform:component.ComponentInstance
+              component: PlatformComponents:layout.Page
+              values:
+                - name: title
+                  instanceOf: Platform:component.I18nTextValue
+                  property: PlatformComponents:layout.Page.title
+                  value:
+                    name: title
+                    instanceOf: Platform:I18nString
+                    en: Ligne de commandes
+                    fr: Ligne de commandes
+                - name: style
+                  instanceOf: Platform:component.StyleValue
+                  property: PlatformComponents:layout.Page.style
+                  value:
+                    name: value
+                    instanceOf: Platform:Style
+                    padding:
+                      name: padding
+                      instanceOf: Platform:Sides
+                      all: 0
+                - name: children
+                  instanceOf: Platform:component.ZoneValue
+                  property: PlatformComponents:layout.Page.children
+                  children:
+                    - name: selected
+                      instanceOf: Platform:component.ComponentInstance
+                      component: PlatformComponents:data.State
+                      values:
+                        - name: type
+                          instanceOf: Platform:component.ElementValue
+                          property: PlatformComponents:data.State.type
+                          value:
+                            - BoutiquePlatform:application.LigneDeCommande
+                        - name: value
+                          instanceOf: Platform:component.DocumentsValue
+                          property: PlatformComponents:data.State.value
+                          expression:
+                            name: calcul
+                            instanceOf: Platform:Expression
+                            compute: >
+                              export default (scope, docs) => docs.find((doc) =>
+                              String(doc._id) === String(scope.ligneDeCommande))
+                    - name: screen
+                      instanceOf: Platform:component.ComponentInstance
+                      component: BoutiquePlatform:application.LigneDeCommandeScreen
+                      values:
+                        - name: selected
+                          instanceOf: Platform:component.DocumentsValue
+                          property: >-
+                            BoutiquePlatform:application.LigneDeCommandeScreen.selected
+                          source: >-
+                            BoutiquePlatform:application.boutique.LigneDeCommande.entityScreen.children.selected
+                        - name: onChange
+                          instanceOf: Platform:component.EventValue
+                          property: >-
+                            BoutiquePlatform:application.LigneDeCommandeScreen.onChange
+                          actions:
+                            - name: ecrire
+                              instanceOf: Platform:actions.SetState
+                              state: >-
+                                BoutiquePlatform:application.boutique.LigneDeCommande.entityScreen.children.selected
+        menu:
+          - name: DocumentMenu
+            instanceOf: Platform:MenuItem
+            route: BoutiquePlatform:application.boutique.Documents
+            title:
+              name: title
+              instanceOf: Platform:I18nString
+              en: Document
+              fr: Document
+          - name: ClientMenu
+            instanceOf: Platform:MenuItem
+            route: BoutiquePlatform:application.boutique.Clients
+            title:
+              name: title
+              instanceOf: Platform:I18nString
+              en: Client
+              fr: Client
+          - name: CommandeMenu
+            instanceOf: Platform:MenuItem
+            route: BoutiquePlatform:application.boutique.Commandes
+            title:
+              name: title
+              instanceOf: Platform:I18nString
+              en: Commande
+              fr: Commande
+          - name: LigneDeCommandeMenu
+            instanceOf: Platform:MenuItem
+            route: BoutiquePlatform:application.boutique.LigneDeCommandes
+            title:
+              name: title
+              instanceOf: Platform:I18nString
+              en: Ligne de commande
+              fr: Ligne de commande
+      - name: BoutiqueApplication
+        instanceOf: Platform:Application
+        title:
+          name: title
+          instanceOf: Platform:I18nString
+          en: Boutique
+          fr: Boutique
+        modules:
+          - BoutiquePlatform:application.boutique
   - name: code
     instanceOf: Core:Package
     elements:
@@ -7844,19 +8607,22 @@ elements:
                   - name: BoutiqueModule__tsx
                     instanceOf: FileSystem:TypeScriptFile
                     text: >
-                      // The module boutique of the application: its buttons and
-                      its routes.
+                      // The module boutique of the application: its routes and
+                      its menu.
 
                       // Generated from the model: change the model, not this
                       file.
 
-                      import { Page, type ModuleProps } from
+                      import { Page, defineModule, defineRoute, menuItem } from
                       '@kogitec/core/client'
 
-                      import { useState } from 'react'
+                      import { useEffect, useMemo, useRef, useState } from
+                      'react'
 
                       import { Client, Commande, Document, LigneDeCommande }
                       from '../common/entities'
+
+                      import { useDocsByLabel } from './values'
 
                       import { ClientScreen } from './ClientScreen'
 
@@ -7868,12 +8634,12 @@ elements:
                       './LigneDeCommandeScreen'
 
 
-                      // The page of the route documents: it holds its states.
+                      // The page of the route Documents: it holds its states.
 
-                      const DocumentPage = () => {
+                      const DocumentsPage = () => {
                         const [selected, setSelected] = useState<Document>()
                         return (
-                          <Page title='boutique:boutique.route.Document.entityScreen.title' style={{ padding: 0 }}>
+                          <Page title='boutique:boutique.Documents.entityScreen.title' style={{ padding: 0 }}>
                             <DocumentScreen
                               selected={selected}
                               onChange={async (value) => {
@@ -7884,12 +8650,52 @@ elements:
                       }
 
 
-                      // The page of the route clients: it holds its states.
+                      type DocumentPageScope = {
+                        document?: string
+                        selected?: Document
+                      }
 
-                      const ClientPage = () => {
+
+                      // The expressions of the model, as it writes them.
+
+                      const documentSelectedValue = ((scope, docs) =>
+                      docs.find((doc) => String(doc._id) ===
+                      String(scope.document))) satisfies (scope:
+                      DocumentPageScope, docs: Document[]) => unknown
+
+
+                      // The page of the route Document: it holds its states.
+
+                      const DocumentPage = ({ document }: { document: string })
+                      => {
+                        const documentDocs = useDocsByLabel(Document)
+                        const selectedComputed = useMemo(() => documentSelectedValue({ document }, documentDocs), [document, documentDocs])
+                        const [selected, setSelected] = useState<Document | undefined>(selectedComputed)
+                        const selectedWritten = useRef(JSON.stringify(selectedComputed))
+                        useEffect(() => {
+                          const content = JSON.stringify(selectedComputed)
+                          if (content === selectedWritten.current) return
+                          selectedWritten.current = content
+                          setSelected(selectedComputed)
+                        }, [selectedComputed])
+                        return (
+                          <Page title='boutique:boutique.Document.entityScreen.title' style={{ padding: 0 }}>
+                            <DocumentScreen
+                              selected={selected}
+                              onChange={async (value) => {
+                                setSelected(value)
+                              }} />
+                          </Page>
+                        )
+                      }
+
+
+                      // The page of the route Clients: it holds its states.
+
+                      const ClientsPage = () => {
                         const [selected, setSelected] = useState<Client>()
                         return (
-                          <Page title='boutique:boutique.route.Client.entityScreen.title' style={{ padding: 0 }}>
+                          <Page title='boutique:boutique.Clients.entityScreen.title' style={{ padding: 0 }}>
                             <ClientScreen
                               selected={selected}
                               onChange={async (value) => {
@@ -7900,12 +8706,51 @@ elements:
                       }
 
 
-                      // The page of the route commandes: it holds its states.
+                      type ClientPageScope = {
+                        client?: string
+                        selected?: Client
+                      }
 
-                      const CommandePage = () => {
+
+                      // The expressions of the model, as it writes them.
+
+                      const clientSelectedValue = ((scope, docs) =>
+                      docs.find((doc) => String(doc._id) ===
+                      String(scope.client))) satisfies (scope: ClientPageScope,
+                      docs: Client[]) => unknown
+
+
+                      // The page of the route Client: it holds its states.
+
+                      const ClientPage = ({ client }: { client: string }) => {
+                        const clientDocs = useDocsByLabel(Client)
+                        const selectedComputed = useMemo(() => clientSelectedValue({ client }, clientDocs), [client, clientDocs])
+                        const [selected, setSelected] = useState<Client | undefined>(selectedComputed)
+                        const selectedWritten = useRef(JSON.stringify(selectedComputed))
+                        useEffect(() => {
+                          const content = JSON.stringify(selectedComputed)
+                          if (content === selectedWritten.current) return
+                          selectedWritten.current = content
+                          setSelected(selectedComputed)
+                        }, [selectedComputed])
+                        return (
+                          <Page title='boutique:boutique.Client.entityScreen.title' style={{ padding: 0 }}>
+                            <ClientScreen
+                              selected={selected}
+                              onChange={async (value) => {
+                                setSelected(value)
+                              }} />
+                          </Page>
+                        )
+                      }
+
+
+                      // The page of the route Commandes: it holds its states.
+
+                      const CommandesPage = () => {
                         const [selected, setSelected] = useState<Commande>()
                         return (
-                          <Page title='boutique:boutique.route.Commande.entityScreen.title' style={{ padding: 0 }}>
+                          <Page title='boutique:boutique.Commandes.entityScreen.title' style={{ padding: 0 }}>
                             <CommandeScreen
                               selected={selected}
                               onChange={async (value) => {
@@ -7916,13 +8761,53 @@ elements:
                       }
 
 
-                      // The page of the route lignedecommandes: it holds its
+                      type CommandePageScope = {
+                        commande?: string
+                        selected?: Commande
+                      }
+
+
+                      // The expressions of the model, as it writes them.
+
+                      const commandeSelectedValue = ((scope, docs) =>
+                      docs.find((doc) => String(doc._id) ===
+                      String(scope.commande))) satisfies (scope:
+                      CommandePageScope, docs: Commande[]) => unknown
+
+
+                      // The page of the route Commande: it holds its states.
+
+                      const CommandePage = ({ commande }: { commande: string })
+                      => {
+                        const commandeDocs = useDocsByLabel(Commande)
+                        const selectedComputed = useMemo(() => commandeSelectedValue({ commande }, commandeDocs), [commande, commandeDocs])
+                        const [selected, setSelected] = useState<Commande | undefined>(selectedComputed)
+                        const selectedWritten = useRef(JSON.stringify(selectedComputed))
+                        useEffect(() => {
+                          const content = JSON.stringify(selectedComputed)
+                          if (content === selectedWritten.current) return
+                          selectedWritten.current = content
+                          setSelected(selectedComputed)
+                        }, [selectedComputed])
+                        return (
+                          <Page title='boutique:boutique.Commande.entityScreen.title' style={{ padding: 0 }}>
+                            <CommandeScreen
+                              selected={selected}
+                              onChange={async (value) => {
+                                setSelected(value)
+                              }} />
+                          </Page>
+                        )
+                      }
+
+
+                      // The page of the route LigneDeCommandes: it holds its
                       states.
 
-                      const LigneDeCommandePage = () => {
+                      const LigneDeCommandesPage = () => {
                         const [selected, setSelected] = useState<LigneDeCommande>()
                         return (
-                          <Page title='boutique:boutique.route.LigneDeCommande.entityScreen.title' style={{ padding: 0 }}>
+                          <Page title='boutique:boutique.LigneDeCommandes.entityScreen.title' style={{ padding: 0 }}>
                             <LigneDeCommandeScreen
                               selected={selected}
                               onChange={async (value) => {
@@ -7933,65 +8818,119 @@ elements:
                       }
 
 
-                      export const BoutiqueModule: ModuleProps = {
+                      type LigneDeCommandePageScope = {
+                        ligneDeCommande?: string
+                        selected?: LigneDeCommande
+                      }
+
+
+                      // The expressions of the model, as it writes them.
+
+                      const ligneDeCommandeSelectedValue = ((scope, docs) =>
+                      docs.find((doc) => String(doc._id) ===
+                      String(scope.ligneDeCommande))) satisfies (scope:
+                      LigneDeCommandePageScope, docs: LigneDeCommande[]) =>
+                      unknown
+
+
+                      // The page of the route LigneDeCommande: it holds its
+                      states.
+
+                      const LigneDeCommandePage = ({ ligneDeCommande }: {
+                      ligneDeCommande: string }) => {
+                        const ligneDeCommandeDocs = useDocsByLabel(LigneDeCommande)
+                        const selectedComputed = useMemo(() => ligneDeCommandeSelectedValue({ ligneDeCommande }, ligneDeCommandeDocs), [ligneDeCommande, ligneDeCommandeDocs])
+                        const [selected, setSelected] = useState<LigneDeCommande | undefined>(selectedComputed)
+                        const selectedWritten = useRef(JSON.stringify(selectedComputed))
+                        useEffect(() => {
+                          const content = JSON.stringify(selectedComputed)
+                          if (content === selectedWritten.current) return
+                          selectedWritten.current = content
+                          setSelected(selectedComputed)
+                        }, [selectedComputed])
+                        return (
+                          <Page title='boutique:boutique.LigneDeCommande.entityScreen.title' style={{ padding: 0 }}>
+                            <LigneDeCommandeScreen
+                              selected={selected}
+                              onChange={async (value) => {
+                                setSelected(value)
+                              }} />
+                          </Page>
+                        )
+                      }
+
+
+                      export const DocumentsRoute = defineRoute({
+                        name: 'Documents',
+                        title: 'boutique:boutique.Documents.title',
+                        Component: DocumentsPage
+                      })
+
+
+                      export const DocumentRoute = defineRoute({
+                        name: 'Document',
+                        title: 'boutique:boutique.Document.title',
+                        params: { document: 'string' },
+                        Component: DocumentPage
+                      })
+
+
+                      export const ClientsRoute = defineRoute({
+                        name: 'Clients',
+                        title: 'boutique:boutique.Clients.title',
+                        Component: ClientsPage
+                      })
+
+
+                      export const ClientRoute = defineRoute({
+                        name: 'Client',
+                        title: 'boutique:boutique.Client.title',
+                        params: { client: 'string' },
+                        Component: ClientPage
+                      })
+
+
+                      export const CommandesRoute = defineRoute({
+                        name: 'Commandes',
+                        title: 'boutique:boutique.Commandes.title',
+                        Component: CommandesPage
+                      })
+
+
+                      export const CommandeRoute = defineRoute({
+                        name: 'Commande',
+                        title: 'boutique:boutique.Commande.title',
+                        params: { commande: 'string' },
+                        Component: CommandePage
+                      })
+
+
+                      export const LigneDeCommandesRoute = defineRoute({
+                        name: 'LigneDeCommandes',
+                        title: 'boutique:boutique.LigneDeCommandes.title',
+                        Component: LigneDeCommandesPage
+                      })
+
+
+                      export const LigneDeCommandeRoute = defineRoute({
+                        name: 'LigneDeCommande',
+                        title: 'boutique:boutique.LigneDeCommande.title',
+                        params: { ligneDeCommande: 'string' },
+                        Component: LigneDeCommandePage
+                      })
+
+
+                      export const BoutiqueModule = defineModule({
                         name: 'boutique',
                         title: 'boutique:boutique.title',
-                        buttons: [
-                          { title: 'boutique:boutique.Document.title', path: '/boutique/documents' },
-                          { title: 'boutique:boutique.Client.title', path: '/boutique/clients' },
-                          { title: 'boutique:boutique.Commande.title', path: '/boutique/commandes' },
-                          { title: 'boutique:boutique.LigneDeCommande.title', path: '/boutique/lignedecommandes' }
-                        ],
-                        route: {
-                          path: 'boutique',
-                          children: [
-                            {
-                              path: 'documents',
-                              children: [
-                                {
-                                  index: true,
-                                  element: (
-                                    <DocumentPage />
-                                  )
-                                }
-                              ]
-                            },
-                            {
-                              path: 'clients',
-                              children: [
-                                {
-                                  index: true,
-                                  element: (
-                                    <ClientPage />
-                                  )
-                                }
-                              ]
-                            },
-                            {
-                              path: 'commandes',
-                              children: [
-                                {
-                                  index: true,
-                                  element: (
-                                    <CommandePage />
-                                  )
-                                }
-                              ]
-                            },
-                            {
-                              path: 'lignedecommandes',
-                              children: [
-                                {
-                                  index: true,
-                                  element: (
-                                    <LigneDeCommandePage />
-                                  )
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      }
+                        routes: [DocumentsRoute, DocumentRoute, ClientsRoute, ClientRoute, CommandesRoute, CommandeRoute, LigneDeCommandesRoute, LigneDeCommandeRoute],
+                        menu: [
+                          menuItem(DocumentsRoute, { title: 'boutique:boutique.DocumentMenu.title' }),
+                          menuItem(ClientsRoute, { title: 'boutique:boutique.ClientMenu.title' }),
+                          menuItem(CommandesRoute, { title: 'boutique:boutique.CommandeMenu.title' }),
+                          menuItem(LigneDeCommandesRoute, { title: 'boutique:boutique.LigneDeCommandeMenu.title' })
+                        ]
+                      })
                   - name: DocumentScreen__tsx
                     instanceOf: FileSystem:TypeScriptFile
                     text: >
@@ -8014,7 +8953,8 @@ elements:
                       import { DocFieldControl, SchemaForm,
                       useDocSubscriptionResult } from '@kogitec/schema/client'
 
-                      import { useEffect, useMemo, useState } from 'react'
+                      import { useEffect, useMemo, useRef, useState } from
+                      'react'
 
 
                       export type DocumentScreenProps = {
@@ -8069,7 +9009,13 @@ elements:
                         const documents = useMemo(() => documentsValue({ selected }, documentDocs), [selected, documentDocs])
                         const documentComputed = useMemo(() => documentValue({ selected, documents }, documentDocs), [selected, documents, documentDocs])
                         const [document, setDocument] = useState<Document | undefined>(documentComputed)
-                        useEffect(() => setDocument(documentComputed), [documentComputed])
+                        const documentWritten = useRef(JSON.stringify(documentComputed))
+                        useEffect(() => {
+                          const content = JSON.stringify(documentComputed)
+                          if (content === documentWritten.current) return
+                          documentWritten.current = content
+                          setDocument(documentComputed)
+                        }, [documentComputed])
                         const scope: DocumentScreenScope = { selected, documents, document }
                         return (
                           <Column gap={0}>
@@ -8232,7 +9178,8 @@ elements:
                       import { DocFieldControl, SchemaForm,
                       useDocSubscriptionResult } from '@kogitec/schema/client'
 
-                      import { useEffect, useMemo, useState } from 'react'
+                      import { useEffect, useMemo, useRef, useState } from
+                      'react'
 
 
                       export type ClientScreenProps = {
@@ -8286,7 +9233,13 @@ elements:
                         const clients = useMemo(() => clientsValue({ selected }, clientDocs), [selected, clientDocs])
                         const clientComputed = useMemo(() => clientValue({ selected, clients }, clientDocs), [selected, clients, clientDocs])
                         const [client, setClient] = useState<Client | undefined>(clientComputed)
-                        useEffect(() => setClient(clientComputed), [clientComputed])
+                        const clientWritten = useRef(JSON.stringify(clientComputed))
+                        useEffect(() => {
+                          const content = JSON.stringify(clientComputed)
+                          if (content === clientWritten.current) return
+                          clientWritten.current = content
+                          setClient(clientComputed)
+                        }, [clientComputed])
                         const scope: ClientScreenScope = { selected, clients, client }
                         return (
                           <Column gap={0}>
@@ -8450,7 +9403,8 @@ elements:
                       import { DocFieldControl, SchemaForm,
                       useDocSubscriptionResult } from '@kogitec/schema/client'
 
-                      import { useEffect, useMemo, useState } from 'react'
+                      import { useEffect, useMemo, useRef, useState } from
+                      'react'
 
 
                       export type CommandeScreenProps = {
@@ -8550,7 +9504,13 @@ elements:
                         const clients = useMemo(() => clientsValue({ selected, commandes }, clientDocs), [selected, commandes, clientDocs])
                         const commandeComputed = useMemo(() => commandeValue({ selected, commandes, clients }, commandeDocs), [selected, commandes, clients, commandeDocs])
                         const [commande, setCommande] = useState<Commande | undefined>(commandeComputed)
-                        useEffect(() => setCommande(commandeComputed), [commandeComputed])
+                        const commandeWritten = useRef(JSON.stringify(commandeComputed))
+                        useEffect(() => {
+                          const content = JSON.stringify(commandeComputed)
+                          if (content === commandeWritten.current) return
+                          commandeWritten.current = content
+                          setCommande(commandeComputed)
+                        }, [commandeComputed])
                         const scope: CommandeScreenScope = { selected, commandes, clients, commande }
                         return (
                           <Column gap={0}>
@@ -8727,7 +9687,8 @@ elements:
                       import { DocFieldControl, SchemaForm,
                       useDocSubscriptionResult } from '@kogitec/schema/client'
 
-                      import { useEffect, useMemo, useState } from 'react'
+                      import { useEffect, useMemo, useRef, useState } from
+                      'react'
 
 
                       export type LigneDeCommandeScreenProps = {
@@ -8798,7 +9759,13 @@ elements:
                         const ligneDeCommandes = useMemo(() => ligneDeCommandesValue({ selected }, ligneDeCommandeDocs), [selected, ligneDeCommandeDocs])
                         const ligneDeCommandeComputed = useMemo(() => ligneDeCommandeValue({ selected, ligneDeCommandes }, ligneDeCommandeDocs), [selected, ligneDeCommandes, ligneDeCommandeDocs])
                         const [ligneDeCommande, setLigneDeCommande] = useState<LigneDeCommande | undefined>(ligneDeCommandeComputed)
-                        useEffect(() => setLigneDeCommande(ligneDeCommandeComputed), [ligneDeCommandeComputed])
+                        const ligneDeCommandeWritten = useRef(JSON.stringify(ligneDeCommandeComputed))
+                        useEffect(() => {
+                          const content = JSON.stringify(ligneDeCommandeComputed)
+                          if (content === ligneDeCommandeWritten.current) return
+                          ligneDeCommandeWritten.current = content
+                          setLigneDeCommande(ligneDeCommandeComputed)
+                        }, [ligneDeCommandeComputed])
                         const scope: LigneDeCommandeScreenScope = { selected, ligneDeCommandes, ligneDeCommande }
                         return (
                           <Column gap={0}>
@@ -9188,39 +10155,65 @@ elements:
                         fr: {
                           boutique: {
                             boutique: {
-                              route: {
-                                Document: {
-                                  entityScreen: {
-                                    title: 'Documents'
-                                  }
+                              Documents: {
+                                entityScreen: {
+                                  title: 'Documents'
                                 },
-                                Client: {
-                                  entityScreen: {
-                                    title: 'Clients'
-                                  }
-                                },
-                                Commande: {
-                                  entityScreen: {
-                                    title: 'Commandes'
-                                  }
-                                },
-                                LigneDeCommande: {
-                                  entityScreen: {
-                                    title: 'Ligne de commandes'
-                                  }
-                                }
+                                title: 'Documents'
                               },
-                              title: 'Boutique',
                               Document: {
+                                entityScreen: {
+                                  title: 'Documents'
+                                },
                                 title: 'Document'
                               },
+                              Clients: {
+                                entityScreen: {
+                                  title: 'Clients'
+                                },
+                                title: 'Clients'
+                              },
                               Client: {
+                                entityScreen: {
+                                  title: 'Clients'
+                                },
                                 title: 'Client'
                               },
+                              Commandes: {
+                                entityScreen: {
+                                  title: 'Commandes'
+                                },
+                                title: 'Commandes'
+                              },
                               Commande: {
+                                entityScreen: {
+                                  title: 'Commandes'
+                                },
                                 title: 'Commande'
                               },
+                              LigneDeCommandes: {
+                                entityScreen: {
+                                  title: 'Ligne de commandes'
+                                },
+                                title: 'Ligne de commandes'
+                              },
                               LigneDeCommande: {
+                                entityScreen: {
+                                  title: 'Ligne de commandes'
+                                },
+                                title: 'Ligne de commande'
+                              },
+                              title: 'Boutique',
+                              DocumentMenu: {
+                                title: 'Document'
+                              },
+                              ClientMenu: {
+                                title: 'Client'
+                              },
+                              CommandeMenu: {
+                                title: 'Commande'
+                              },
+                              LigneDeCommandeMenu: {
                                 title: 'Ligne de commande'
                               }
                             },
@@ -9627,39 +10620,65 @@ elements:
                         en: {
                           boutique: {
                             boutique: {
-                              route: {
-                                Document: {
-                                  entityScreen: {
-                                    title: 'Documents'
-                                  }
+                              Documents: {
+                                entityScreen: {
+                                  title: 'Documents'
                                 },
-                                Client: {
-                                  entityScreen: {
-                                    title: 'Clients'
-                                  }
-                                },
-                                Commande: {
-                                  entityScreen: {
-                                    title: 'Commandes'
-                                  }
-                                },
-                                LigneDeCommande: {
-                                  entityScreen: {
-                                    title: 'Ligne de commandes'
-                                  }
-                                }
+                                title: 'Documents'
                               },
-                              title: 'Boutique',
                               Document: {
+                                entityScreen: {
+                                  title: 'Documents'
+                                },
                                 title: 'Document'
                               },
+                              Clients: {
+                                entityScreen: {
+                                  title: 'Clients'
+                                },
+                                title: 'Clients'
+                              },
                               Client: {
+                                entityScreen: {
+                                  title: 'Clients'
+                                },
                                 title: 'Client'
                               },
+                              Commandes: {
+                                entityScreen: {
+                                  title: 'Commandes'
+                                },
+                                title: 'Commandes'
+                              },
                               Commande: {
+                                entityScreen: {
+                                  title: 'Commandes'
+                                },
                                 title: 'Commande'
                               },
+                              LigneDeCommandes: {
+                                entityScreen: {
+                                  title: 'Ligne de commandes'
+                                },
+                                title: 'Ligne de commandes'
+                              },
                               LigneDeCommande: {
+                                entityScreen: {
+                                  title: 'Ligne de commandes'
+                                },
+                                title: 'Ligne de commande'
+                              },
+                              title: 'Boutique',
+                              DocumentMenu: {
+                                title: 'Document'
+                              },
+                              ClientMenu: {
+                                title: 'Client'
+                              },
+                              CommandeMenu: {
+                                title: 'Commande'
+                              },
+                              LigneDeCommandeMenu: {
                                 title: 'Ligne de commande'
                               }
                             },
@@ -10329,5 +11348,5 @@ depends:
   - FileSystem
   - PlatformComponents
   - metaltura/application/DomainToApplication@v2.0.1
-  - metaltura/platform/DomainToPlatform@v2.0.1
-  - metaltura/platform/PlatformToCode@v2.0.1
+  - metaltura/platform/DomainToPlatform@PLAT-1324-routes
+  - metaltura/platform/PlatformToCode@PLAT-1324-routes

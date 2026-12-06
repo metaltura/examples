@@ -5,7 +5,7 @@ import { TrajetList } from './TrajetList'
 import { asText, deleteDocument, holds, saveDocument, useDocServices, useDocsByLabel } from './values'
 import { Button, Column, FormLayout, Grid, Row, Section, Text, Toolbar } from '@kogitec/core/client'
 import { DocFieldControl, SchemaForm, useDocSubscriptionResult } from '@kogitec/schema/client'
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 
 export type TrajetScreenProps = {
   selected?: Trajet
@@ -42,7 +42,13 @@ export const TrajetScreen = ({ selected, onChange }: TrajetScreenProps) => {
   const trajets = useMemo(() => trajetsValue({ selected }, trajetDocs), [selected, trajetDocs])
   const trajetComputed = useMemo(() => trajetValue({ selected, trajets }, trajetDocs), [selected, trajets, trajetDocs])
   const [trajet, setTrajet] = useState<Trajet | undefined>(trajetComputed)
-  useEffect(() => setTrajet(trajetComputed), [trajetComputed])
+  const trajetWritten = useRef(JSON.stringify(trajetComputed))
+  useEffect(() => {
+    const content = JSON.stringify(trajetComputed)
+    if (content === trajetWritten.current) return
+    trajetWritten.current = content
+    setTrajet(trajetComputed)
+  }, [trajetComputed])
   const scope: TrajetScreenScope = { selected, trajets, trajet }
   return (
     <Column gap={0}>
