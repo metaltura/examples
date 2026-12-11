@@ -6088,7 +6088,7 @@ elements:
                             quantite: number
                             commandeId: string
                           }
-        rootPath: boutique
+        rootPath: code/boutique
       - name: versCode
         instanceOf: Mapping:Mapping
         mapper: NodeReactToCode:react.nodeReactToCode

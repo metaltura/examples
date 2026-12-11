@@ -4424,7 +4424,7 @@ elements:
                         schema: Trajet,
                         query: { sort: byLabel(Trajet), limit: 100 }
                       }))
-        rootPath: trajets-platform
+        rootPath: code/trajets-platform
       - name: versCode
         instanceOf: Mapping:Mapping
         mapper: PlatformToCode:platform.platformToCode

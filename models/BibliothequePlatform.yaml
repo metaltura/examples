@@ -8396,7 +8396,7 @@ elements:
                         schema: Lecteur,
                         query: { sort: byLabel(Lecteur), limit: 100 }
                       }))
-        rootPath: bibliotheque-platform
+        rootPath: code/bibliotheque-platform
       - name: versCode
         instanceOf: Mapping:Mapping
         mapper: PlatformToCode:platform.platformToCode

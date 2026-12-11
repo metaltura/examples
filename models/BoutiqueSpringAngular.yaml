@@ -7048,7 +7048,7 @@ elements:
                                 quantite: number
                                 commandeId: string
                               }
-        rootPath: boutique-spring
+        rootPath: code/boutique-spring
       - name: versCode
         instanceOf: Mapping:Mapping
         mapper: SpringAngularToCode:angular.springAngularToCode

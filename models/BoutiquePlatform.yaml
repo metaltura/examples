@@ -11250,7 +11250,7 @@ elements:
                         schema: LigneDeCommande,
                         query: { sort: byLabel(LigneDeCommande), limit: 100 }
                       }))
-        rootPath: boutique-platform
+        rootPath: code/boutique-platform
       - name: versCode
         instanceOf: Mapping:Mapping
         mapper: PlatformToCode:platform.platformToCode
