@@ -1,0 +1,13 @@
+name: examples
+instanceOf: Core:Repository
+dependencies:
+  - name: platform
+    instanceOf: Core:Dependency
+    provider: platform
+    version: 2.0.0
+  - name: library
+    instanceOf: Core:Dependency
+    provider: github
+    owner: metaltura
+    repository: library
+    version: main
