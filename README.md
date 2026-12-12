@@ -69,7 +69,7 @@ dependencies:
     provider: github
     owner: metaltura
     repository: library
-    version: main
+    version: v3.0.0
 ```
 
 La ligne `version` dit l'étiquette de la bibliothèque que les exemples emploient. Changer de version, c'est changer cette ligne : aucune liste `depends` ne nomme une version. Les exemples n'ont pas d'étiquette à eux : ils adoptent chaque version de la bibliothèque sur `main`.
