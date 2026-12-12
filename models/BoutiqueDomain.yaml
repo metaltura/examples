@@ -125,4 +125,4 @@ elements:
         startStep: BoutiqueDomain:processes.Commander.verifier
 version: latest
 depends:
-  - metaltura/domain/Domain@v2.1.0
+  - Domain

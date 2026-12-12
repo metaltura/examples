@@ -1,6 +1,6 @@
 # metaltura/examples
 
-Les exemples de la librairie metaltura : une boutique branchée sur chacune des trois piles, une bibliothèque dessinée directement en entités de la plateforme, et des trajets gardés dans une table PostgreSQL existante. Chaque exemple porte, sous `code/`, le projet que Metaltura en produit : il se lit et se lance sans ouvrir l'atelier.
+Les exemples de la bibliothèque metaltura (`metaltura/library`) : une boutique branchée sur chacune des trois piles, une bibliothèque dessinée directement en entités de la plateforme, et des trajets gardés dans une table PostgreSQL existante. Chaque exemple porte, sous `code/`, le projet que Metaltura en produit : il se lit et se lance sans ouvrir l'atelier.
 
 ## Ce qu'il contient
 
@@ -32,13 +32,13 @@ Les exemples de la librairie metaltura : une boutique branchée sur chacune des 
 On branche une pile sur un domaine dans un modèle d'exemple de cette forme :
 
 1. Un paquet `application` avec un Mapping : le patron de tête de la pile comme mapper, le modèle de domaine comme source, le paquet lui-même comme cible.
-2. Un paquet `code` avec un dossier système (`FileSystem:SystemFolder`, son `rootPath` nomme le dossier sous `code/`) et un Mapping : le patron de tête de génération comme mapper, le serveur, le contexte ou le paquet `application` comme source, le dossier système comme cible.
+2. Un paquet `code` avec un dossier système (`FileSystem:SystemFolder`, son `rootPath` nomme le dossier depuis la racine du dépôt : `code/boutique`) et un Mapping : le patron de tête de génération comme mapper, le serveur, le contexte ou le paquet `application` comme source, le dossier système comme cible.
 
 Un modèle d'entités déjà dessinées se branche de même sur `entitiesToPlatform` : le modèle ou le package d'entités comme source, et un modèle d'exemple qui dépend de lui et de `PlatformComponents`, le catalogue des composantes que ses écrans posent.
 
 Chaque modification de l'espace de travail rejoue les patrons et réécrit les fichiers qui changent. Une retouche faite à la main sur un élément ou un fichier produit est conservée.
 
-Les cinq projets produits sont sous `code/`, tels que Metaltura les écrit sur disque. Ils ne se modifient pas à la main : on change le modèle.
+Les cinq projets produits sont sous `code/`, tels que Metaltura les écrit sur disque. Ils ne se modifient pas à la main : on change le modèle. Un dossier système écrit à la racine du dépôt de son modèle (PLAT-1774) : chaque `rootPath` commence donc par `code/`.
 
 - `code/boutique/`, avec `server/` et `client/` ;
 - `code/boutique-spring/`, avec `server/` et `client/` ;
@@ -58,44 +58,58 @@ C'est le nom de l'ancien dépôt de ces modèles. Les projets produits n'ont pas
 
 ## Ce dont il dépend
 
-Des neuf autres dépôts de la librairie, chacun à `v2.1.0` :
+De la bibliothèque metaltura, `metaltura/library`, déclarée une seule fois dans `repository.yaml` à la racine du dépôt :
 
-| Dépôt | Ce que les exemples en emploient | Ligne `depends` |
-| --- | --- | --- |
-| `metaltura/domain` | `Domain`, que `BoutiqueDomain` instancie | `metaltura/domain/Domain@v2.1.0` |
-| `metaltura/application` | `Application` et `DomainToApplication` | `metaltura/application/Application@v2.1.0`<br>`metaltura/application/DomainToApplication@v2.1.0` |
-| `metaltura/node` | `Node` | `metaltura/node/Node@v2.1.0` |
-| `metaltura/react` | `React` | `metaltura/react/React@v2.1.0` |
-| `metaltura/spring` | `Spring` | `metaltura/spring/Spring@v2.1.0` |
-| `metaltura/angular` | `Angular` | `metaltura/angular/Angular@v2.1.0` |
-| `metaltura/node-react` | `DomainToNodeReact` et `NodeReactToCode` | `metaltura/node-react/DomainToNodeReact@v2.1.0`<br>`metaltura/node-react/NodeReactToCode@v2.1.0` |
-| `metaltura/spring-angular` | `DomainToSpringAngular` et `SpringAngularToCode` | `metaltura/spring-angular/DomainToSpringAngular@v2.1.0`<br>`metaltura/spring-angular/SpringAngularToCode@v2.1.0` |
-| `metaltura/platform` | `DomainToPlatform`, `EntitiesToPlatform` et `PlatformToCode` | `metaltura/platform/DomainToPlatform@v2.1.0`<br>`metaltura/platform/EntitiesToPlatform@v2.1.0`<br>`metaltura/platform/PlatformToCode@v2.1.0` |
+```yaml
+name: examples
+instanceOf: Core:Repository
+dependencies:
+  - name: library
+    instanceOf: Core:Dependency
+    provider: github
+    owner: metaltura
+    repository: library
+    version: main
+```
 
-Chaque modèle d'exemple écrit ces lignes à la fin de son fichier, pour les seuls modèles qu'il emploie. Par exemple `BoutiqueNodeReact` :
+La ligne `version` dit l'étiquette de la bibliothèque que les exemples emploient. Changer de version, c'est changer cette ligne : aucune liste `depends` ne nomme une version. Les exemples n'ont pas d'étiquette à eux : ils adoptent chaque version de la bibliothèque sur `main`.
+
+Chaque modèle d'exemple nomme dans sa liste `depends`, par leur seul nom, les modèles qu'il emploie. Exemple : `BoutiqueNodeReact` :
 
 ```yaml
 depends:
   - Mapping
   - BoutiqueDomain
   - FileSystem
-  - metaltura/application/Application@v2.1.0
-  - metaltura/node/Node@v2.1.0
-  - metaltura/react/React@v2.1.0
-  - metaltura/application/DomainToApplication@v2.1.0
-  - metaltura/node-react/DomainToNodeReact@v2.1.0
-  - metaltura/node-react/NodeReactToCode@v2.1.0
+  - Application
+  - Node
+  - React
+  - DomainToApplication
+  - DomainToNodeReact
+  - NodeReactToCode
 ```
 
-Ces modèles s'écrivent par leur nom seul, en tête :
+Un nom désigne l'un de ces modèles :
 
 - un modèle du même dépôt, comme `BoutiqueDomain` ;
+- un modèle de la bibliothèque, comme `DomainToNodeReact` ;
 - un modèle système de Metaltura :
   - `Mapping` ;
   - `FileSystem` ;
-  - `Platform`.
+  - `Platform` et `PlatformComponents`.
 
-Les lignes de dépôt suivent.
+Ce que chaque exemple emploie de la bibliothèque :
+
+| Exemple | Modèles de la bibliothèque |
+| --- | --- |
+| `BoutiqueDomain` | `Domain` |
+| `BoutiqueNodeReact` | `Application`<br>`Node`<br>`React`<br>`DomainToApplication`<br>`DomainToNodeReact`<br>`NodeReactToCode` |
+| `BoutiqueSpringAngular` | `Application`<br>`Spring`<br>`Angular`<br>`DomainToApplication`<br>`DomainToSpringAngular`<br>`SpringAngularToCode` |
+| `BoutiquePlatform` | `DomainToApplication`<br>`DomainToPlatform`<br>`PlatformToCode` |
+| `BibliothequePlatform` | `EntitiesToPlatform`<br>`PlatformToCode` |
+| `TrajetsPlatform` | `EntitiesToPlatform`<br>`PlatformToCode` |
+
+`Bibliotheque` et `Trajets` ne nomment que `Platform`.
 
 ## L'ouvrir dans Metaltura
 
@@ -105,9 +119,9 @@ L'espace de travail d'une instance de la plateforme est un dépôt git : il suff
 git clone https://github.com/metaltura/examples.git <espace de travail>
 ```
 
-À l'ouverture, Metaltura clone chaque dépôt nommé dans une ligne `depends` à son étiquette, sans jeton : la librairie est publique. Les modèles de ce dépôt sont modifiables ; ceux des dépôts récupérés se lisent sans se modifier.
+À l'ouverture, Metaltura clone `metaltura/library` à la version que `repository.yaml` déclare, sans jeton : la bibliothèque est publique. Les modèles de ce dépôt sont modifiables ; ceux des dépôts récupérés se lisent sans se modifier.
 
-Ce dépôt n'est pas une dépendance : aucun autre dépôt de la librairie ne le nomme.
+Ce dépôt n'est pas une dépendance : aucun autre dépôt ne le déclare.
 
 ## Lancer les projets produits
 
