@@ -47,6 +47,7 @@ elements:
     updateRoles:
       - user
     table: kitchen_trips
+    root: true
 version: latest
 depends:
   - Platform

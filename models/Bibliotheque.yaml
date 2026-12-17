@@ -10,6 +10,7 @@ elements:
         mandatory: true
         type: Core:String
     relations: []
+    root: true
   - name: Livre
     instanceOf: Platform:Entity
     extends: Platform:Doc
@@ -22,6 +23,7 @@ elements:
       - name: auteur
         instanceOf: Platform:EntityRelation
         type: Bibliotheque:Auteur
+    root: true
   - name: Lecteur
     instanceOf: Platform:Entity
     extends: Platform:Doc
@@ -34,6 +36,7 @@ elements:
         instanceOf: Platform:Field
         type: Core:String
     relations: []
+    root: true
 version: latest
 depends:
   - Platform
