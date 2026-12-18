@@ -5210,6 +5210,7 @@ elements:
             mandatory: true
             type: Core:String
         relations: []
+        root: true
       - name: Client
         instanceOf: Platform:Entity
         extends: Platform:Doc
@@ -5228,6 +5229,7 @@ elements:
             multiple: true
             type: BoutiquePlatform:application.Commande
             opposite: BoutiquePlatform:application.Commande.client
+        root: true
       - name: Commande
         instanceOf: Platform:Entity
         extends: Platform:Doc
@@ -5252,6 +5254,8 @@ elements:
             instanceOf: Platform:EntityRelation
             multiple: true
             type: BoutiquePlatform:application.LigneDeCommande
+            owning: true
+        root: true
       - name: LigneDeCommande
         instanceOf: Platform:Entity
         extends: Platform:Doc
