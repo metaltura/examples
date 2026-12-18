@@ -6,4 +6,4 @@ dependencies:
     provider: github
     owner: metaltura
     repository: library
-    version: v3.1.0
+    version: v3.2.0
